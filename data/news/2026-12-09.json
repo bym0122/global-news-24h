@@ -1,0 +1,1382 @@
+{
+  "generated_at": "2026-12-09T03:20:50.360573+00:00",
+  "window_hours": 24,
+  "count": 60,
+  "window_start": "2026-12-08T03:20:23.910937+00:00",
+  "window_end": "2026-12-09T03:25:23.910937+00:00",
+  "publication_time_rule": "published only; updated is never used; missing published is discarded",
+  "items": [
+    {
+      "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - AP News",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXR2YUp5QlBSUElXcVZGb3hTM3lHUlFuSXdfUFhOMlg5LTNpVkFQTEhCMHJ2MFBvYTM0Q2VLUmxfNVlMY2hUQ0hFclpiSXNHejFqTU04YmU5cXBEMXFDY2tHV0RqX3hXc0NHQ19rMThUUXFmUUZiUmlGMVZfN2xGaUdId0ZXZ3JZeEVhYmhyR05UZ0xfMGc?oc=5",
+      "summary": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent&nbsp;&nbsp;AP News",
+      "content": "",
+      "published": "2026-12-08T17:44:00+00:00",
+      "source": "AP World",
+      "sources": [
+        "AP World",
+        "GN Fed",
+        "GN Top",
+        "CNBC Top"
+      ],
+      "source_count": 4,
+      "category": "finance",
+      "category_zh": "全球金融",
+      "stars": 5,
+      "score": 20.7,
+      "is_hypothetical": false,
+      "why_important": "被 4 家主流媒体同时报道，且命中高影响关键词，属当日核心事件。",
+      "possible_impact": "可能影响：美债 / 美元 / 美股 及相关产业链。",
+      "assets": [
+        "美债",
+        "美元",
+        "美股"
+      ]
+    },
+    {
+      "title": "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkZHY0VBTjIzZVlvNG83WUItWnd3VGNScFpNbWhRZmVaTDY0T1ZjamRfVVgzeXprLVhxNV9RR1dtaU9JLTVBdXVDc0hoMUx3aGl1TENuMnkzeXlUVldLUTRnemRaMHBrY2lsZzJZc2VPOHNRUUlHdmVRa3pkME5FV1ptNl8zODZxTVNNbXE5T1B1WkVIcmxuZkk4bGg?oc=5",
+      "summary": "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-09T00:35:53+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World",
+        "AP World",
+        "BBC World",
+        "CNBC Top",
+        "Al Jazeera"
+      ],
+      "source_count": 5,
+      "category": "us",
+      "category_zh": "美国",
+      "stars": 4,
+      "score": 18.2,
+      "is_hypothetical": false,
+      "why_important": "被 5 家主流媒体同时报道，且命中高影响关键词，属当日核心事件。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges - AP News",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanN1LWF4TzltU0tsRW1LaG5OcHNrOXN2dVlMcG8ta2JRS3NjalVSTk1Bc0xFS09sTVRPSVAyYUc5X2xxZkxaTGlfZzY5VndRZzlSYWVsOU1XeVVBRnhfUDFkekRtclVmSlJLTzN0YVZKaS1XeDFnWHBKZnUzS3JGTHNSRmxCM0V2Yzh3UDZVSkdfR2VyeE5UR3Vya1NhN1JJNFRRSmk2MExXWDg?oc=5",
+      "summary": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges&nbsp;&nbsp;AP News",
+      "content": "",
+      "published": "2026-12-08T21:56:00+00:00",
+      "source": "AP World",
+      "sources": [
+        "AP World",
+        "Reuters Technology",
+        "GN AI",
+        "GN Top",
+        "Guardian World"
+      ],
+      "source_count": 5,
+      "category": "ai_tech",
+      "category_zh": "AI/科技",
+      "stars": 4,
+      "score": 17.1,
+      "is_hypothetical": false,
+      "why_important": "被 5 家主流媒体同时报道，且命中高影响关键词，属当日核心事件。",
+      "possible_impact": "可能影响：A股 / 港股 / 人民币 / 科技股 / 半导体 及相关产业链。",
+      "assets": [
+        "A股",
+        "港股",
+        "人民币",
+        "科技股",
+        "半导体"
+      ]
+    },
+    {
+      "title": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5",
+      "summary": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-08T20:54:29+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World",
+        "GN Geopolitics",
+        "GN Top"
+      ],
+      "source_count": 3,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 4,
+      "score": 16.9,
+      "is_hypothetical": false,
+      "why_important": "被 3 家主流媒体同时报道，且命中高影响关键词，属当日核心事件。",
+      "possible_impact": "可能影响：原油 / 能源股 及相关产业链。",
+      "assets": [
+        "原油",
+        "能源股"
+      ]
+    },
+    {
+      "title": "China November rare earth exports jump 17% from prior month - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ2sxWjg2X210WThGMWY0dlpXSVZFdlItdDZnZmdsendRcGhJM1U2Q1ozSHZlWEM0QW9DVUVJZDhQS0xMVHdOX2RrdFRPcFA2RW1EajM1bW5HQ3BKLW4zLVQ0S1VMbTlhTWlGVXFVeVEtcjhINFRkQUtwTjZhUzRLaUc4dkVwaXlZbExMeEdDcVJZcUlMSDRJU1d4YW9xVFVYOHR5djRzT2FZalZIdFE?oc=5",
+      "summary": "China November rare earth exports jump 17% from prior month&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-08T03:26:35+00:00",
+      "source": "Reuters Markets",
+      "sources": [
+        "Reuters Markets",
+        "AP World",
+        "GN China",
+        "GN AI",
+        "CNBC Top"
+      ],
+      "source_count": 5,
+      "category": "china",
+      "category_zh": "中国",
+      "stars": 4,
+      "score": 16.2,
+      "is_hypothetical": false,
+      "why_important": "被 5 家主流媒体同时报道，且命中高影响关键词，属当日核心事件。",
+      "possible_impact": "可能影响：A股 / 港股 / 人民币 及相关产业链。",
+      "assets": [
+        "A股",
+        "港股",
+        "人民币"
+      ]
+    },
+    {
+      "title": "Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSndyRHM2VllvM1VBNGFHSHJELTNHTDBmSENlUENreUJSRHl5QTFzdXliUFFmNDFVeTJ5ZW5IY3V1WjVLNVgxZXRfU0ZUYU5yWEJFUzYyQkN0V0Z6eW01RUJGa2dUU3JlOXZxTU1ldjFYdFNyQ3pMQkxQT3RNcmUxcUFrRXc2ajZJa19vbkdBMUt4U1lyVlJaakxBMkY0MXpQd1lpRGZUM2UyWnVlUVZMUVFyOE90Z3FVb1ltRTlsVDRBdw?oc=5",
+      "summary": "Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-08T13:07:52+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World",
+        "GN Geopolitics"
+      ],
+      "source_count": 2,
+      "category": "europe",
+      "category_zh": "欧洲",
+      "stars": 4,
+      "score": 16.0,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Technology stocks rebound, pushing the S&P 500, Dow and Nasdaq higher - AP News",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbENlR25LeGY5bHFtazZOWTlBUUJlV2J4X3QwRFNjMzg1LUpEYkx3LWtaTHRkajE2dlNEQkYxLWNQTWpoM29rdDFJMXFsWndUWmVDQk8tamp4dzgtdktDNEx6THpOT2FCdGZtQ1BzeTRKV0U0ZUltTnlNN2hSd3ZvdlRBb3Rhb2NlS2o5aVZoUm1QMTRaTTlNcW1pTmo?oc=5",
+      "summary": "Technology stocks rebound, pushing the S&amp;P 500, Dow and Nasdaq higher&nbsp;&nbsp;AP News",
+      "content": "",
+      "published": "2026-12-08T21:59:00+00:00",
+      "source": "AP World",
+      "sources": [
+        "AP World",
+        "GN Markets"
+      ],
+      "source_count": 2,
+      "category": "markets",
+      "category_zh": "市场",
+      "stars": 4,
+      "score": 16.0,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Stock Market Today: Dow, S&P 500, Nasdaq 100 Futures Rise as Iran Signals Hormuz Offer, Bessent Flags Zer - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPR0QzUjI1dGpDdkxxNXBYTURBWTEyRUNZUzJwb0NCcW9WN0l5M0xkV3UtbS1DTUFHUHgwNTBPWllCM3REcENhMFA2Q05BS29nSjFSUEc2Vk00ZnNFMzdnM3lEdmI1LVVESXZVbDh4anFab3VRZ3BVRUlrT0JpN0Vja01LZXdmOWFxeVZ6Z0p3YWxTYkFFOTNfdXFJMm1UalBnZXhkeG1kVW9vYjFXUmVSdkh1Z09NRVBxdTYxZUpOTHFHUVZ1dERFS1pyLUxRVVlLNVVlM2xsSDg0RFRsRnNmUEV6Y1h1blk4TGNXX19ReUJ5d2RmeWRNQkl0OFc1VUdJQ05qYVNJczBHM3lacXlSZUpIRHlfNmhNSkppdg?oc=5",
+      "summary": "Stock Market Today: Dow, S&amp;P 500, Nasdaq",
+      "content": "",
+      "published": "2026-12-08T13:27:00+00:00",
+      "source": "GN Markets",
+      "sources": [
+        "GN Markets"
+      ],
+      "source_count": 1,
+      "category": "markets",
+      "category_zh": "市场",
+      "stars": 4,
+      "score": 16.0,
+      "is_hypothetical": false,
+      "why_important": "高权重来源 + 高影响关键词，可能对市场或地缘产生连锁反应。",
+      "possible_impact": "可能影响：原油 / 能源股 / 油运 及相关产业链。",
+      "assets": [
+        "原油",
+        "能源股",
+        "油运"
+      ]
+    },
+    {
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+      "content": "Image caption, Two men have been indicted by the US DOJ for illegally diverting Nvidia computer chips to China.\nNvidia computer chips were illegally sent to China by an executive working on behalf of the Singaporean firm Megaspeed, according to a new legal filing.\nThe US Department of Justice on Tuesday said a tech executive from China worked to get computer servers containing some of Nvidia&#x27;s chips into the country in violation of US export restrictions.\nMegaspeed is the firm at the heart of the ongoing scandal surrounding Nvidia&#x27;s chief executive, Jensen Huang, who had an affair with a Megaspeed executive suspected of being a Chinese intelligence asset.\nAn Nvidia spokesperson said: \"We are cooperating with the US government and law enforcement to aid its work on this matter.\"\nIn an indictment made public on Tuesday, attorneys representing the US said a Chinese national, Shuwei \"Sam\" Shao, worked alongside two other men to successfully divert Nvidia chips into China.\nWhile Shao was running his own electronics company, he also worked on behalf of Megaspeed to divert \"massive quantities\" of US technology involving the development of artificial intelligence (AI) to China.\nShao&#x27;s company, referred to as \"Electronic company-1\" is affiliated with the Chinese military, US attorneys said. It makes \"components used in Chinese radar and missile systems\" alongside its contracted work for Megaspeed.\nThe US technology diverted to China through Shao and Megaspeed included the computer chips manufactured by Nvidia that are broadly required for any company doing AI-related work because of their ability to process huge amounts of data.\nThe two men who Shao worked with, Yih-Shyan \"Wally\" Liaw and Ruei-Tsang \"Steven\" Chang, worked for an American company building computer servers, the US attorneys said.\nThe attorneys did not name the company, only referring to it as \"the US Manufacturer\".\nHowever, earlier this year Super Micro Computer Inc. said Liaw was a co-founder of the company, and had been working as a top business development executive while serving on its board of directors. The company also said that Chang was a sales manager based in Taiwan.\nLiaw, is a US citizen and is currently awaiting trial on the government&#x27;s charges. Meanwhile, Shao and Chang \"remain fugitives\", US attorneys said.\nMegaspeed became an Nvidia customer in 2023 and ended up purchasing billions of dollars worth of Nvidia chips, according to Huang&#x27;s recent Congressional testimony.\nHuang said last week he did not believe Megaspeed had ever diverted Nvidia chips to entities in China.\n\"We know our customers, and we don&#x27;t sell to customers who divert, or would divert,\" he said.\nAlso in the hearing, Huang so frequently claimed a lack of knowledge around his business and his extramarital affairs that a lawmaker at one point asked him: \"Do you have a memory disorder?\"\nUS attorneys have now made clear they disagree with Huang&#x27;s assessment of Megaspeed.\nThey referred to Megaspeed as a company \"that purports to provide legitimate cloud computing services but also facilitates the diversion of export-controlled SI technology to China\".\nAgencies within the US government have been directed by President Donald Trump to replace all references to AI with \"SI,\" meaning \"super intelligence,\" his preferred name for the technology.\nThe attorneys also noted in the indictment that Megaspeed maintained \"customers in China\" and actively worked to get them US technology, such as Nvidia&#x27;s chips.\nShao was a primary part of the work on behalf of Megaspeed to get Nvidia chips into China, helping the company finance its purchase of servers and then coordinating their shipment into China, according to the indictment.\nHe first met with Liaw and Chang in 2025 at Supermicro&#x27;s California headquarters.\nThe men frequently exchanged text messages about how Megaspeed could and eventually did procure 1,000 or more computer servers that it was unable to purchase directly.\n\"Thank you so much for bringing big business!,\" Liaw texted Shao in April of 2025.\nOther texts from Liaw to Shao included his request to send \"a picture of the beautiful boss!\"\nThe indictment did not include the photo that was shared, but Liaw&#x27;s subsequent reply was: \"WOW ... This is the home of the beautiful Megaspeed boss?\" Shao responded: \"Mm-hmm.\"\nThe indictment did not explicitly state the men were referring to Alice Huang, who was for a time the top executive of Megaspeed.\nPart of the scheme to get Megaspeed Nvidia chips involved the use of \"dummy\" servers that could pass inspections by representatives of \"US Manufacturer\", or Supermicro, which had been told the purchased servers were to be used in the US.\n\"In fact the actual servers had already been unlawfully shipped to China,\" the US attorneys said.\nAt the time, Supermicro had refused to sell directly to Megaspeed due to compliance issues.\nBy this year, the value of the servers containing Nvidia chips that were diverted to China totalled more than $2.5bn, according to US attorneys.\nLiaw admitted in private messages that Megaspeed was the \"downstream buyer\" of transactions taking place through Shao.\nThe men are being charged with conspiracy to smuggle goods from the US and conspiracy to defraud the US.\n&#x27;I did not believe Megaspeed was diverting chips to China&#x27;\nRepublicans say Huang was evasive in testimony and had &#x27;wilful blindness&#x27; in China spy scandal\nJensen Huang&#x27;s Senate grilling may be just a preview for what big tech has coming\nHow Nvidia became a money-making machine worth trillions",
+      "published": "2026-12-08T18:58:15+00:00",
+      "source": "BBC World",
+      "sources": [
+        "BBC World",
+        "BBC Business",
+        "GN AI",
+        "CNBC Top",
+        "Al Jazeera"
+      ],
+      "source_count": 5,
+      "category": "ai_tech",
+      "category_zh": "AI/科技",
+      "stars": 3,
+      "score": 15.9,
+      "is_hypothetical": false,
+      "why_important": "多源确认（5 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响：A股 / 港股 / 人民币 / 科技股 / 半导体 及相关产业链。",
+      "assets": [
+        "A股",
+        "港股",
+        "人民币",
+        "科技股",
+        "半导体"
+      ]
+    },
+    {
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+      "content": "Figure caption, Watch: Trump warns Ukraine will lose funding if US government shuts down\nBy Sareen Habeshian Â  and Â  Anthony Zurcher ,Â  North America correspondent\nUS Defence Secretary Pete Hegseth has drafted a directive that would halt American support to Ukraine and withdraw troops from European countries if the US government shuts down.\nThe move is intended to pressure Democrats and Republicans to come to an agreement on a government funding bill by the Friday deadline, in order to avert a shutdown.\nHegseth&#x27;s memo comes after President Donald Trump threatened to remove troops stationed abroad and cut off foreign aid if an agreement was not reached.\nThe drafted directive states the measures would be necessary in a shutdown due to \"insufficient funding\" and are needed to meet the highest US defence priorities.\nFederal government funding will run until midnight on Friday, but without a deal, agencies and federal programmes will be left unfunded and shut at least temporarily after that.\nDemocrats in Congress want to restrict future funding on the Iran war while Republicans, who control both chambers until next month, have not agreed among themselves on the contents and size of the spending package.\nA deal before deadline is still the most likely outcome but Trump is applying pressure on those members of both parties who want to maintain or increase aid to Ukraine.\nIf a shutdown starts on Saturday morning, it would leave federal employees without pay and could cause headaches for travellers at US airports.\nEssential services like active-duty military and air traffic control are exempt from being furloughed.\nThe draft memo, seen by Reuters, directs a suspension of \"all activities in support of Ukraine\" by the US European Command and all components of the defence department.\nIt also directs the US European Command, which covers about 50 countries and territories, to \"begin redeployment\" of some US troops based in the region. It does not specify how many would be affected and in which countries.\nThe memo was first reported by the Wall Street Journal. The BBC has contacted the Pentagon for comment.\nThe US reportedly has some 80,000 to 100,000 military personnel stationed in Europe, a presence that has been continued at varying levels since World War Two.\nTrump has the power as president to direct the withdrawal of US troops. It is unclear, though, whether a redeployment could violate any agreements the US has with other countries, and its impacts on Nato commitments.\nReacting to the latest warnings from Washington, Ukraine&#x27;s President Volodymyr Zelensky expressed hopes that it would not come to that.\n\"I think the most important thing [is] that the United States has to stay on our side â the side of Europe and Ukraine. Not to leave these territoriesâ¦ these troops are very important because it&#x27;s a signal to Russia that they can&#x27;t occupy any territory,\" Zelensky said during a visit to Finland on Tuesday.\n\"We need this unity between Europe and the United States. And I hope that we will not lose it, and Russia will not be successful in dividing Europe and the United States.\"\nHe also restated that Moscow was an \"aggressor\" after launching a full-scale invasion of Ukraine in 2022.\nHegseth renews Nato criticism and says US will review presence in Europe\nPentagon to offer &#x27;more limited&#x27; support to US allies in defence strategy shift\nThe Trump administration has been working to draw down the number of troops in the region , arguing for European countries to take on more as part of a \"Nato 3.0\" vision outlined earlier this year by Pentagon leaders.\nEarlier on Monday, Trump threatened in a post on Truth Social to make such a move if the government did shut down, and blamed Democrats.\n\"If the Democrats force a Shutdown, we will be forced to move our Troops from Asia, Europe (including Ukraine and Nato), Africa, and other parts of the World,\" he said.\n\"In addition, we will not be in a position to give any further Foreign Aid, including to Ukraine.\"\nIt is not clear what Trump meant with his post on Monday about moving US troops out of Ukraine. The US has not acknowledged having troops in the country - only a small number of military advisers are stationed there.\nShutdowns over budgets are a unique aspect of US politics. Both chambers of Congress must approve a spending plan to send to the president to be signed into law.\nTrump has led the country through the three longest government shutdowns in US history, including last year&#x27;s 43-day shutdown.\nIn the Senate the bill will need 60 votes, and in the House, the Republican majority is wafer thin. So they need the votes of Democrats, who take control of Congress in January.\nIf a shutdown takes place, almost all federal agencies - including the Transportation Security Administration (TSA) and Federal Aviation Administration (FAA) - would be affected.\nAlthough the military would also be affected by a government shutdown, active-duty troops are deemed essential and are required to keep working, even if pay is delayed.",
+      "published": "2026-12-08T12:18:11+00:00",
+      "source": "BBC World",
+      "sources": [
+        "BBC World",
+        "GN Geopolitics"
+      ],
+      "source_count": 2,
+      "category": "europe",
+      "category_zh": "欧洲",
+      "stars": 3,
+      "score": 15.5,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Ukraine war briefing: Zelenskyy frets about public morale as Russia steps up winter strikes - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNmZ0QWgwUzc1SXpxOEN2QmI2aUkwcmVXc01YVkFrSDZCOU5uR1FSUWZIWW5oclE2aFhxeUhUeTZKYk1SQkc2d2tzNFNsS0ROeFVISFVFWFNjZmRrWFdtc0I3SzkwaUJlMU0yYjVfNmMxWjNfTHhhRk9xRE9EMWpsU2dCMi1wVlhqcDRfWnVFMjlYblZTalJnREVHbUJ1VXY4N3dRcg?oc=5",
+      "summary": "Ukraine war briefing: Zelenskyy frets about public morale as Russia steps up winter strikes&nbsp;&nbsp;The Guardian",
+      "content": "",
+      "published": "2026-12-09T01:21:00+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics",
+        "NPR World"
+      ],
+      "source_count": 2,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 15.3,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "China's November crude imports recover to prewar levels, onshore stocks rise - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRVc4Ymdwa0RPZkNPQTh6X1pGbkZtdk5FaGhSUTVMM1g3MWVwV3dqbUJva3pITVMyX3kwSU5aUVIxSTlvby1rcHZSYUxhdzA0SHNQdnhYeWVOY3MxLXNYQXFzTEVKNkJxTVNUY1cxajRDUk4yY1RpbUdlS2V2ZzdnRkR2eWVWcHYwdlNmczFtN1BXRTVwRHlDcDJCZ09McmVrNjd1cnJ1dFBkQkU?oc=5",
+      "summary": "China's November crude imports recover to prewar levels, onshore stocks rise&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-08T05:48:14+00:00",
+      "source": "Reuters Markets",
+      "sources": [
+        "Reuters Markets"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 15.2,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响：原油 / 能源股 / A股 / 港股 / 人民币 及相关产业链。",
+      "assets": [
+        "原油",
+        "能源股",
+        "A股",
+        "港股",
+        "人民币"
+      ]
+    },
+    {
+      "title": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSDlqMDdkOVpsS1hxSWNkbjR3R01MYTNqSFo3aXNoTkpsbEZQVnFEVnc4WkdvamVfcjRPSnZYbHRQZ1R4NEIxaS0xY1lBX1NNZHdXdHJ2RG5VRjExYVd6Y1lJb1JJMVhydUl1YmJ4a3NIZWxfVEJCXzRBUUpsVHFrdzBKNjk1dXNPZXhlLXlDeGwwNURNUUVxYklacE9aY0pVQU5mRnlmdTVkVUdmbnpQcllTS1Q?oc=5",
+      "summary": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-08T22:20:09+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World",
+        "GN Geopolitics"
+      ],
+      "source_count": 2,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 15.2,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响：A股 / 港股 / 人民币 及相关产业链。",
+      "assets": [
+        "A股",
+        "港股",
+        "人民币"
+      ]
+    },
+    {
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "content": "Figure caption, Watch: &#x27;Are we going to wait for something catastrophic to happen?&#x27; - Microsoft boss on AI\nMicrosoft is calling for urgent global action to reduce the risks posed by AI, warning the BBC that, unchecked, the tech could cause problems such as a cyber-attack on a city&#x27;s water supply as soon as 2027.\nThis year has seen concerns about AI rapidly escalate, with fears it could break the encryption that protects data online, fuel a new wave of damaging cyber-attacks or even end humanity itself .\nThe leading AI firms have indicated they favour tighter regulation but US President Donald Trump has dismissed the idea.\n\"I think if we stay on our current course, if we continue to do too little, then we&#x27;re increasingly living on some borrowed time,\" Microsoft President Brad Smith told BBC News.\n\"When we talk to people who work in the labs, they worry that what they&#x27;re creating for 2027 is even more powerful than what they created for 2026 and it will be even more difficult to control,\" he told BBC Radio 4&#x27;s World at One.\n\"I think the fundamental question for all of us is, are we going to wait for something truly catastrophic to happen, or will we act before there is this kind of accident?\"\nOther examples of harms AI could enable, Smith said, were \"the widescale theft of people&#x27;s money\" from a small bank with poor cyber-security or a city losing connection to the electricity grid.\n\"There are lots of things that can go wrong,\" he said.\nMicrosoft has invested heavily in AI, with its Copilot tool widely used by businesses, including the BBC, but the company still receives considerable revenues from its traditional software services and applications.\nIts spending has not matched the likes of Anthropic â the developer of Claude â or ChatGPT-maker OpenAI, whose entire business models depend on AI.\nSmith said it was the next stage of development from the most advanced AI labs that he was most concerned about, in particular, what&#x27;s known as recursive self-improvement, where AI effectively develops itself.\nSmith said governments needed to carry out what he called \"real evaluation\" of the most advanced AI models.\nHe also called for more controls, including for operators of large data centres so people could be more confident about what their enormous computing power was being used for.\nSmith also indicated there might be a case for taking some work off the AI companies, citing the historical example of how nuclear technology was developed by government agencies first before being commercialised.\n\"We have not yet identified certain areas and [said]: &#x27;look, we may need to leave these most dangerous steps into the government space and then only allow commercialisation when we know they&#x27;re safe.&#x27;\"\nThere have been numerous attempts in recent years to galvanise international support for meaningful international regulation of AI.\nThe most recent of these came earlier this month when the King gathered AI leaders at Buckingham Palace and they agreed a set of principles for the safe development of the technology.\nPrime Minister Andy Burnham has also stated he wants to use the UK&#x27;s presidency of the G20 in 2027 to make a fresh push for new rules.\nHowever, all such attempts are hampered by the fact that the world&#x27;s two AI superpowers, the US and China, have distanced themselves from meaningful regulation â with Trump citing competition with China as the reason not to engage with the process.\n\"We&#x27;re leading China on AI... and, frankly, I want to keep it that way because whoever wins AI, wins,\" he said in September.\nOpenAI and Anthropic say their discovery prompted US encryption warning\nSign up for our Tech Decoded newsletter to follow the world&#x27;s top tech stories and trends. Outside the UK? Sign up here .",
+      "published": "2026-12-08T17:47:05+00:00",
+      "source": "BBC World",
+      "sources": [
+        "BBC World",
+        "BBC Business"
+      ],
+      "source_count": 2,
+      "category": "ai_tech",
+      "category_zh": "AI/科技",
+      "stars": 3,
+      "score": 15.1,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响：科技股 / 半导体 及相关产业链。",
+      "assets": [
+        "科技股",
+        "半导体"
+      ]
+    },
+    {
+      "title": "North Koreans told to use app to donate for warships",
+      "link": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+      "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
+      "content": "Image caption, North Korea wants its citizens to donate via a mobile phone app to a warship fund\nNorth Korea wants its citizens to donate via a mobile phone app to a warship fund, according to footage aired on North Korean state broadcaster Korean Central Television (KCTV).\nAccording to the report, citizens can also donate to national defence, education and other categories via the app.\nNorth Korea officially abolished its tax system in 1974, but in practice, the government imposes fundraising contributions on its citizens.\nNorth Korean labourers who work abroad are required to donate up to 90% of their salaries to the government, while residents inside the country are also drafted several times a year to various state farming or construction projects.\nThe KCTV footage shows a girl looking at a mobile phone screen that displays different funds for warship contribution, national defence, education, railway, childcare, rural construction and sports.\nAnother shot shows a message on the screen supposedly from an eight-year-old donating to the education fund.\nPark Young-shin, chairwoman of North Korea Education Support Fund, told KCTV that education support fundraising had been taking place through electronic payment methods since 2024, according to a Yonhap report.\nShe said that donors included workers, homemakers, youth and students.\nAccording to news site Radio Free Asia citing sources in China, residents were earlier in 2023 ordered to donate $100 (Â£76) each to a fund that would go towards the construction of submarines and warships.\nSmartphones are a common sight in the capital Pyongyang - though the phones are heavily monitored by the government for illicit activities.\nAbout six million out of 25 million North Koreans had mobile phones as of 2021, according to South Korean think tanks. However, ordinary North Koreans cannot access the internet, and instead use a state-controlled intranet.",
+      "published": "2026-12-08T04:19:33+00:00",
+      "source": "BBC World",
+      "sources": [
+        "BBC World"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 15.1,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Rising Attacks Outside Hormuz Heap Pressure on Gulf Oil and Gas - Military.com",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNTBTc25YOWsyMzlmMUltVDVUaUYxek4zQ0tjRjlmdzNHcE9BWE1fZXEwZnJ5M3d2Y2dTVmRQcG1NMUF4VXRwUnRfdWVKUkxaS2F0OTkzTWJDcWVOOE5MRFVfajVVQ3pVNEJOZTNILXN0NWpybEJ1YkRuZmF5dV9obUs2eGg2Qm1MdVNRUmFQekVBQQ?oc=5",
+      "summary": "Rising Attacks Outside Hormuz Heap Pressure on Gulf Oil and Gas&nbsp;&nbsp;Military.com",
+      "content": "By Weilun Soon, Stephen Stapczynski and Alex Longley\nPeople ride on paddleboards as a commercial vessels appear anchored in the Strait of Hormuz off Bandar Abbas, Iran, Monday, Tuesday, Oct, 6, 2026. (Amirhosein Khorgooi/ISNA via AP)\nIran is mounting almost daily missile and drone attacks on shipping near the Strait of Hormuz, the sternest test yet of the recovery in Persian Gulf oil and gas flows.\nStrikes on tankers have ramped up since the end of September, and lately spread beyond Hormuz. Over the past two weeks, Tehran has attacked six vessels in the Gulf of Oman, according to the Joint Maritime Information Center, which liaises between the military and merchant shipping in the region.\nThe Gulf of Oman is home to a series of anchorages that have become vital transfer hubs for moving oil onto different tankers after transiting Hormuz. The ship-to-ship operations have become a key part of a workaround that’s allowed Saudi Arabia, Qatar, Kuwait, Iraq and the United Arab Emirates to restore a large part of their energy shipments.\nBut for weeks, that rebound has come under a barrage of constant attack. By Tuesday, at least two ships had turned away from the region, while the number of vessels anchored near the key UAE port of Fujairah has dropped. Some shipowners, speaking on condition of anonymity, said they expect to see a pickup in transfers off the coast of India as some vessels seek to avoid entering the Gulf of Oman.\n“The reports we see say that the level of attacks have stepped up over recent weeks and the level of exports have been inching back down after a fairly good recovery,” Mike Wirth, chief executive officer of Chevron Corp., said in a Bloomberg TV interview. “I don’t think it’s sustainable that you can have these ongoing attacks and these supply chains that are as contorted as they are right now.”\nAn attack that sparked a fire aboard a Qatari liquefied natural gas carrier jolted markets as the super-chilled fuel is generally carried by a relatively small fleet, meaning any individual incident has a large impact on the total available capacity. Qatar’s Nakilat, which operates the tanker, said the attack was unacceptable.\nWhile the campaign menaces the lives of crews, threatens environmental damage and is potentially costly for shipowners, it’s yet to materially derail the region’s energy flows.\nGulf oil shipments slipped back in November, but remain far above the levels reached during the early months of the war, especially when workarounds for Hormuz are included. The key question is how long those flows can be maintained if Iran keeps up the intensity of its strikes.\n“This is an expansion of the threat,” EOS Marine wrote in a note to clients, advising them to reconsider ship-to-ship transfers at the United Arab Emirates port of Fujairah, where ships have recently been attacked. “Iran has focused increasingly on STS operations to the east of the Musandam peninsula, and is clearly willing to escalate to achieve the deterrent and disruptive effects it seeks.”\nBrent oil was trading near $90 a barrel on Tuesday, down from highs of more than $125 at the peak of the conflict. European natural gas futures were near €78 a megawatt hour compared with €104 at the end of October.\nAs a result of the recent attacks, the Joint Maritime Information Center raised its threat level for ships in the Gulf of Oman to substantial from moderate. It said that vessels at Fujairah face a higher risk than other ships in the region.\nIt also said that the number of ships anchored near Fujairah had fallen by more than 40 from Dec. 3 to Dec. 6, though the area still remained highly congested with about 120 vessels.\nThere’s limited scope for Gulf producers to shift their cargo to other Middle Eastern ports, according to Arran Kennedy, a maritime analyst at intelligence and security firm Control Risks. The Omani ports of Muscat, Duqm and Salalah all face constraints including depth restrictions, limited availability of the tug boats that help maneuver tankers and less favorable weather conditions, he said, while ships at the port of Sohar are also vulnerable to strikes.\n“Further Iranian attacks at the STS anchorages off Fujairah and Sohar, including their associated waiting areas and while vessels are underway in the Gulf of Oman, whether in ballast or laden, are likely,” he said.\nFor its part, the U.S. has also maintained its own blockade on Iran-linked shipping in the region and continues to target vessels trying to break that embargo. U.S. Treasury Secretary Scott Bessent is due to give an update on how the Iranian economy is faring under U.S. pressure later Tuesday.\nOver the weekend, U.S. Central Command said it struck a very large gas carrier after it “repeatedly disregarded directions” while attempting to breach the blockade. Another U.S.-sanctioned ship was also attacked in recent days, according to maritime security consultants.\nIn gas markets, Qatar had been rapidly ramping up exports, with shipments so far this month running at about two-thirds of pre-war levels, Kpler data shows.\nThe recovery has brought some relief to buyers in Europe and Asia in recent weeks. But the market is now watching closely to see whether the repeated attacks — particularly those involving Qatari vessels — disrupt that rebound. There are currently about 50 vessels involved in carrying LNG through Hormuz, according to a Bloomberg analysis of ship-tracking data and satellite imagery.\nOne shipowner and one maritime security official said that the attacks appear to focus on vessels that cross Hormuz, rather than the ships receiving cargoes, a sign that Iran remains selective in its targeting.\nTehran earlier this year established the Persian Gulf Strait Authority to regulate traffic through Hormuz. It has a list of more than 250 non-compliant ships, many of which have come under attack in recent weeks.\n“Iran has now demonstrated their capability and willingness to disrupt STS operations, which has been one of the biggest workaround mechanisms to keep Gulf oil exports going,” said Delia He, an oil and tanker analyst at Arrow. “They also appeared to be selective in which ships they’ve targeted, which again sense a strong message.”\n— With assistance from Grant Smith, Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern .\n©2026 Bloomberg L.P. Visit bloomberg.com. Distributed by Tribune Content Agency, LLC.\nGet the latest military news, benefits, resources and exclusive content delivered to your inbox.\nBy signing up, you agree to receive newsletter and marketing emails, and accept our Terms of Use and Privacy Policy . You can unsubscribe anytime.",
+      "published": "2026-12-08T17:27:05+00:00",
+      "source": "GN Energy",
+      "sources": [
+        "GN Energy"
+      ],
+      "source_count": 1,
+      "category": "energy",
+      "category_zh": "能源",
+      "stars": 3,
+      "score": 15.1,
+      "is_hypothetical": false,
+      "why_important": "能源相关事件通常直接影响油价、航运与通胀预期。",
+      "possible_impact": "可能影响：原油 / 能源股 / 油运 及相关产业链。",
+      "assets": [
+        "原油",
+        "能源股",
+        "油运"
+      ]
+    },
+    {
+      "title": "Trump's sharp-tongued defender Steven Cheung to leave White House - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWG9WRlhmOFpzb0RxWFFjQkt0VVd0YjJmakVkZHdSVDJVckZpbjBiMzdXWGtEbmd6VThPQ0RrVks5NTFyT0tFUTNuandKdFMxbW1EUnpVcDhWd2JIRFcxRXlwMDJ5dkpCUUhEckZlUWVQek1mTW9INTZsWjBlRmxJajVyQVR0ZG5KSllhUldkUW5ZczNmNmppR29HRFVBNk0?oc=5",
+      "summary": "Trump's sharp-tongued defender Steven Cheung to leave White House&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-08T21:21:02+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World",
+        "GN Top",
+        "CNBC Top"
+      ],
+      "source_count": 3,
+      "category": "us",
+      "category_zh": "美国",
+      "stars": 3,
+      "score": 14.8,
+      "is_hypothetical": false,
+      "why_important": "多源确认（3 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "U.S. Treasury Yields Rise Ahead of Fed Decision; Eurozone Bond Yields Fall - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX3lZOE1YMW9MeFZPOVp3QTU2YnE4R1JoUHBGRzU2ZnpQSEMzY084Qkw0NWNCak4tVV9ZVUg0RFYyZGQxV1NhV1dMbThFeDc4RkRIcGhpaE1fY1Y1amlTWVVjQ1NYMXQzZld5Mk5QQW9UUzhSUXJnUEFYdDRjOFFUNjZSTUg3UjhKNkhtRzVEZ3ZtVFJhZEt3dGQwOG5HdlNFN280LVhJd2hHNHJHU1VDMHJKOWJnaEpMMlF0MWhOT19ZMHRTY0lXTUdDR3RJQ0FvMWNGdGdxSlU?oc=5",
+      "summary": "U.S. Treasury Yields Rise Ahead of Fed Decision; Eurozone Bond Yields Fall&nbsp;&nbsp;WSJ",
+      "content": "",
+      "published": "2026-12-08T21:53:00+00:00",
+      "source": "GN Fed",
+      "sources": [
+        "GN Fed",
+        "GN Markets"
+      ],
+      "source_count": 2,
+      "category": "finance",
+      "category_zh": "全球金融",
+      "stars": 3,
+      "score": 14.8,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响：美债 / 美元 / 美股 及相关产业链。",
+      "assets": [
+        "美债",
+        "美元",
+        "美股"
+      ]
+    },
+    {
+      "title": "Russia signals unchanged OPEC+ output policy heading into 2027 - Oil & Gas 360",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNzZMMU5aMkpRbFNXRUNFbW5yZDFDb0t0TU5iYjNSSGQ1b284aU9sQnA5bGtramZjV0djVGs3THgzZlJrc29yd0FCOHd0ZHNoUnVGX1pFTVplOVRIbURKMmVNZmsxbWc3Sm01Z29za1BIelNRMXlnT1pTVUZaNTZscV9McXkySll3aTMxWmJvdlZyZGp3OXc?oc=5",
+      "summary": "Russia signals unchanged OPEC+ output policy heading into 2027&nbsp;&nbsp;Oil & Gas 360",
+      "content": "Russia signals unchanged OPEC+ output policy heading into 2027\n2027 production quotas , Middle East , OPEC , output policy , Russia\n(Oil & Gas 360) &#8211; Russia has indicated that OPEC+ will maintain its existing crude oil production quotas into 2027, providing some near-term policy clarity as the producer alliance navigates recovering Middle Eastern exports, potential global supply surpluses and disagreements over future production capacity.\nRussian Deputy Prime Minister Alexander Novak told domestic news agencies that December production targets would remain applicable in January. Algeria previously indicated that existing quotas would remain unchanged, with delegates expecting the policy to extend through the first quarter, Reuters reported.\nThe announcement follows the November 29 OPEC+ ministerial meeting, during which disagreements over production capacity assessments prevented the alliance from establishing a comprehensive output framework for 2027.\nIraq has challenged preliminary findings regarding its sustainable production capacity, highlighting tensions between members seeking greater production allowances and those concerned about maintaining market stability. Production capacity assessments are particularly important because they establish the reference levels used to calculate individual production quotas.\nFurther consultations are expected by the end of March, with a decision on subsequent production targets scheduled for June 2027, potentially earlier depending on market conditions.\nThe continuation of existing quotas does not necessarily translate into stable physical oil supplies. Several major producers have operated below their assigned targets because of geopolitical disruptions, infrastructure constraints and transportation challenges.\nAs Middle Eastern export capacity recovers, additional barrels could enter international markets without increasing official production quotas.\nThe International Energy Agency anticipates that recovering regional exports could push global petroleum markets into surplus during the current quarter. Preliminary shipping data from Vortexa indicated that November Middle Eastern petroleum loadings exceeded 80% of pre-conflict levels, although December shipments remain vulnerable to maritime security risks.\nCompetition among exporters is also intensifying. Saudi Aramco reduced January crude selling prices for Asian customers, reflecting efforts to attract buyers amid changing regional supply conditions.\nBrent crude settled Monday at $89.89 per barrel, while U.S. West Texas Intermediate closed at $81.59, with both benchmarks declining nearly 2%.\nFor independent oil and gas producers, the possibility of increasing physical supplies without corresponding OPEC+ quota adjustments reinforces the importance of conservative commodity price assumptions when establishing 2027 capital budgets.\nRefiners could benefit from greater feedstock availability and increased competition among crude suppliers, although transportation expenses and regional pricing differentials remain important variables.\nFor institutional investors and family offices, monitoring actual production, export volumes, commercial inventories and quota compliance may provide greater insight into near-term market conditions than official production targets alone.\nOPEC+ enters 2027 facing the challenge of accommodating members' production ambitions while responding to uncertain global demand and persistent geopolitical disruptions.\nThe alliance's ability to maintain coordination, alongside the pace of Middle Eastern export recovery, will help determine whether unchanged production quotas support market stability or contribute to additional downward pressure on crude prices.\nThis informational, opinion, and insights article is provided for informational purposes only and does not constitute investment, legal, or financial advice. The views expressed are based on publicly available information and market conditions at the time of publication and are subject to change without notice.\nOil prices slide as oversupply concerns overshadow geopolitical risks\nCrude prices jump more than 3% on renewed supply concerns\nOPEC+ divisions expose uncertainty over future oil supply\nOil rebounds as recovering Middle East exports weigh on monthly prices\nSaudi Arabia expects smaller economic contraction as oil exports recover",
+      "published": "2026-12-08T22:39:01+00:00",
+      "source": "GN Energy",
+      "sources": [
+        "GN Energy"
+      ],
+      "source_count": 1,
+      "category": "energy",
+      "category_zh": "能源",
+      "stars": 3,
+      "score": 14.6,
+      "is_hypothetical": false,
+      "why_important": "能源相关事件通常直接影响油价、航运与通胀预期。",
+      "possible_impact": "可能影响：原油 / 能源股 及相关产业链。",
+      "assets": [
+        "原油",
+        "能源股"
+      ]
+    },
+    {
+      "title": "AfD to lead Germany's first far-right state government since World War Two - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUFpbnozb2JZY1hHSDVrRHVzMTVDYWhMMDRVckp5Znp1bkZnRF9udklzQW1jZE9iM0YxVlpYZG8yMlRHcXpYQkpOY2x5SzRIZ0g4WVhxZHFVaFdoSDctVWt2RGV0TWVIX2JtbFkxd0NjQnpsd1plcTlyOXh4TERKTXFMUjd4YmtsUnVRRF9KamJkV1VMcjZwNzd4LTlnbk9w?oc=5",
+      "summary": "AfD to lead Germany's first far-right state government since World War Two&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-08T23:05:24+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World"
+      ],
+      "source_count": 1,
+      "category": "europe",
+      "category_zh": "欧洲",
+      "stars": 3,
+      "score": 14.4,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BRUstVHctSk5KTGNkMEpFSGZ4c05kSm5KQUNXSU5Fc3B3X3RyNWRkbDZ0N1g0bWZ2NVdmY19DYjNHa0xROWs2eVlZUVA3Z3hadm1PMTRzRHhXQnJPSkN2NHpBRmtRQl90Q2NDSlNVY1FFMjJOZkd1MXpVYUZoM03SAYQBQVVfeXFMTVhDMy1Uck9JQmpjdmhWUXVINGo5d3ZrbFdPQWE3UHAyaXlTcEc2bTRKanlHNWgzemQwQWZtblFGWXhtSmF0emNqcHpzd042d1dlUE5GOVdSS1pzdDRRdUMwRm1Pall5QlNEQ0JQUjdIbnNkMGF6MjQ0cTNRdWxsNVpxX0VG?oc=5",
+      "summary": "Trump aide emailed Fed board members demand for interest-rate cuts\nPresident Donald Trump’s assistant Natalie Harp sent an email to members of the Federal Reserve’s Board of Governors conveying a message from the president urging the Fed to lower interest rates, sources told CNBC.\nThe unusual email was sent days ahead of the Fed&#x27;s Wednesday rate-setting meeting.\nTrump on Tuesday evening share",
+      "content": "Trump aide emailed Fed board members demand for interest-rate cuts\nPresident Donald Trump’s assistant Natalie Harp sent an email to members of the Federal Reserve’s Board of Governors conveying a message from the president urging the Fed to lower interest rates, sources told CNBC.\nThe unusual email was sent days ahead of the Fed&#x27;s Wednesday rate-setting meeting.\nTrump on Tuesday evening shared a Truth Social post directed “To Members of the Federal Reserve Board” saying the U.S. should have the lowest interest rate in the world.\nFed Chairman Kevin Warsh, an appointee of Trump, is widely expected to announce an increase to the federal funds rate on Wednesday afternoon.\nPresident Donald Trump steps off Air Force One upon arrival at Luke Air Force Base in Glendale, Arizona, on Dec. 4, 2026. Trump is in Arizona to visit the Taiwan Semiconductor Manufacturing Company (TSMC) semiconductor manufacturing complex in Phoenix.\nNatalie Harp, an aide to President Donald Trump , emailed members of the Federal Reserve &#x27;s Board of Governors over the weekend to convey a message from Trump demanding that the Fed lower interest rates, two people familiar with the email said.\nThe unusual direct email to members of the Fed&#x27;s top governing body — sent days before a Fed meeting — is an escalation of Trump&#x27;s efforts to push the central bank to cut interest rates , even as inflation remains well above the Fed&#x27;s 2% target. Fed Chairman Kevin Warsh is widely expected to announce a quarter-point increase to the federal funds rate on Wednesday afternoon.\nHarp is an assistant to Trump who has garnered attention during his second term for her closeness with him, including often being physically present in the Oval Office and with the president during travel. She was the subject of a New York Magazine article published Monday and was discussed in the book \"Regime Change\" by journalists Maggie Haberman and Jonathan Swan that came out in June.\nA White House official, who spoke on condition of anonymity to discuss the private correspondence, when asked by CNBC about Harp&#x27;s email said, \"The Fed is totally political. They should know the facts.\"\nCongressional Republicans race to pass stock trading ban before Democrats take power\nChinese CEO charged with conspiracy to divert Nvidia tech to China\nBessent says &#x27;Iran is in a depression&#x27; as U.S. ratchets up economic pressure\nThe Fed&#x27;s independent ability to set interest rates based on its own judgements about the economy is core to the functioning of the central bank. Economists have found that independent central banks are generally associated with lower inflation.\nHarp&#x27;s email, which was described to CNBC by the sources, was sent after Trump has pressed Warsh and the Fed to cut rates, revisiting a theme he has hit repeatedly throughout his terms in the White House.\nCNBC couldn&#x27;t determine the precise contents of the emails sent to the governors. One person said it was similar to a post Trump shared Tuesday evening on Truth Social . Addressing \"Members of the Federal Reserve Board,\" Trump said the U.S. should have the lowest interest rate in the world.\nThe Fed&#x27;s policy rate is currently at 3.75-4.0% and is expected to rise by 25 basis points Wednesday. The Fed sets its rate with the dual goal of ensuring stable prices and maximum employment.\nTrump added in Tuesday&#x27;s post that the U.S. could raise its growth rate from the most recent reading of 4.3% to 20-25% if only the U.S. had lower interest rates. The post included a graphic comparing the U.S.&#x27;s interest rates with those of other countries. One of CNBC&#x27;s sources said the email from Harp included that graphic.\nNatalie Harp appears at the New York State Supreme Court as former U.S. President Donald Trump&#x27;s criminal trial continues, in New York, U.S., 30 April 2024.\nTrump appointed four of the seven members of the Fed&#x27;s Board of Governors, including Warsh and his predecessor, Jerome Powell. But Trump has long been at odds with Powell, who remains on the Fed&#x27;s board after stepping down from the chairmanship in the spring.\nTrump has accused the board of being hostile, but has generally defended Warsh.\nThe board&#x27;s members make up seven of the 12 votes on the Federal Open Market Committee. The other votes are cast by the president of the New York Fed and a rotating group of other presidents of regional reserve banks.\nTrump on Thursday said he had spoken with Warsh . Trump said Warsh had called him \"just to say hello.\"\nThere is no law forbidding contact between the president and Fed chairman, or other Fed officials, but it has historically been rare. Congress designed the Fed to make interest-rate decisions independently of political considerations, because politicians often want lower interest rates, even if that might hurt the economy.\nAccording to internal Fed policy, officials in the week before the meeting and for two days after are in a \"blackout period\" where they are not allowed to discuss monetary-policy issues publicly.\nWarsh was asked in his confirmation hearing in April about Trump&#x27;s frequent public demands for lower interest rates.\n\"Now, the president, as you might know, much like virtually all presidents I&#x27;ve either known or studied, presidents tend to be for cutting rates,\" Warsh said.\n\"I think the difference is President Trump expresses it quite publicly without surrogates or subterfuge, but presidents want lower rates.\"\nIt is up to the Fed to make independent decisions, Warsh said.\nChoose CNBC as your preferred source on Google and never miss a moment from the most trusted name in business news.",
+      "published": "2026-12-09T02:55:00+00:00",
+      "source": "GN Fed",
+      "sources": [
+        "GN Fed",
+        "CNBC Top"
+      ],
+      "source_count": 2,
+      "category": "finance",
+      "category_zh": "全球金融",
+      "stars": 3,
+      "score": 14.4,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响：美债 / 美元 / 美股 及相关产业链。",
+      "assets": [
+        "美债",
+        "美元",
+        "美股"
+      ]
+    },
+    {
+      "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Rebounds Amid Tanker Attacks In The Middle East - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOU2RNOV92S3hUNXVMb2J4SFA0eTQyOUpDTE9SZU5OY2xNbnZjZ0oxYUU2OU9QNlAyUW85ODktaUhLRWZmdjg4aTlhMTBRemlEYlYzT3B1VUpOZUZCLUttZ2V4M3BwbVc4YVNmX2pnWUhMdnZpNUY5SlpwTTZlZ0JUNDhKcVRtZkp0dWpVQlFwMHYteGY2ZnR3RTZFUVZWZ1lBNHVhaEZCSFM4bUlTN1ZEYWxLWks3SV9NbE5RdUVaN3RBLXJwLVVDQkt3STFJN2xNaGUyZlVIMlhtQQ?oc=5",
+      "summary": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Rebounds Amid Tanker Attacks In The Middle East&nbsp;&nbsp;",
+      "content": "Natural Gas, WTI Oil, Brent Oil Forecasts â Oil Rebounds Amid Tanker Attacks In The Middle East\nNatural gas rebounds as an LNG tanker was attacked in the Middle East.\nNatural Gas Gains Ground As Traders Focus On Global LNG Supply Risks\nNatural gas rebounds as an LNG tanker was attacked in Hormuz. Attacks on LNG tankers may raise demand for U.S. LNG, providing support to natural gas prices.\nThe nearest resistance level for natural gas is located in the $3.65 â $3.68 range. This resistance level has been tested many times and proved its strength. If natural gas manages to settle above the $3.68 level, it will head towards the next resistance at $3.85 â $3.88.\nOn the support side, a move below the 50 MA at $3.58 will push natural gas towards the $3.50 level. If natural gas declines below $3.50, it will head towards the support at $3.40 â $3.43.\nWTI Oil Rebounds As Traders Focus On Tanker Attacks\nWTI oil gains some ground as traders focus on rising tensions in the Middle East. Iran continues to attack tankers in the region. Recently, these attacks moved beyond Hormuz. Iran is trying to push oil prices higher as itâs economy is under strong pressure from sanctions and the naval blockade.\nAccording to recent reports, Iran declared a national holiday to save fuel as the naval blockade hurt supplies. Iran produces crude oil but cannot meet domestic demand without fuel imports.\nAccording to Iranâs Foreign Minister Araghchi, the conflict may escalate at any moment. That said, it is not clear whether Iran is ready to raise stakes by attacking U.S. forces or oil-related infrastructure in the region.\nU.S. Vice President Vance has recently said that the risks were not at a level justifying major combat operations. At this point, the market does not believe that U.S. is ready to restart the military operation against Iran.\nCurrently, WTI oil is trying to settle above the $82.00 level. In case this attempt is successful, WTI oil will head towards the nearest resistance level, which is located in the $83.00 â $83.50 range. A successful test of this level will push WTI oil towards the resistance at $87.50 â $88.00.\nOn the support side, a move below the $81.00 level will open the way to the test of the psychologically important $80.00 level. If WTI oil settles below $80.00, it will head towards the support at $78.50 â $79.00.\nEvery new Natural Gas analysis as it publishes, today&#x27;s technical signal and key levels, live price â on one page.\nBrent oil has also gained some ground as traders remained focused on tanker attacks in the Middle East. Iâd note that Iranâs attacks have failed to provide sufficient support to oil prices in recent weeks. The market believes that U.S. will force Iran to accept a deal by using sanctions and the naval blockade. Such a deal would be a bearish catalyst for oil markets.\nThe nearest resistance level for Brent oil is located in the $91.00 â $91.50 range. If Brent oil climbs above the $91.50 level, it will head towards the resistance level, which is located in the $95.50 â $96.00 range. On the support side, a move below the $90.00 level will open the way to the test of the support at $86.50 â $87.00.\nIf youâd like to know more about how commodity markets work, please visit our educational area .\nVladimir is an independent trader, with over 18 years of experience in the financial markets. His expertise spans a wide range of instruments like stocks, futures, forex, indices, and commodities, forecasting both long-term and short-term market movements.",
+      "published": "2026-12-09T01:53:40+00:00",
+      "source": "GN Energy",
+      "sources": [
+        "GN Energy"
+      ],
+      "source_count": 1,
+      "category": "energy",
+      "category_zh": "能源",
+      "stars": 3,
+      "score": 14.3,
+      "is_hypothetical": false,
+      "why_important": "能源相关事件通常直接影响油价、航运与通胀预期。",
+      "possible_impact": "可能影响：原油 / 能源股 / 油运 及相关产业链。",
+      "assets": [
+        "原油",
+        "能源股",
+        "油运"
+      ]
+    },
+    {
+      "title": "LNG Exports Could Lift Canadian Gas Prices to U.S. Levels, Not Asia's - Crude Oil Prices Today | OilPrice.com",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOWUyczd2X3lmM0dQc2xIRU51SHRrbU5sVldQbEoySklyLTVHenNWTVZmQkhra0NYQTlBYWxQXzFfSXJlQ3JTRGJBYXEwNG5tLXhySFdURFZiUHNzZWpsUVYwSHlnMWxIb0VjWlBVNnpNWkNFcWhZUWhzc2tMeTg3R3hpZ0lfdWNJQW5OZTk5eUJkc2lUdmF6U3lKeVdHajk2NnRNYkhLeTkyam10VzN3?oc=5",
+      "summary": "LNG Exports Could Lift Canadian Gas Prices to U.S. Levels, Not Asia's&nbsp;&nbsp;Crude Oil Prices Today | OilPrice.com",
+      "content": "LNG Exports Could Lift Canadian Gas Prices to U.S. Levels, Not Asia's | OilPrice.com\nIndia Eases Chinese Tanker Ban as Shipping Costs Soar\nU.S. Sanctions Oil Smuggling Network With Russian Ties\nU.S. Residential Solar Installations Hit a Six-Year Low After Tax Credits End\nRussia Earned $525 Million from Fuel Sales in Europe Even After 2026 Ban\nUAE’s Alterra Bets on AI Power Demand with $1.6 Billion Climate Fund\nGrid Constraints Prompt Frequent UK Warnings of Tight Power Supply\nTotalEnergies Threatens to Sue Germany Over Offshore Wind Reform\nChina Set to Receive First Venezuelan Oil Since Maduro’s Capture\nQatari LNG Tanker Ablaze After Strike in Strait of Hormuz\nBrent Crude Slips Below $90 as Traders Shrug Off Tanker Attacks\nAbu Dhabi's XRG, Aramco-Backed MidOcean Weigh Joint Bid for Santos\nRussia Bans Power Grid Data as Ukrainian Drones Close In\nTatneft Caps Fuel Sales as Ukrainian Drones Cripple Russian Supply\nVestas Shares Plunge 15% as Another V236 Blade Breaks at Sea\nU.S. Diesel Prices Dip Below $5.50 for First Time Since August\nU.S. Strikes Tanker Trying to Breach Blockade Against Iran\nEuropean Gas Falls Below €80 for First Time Since October\nUK Power Grid Issues Fresh Warning as Wind Generation Slumps\nTanker Attacks Beyond Hormuz Threaten Gulf Oil Export Recovery\nCyberattack Forces LG Energy Solution to Halt Battery Production Worldwide\nChina’s Offshore Wind Power Capacity Smashes Through 50 GW Milestone\nOil Prices Edge Higher as Fresh Tanker Attacks Rattle Markets\nRenewables Hit Record 65.4% Share of Germany’s Power Generation\nUK Mulls Changes to Wind Power Trade to Slash Grid Balancing Cost\nEurope Targets Fuel Supply to Russia in Meeting on Shadow Fleet Deterrence\nUK Approves 16 Battery and Pumped Hydro Storage Projects\nMacquarie Sees 3 Million Bpd Global Oil Surplus in 2027\nRussia Ramps Up Arctic LNG Shipments to Asia Ahead of EU Ban\nEurope Is Burning Through Its Gas Reserves at the Fastest Pace in a Decade\nIndia’s Gasoline Benchmark Falls 28% but Pain at the Pump Persists\nArgentina Targets Four More Firms Over Falklands Oil Development\nOil Prices Slide Despite Escalating Attacks on Gulf Energy Infrastructure\nDangote Eyes Third Megarefinery as European Refiners Retreat\nIndonesia Claims $200 Billion Rare Earth Discovery but Offers Few Details\nAsia Turns to Coal as Europe Is Forced to Buy Expensive LNG\nLNG Exports Could Lift Canadian Gas Prices to U.S. Levels, Not Asia's\nCanada's LNG export expansion could double or triple domestic natural gas prices, adding up to C$1.9 billion annually to residential energy bills.\nCanada's abundant gas supply and existing pipeline exports to the U.S. should initially shield domestic consumers from soaring global LNG prices.\nOttawa's ambitious 2040 LNG export target risks replicating Australia's experience, where domestic gas prices tripled following large-scale LNG development.\nCanada's new LNG export plants are likely to raise what Canadians pay for natural gas, but not to anywhere near what Asia and Europe pay. Gas in Alberta now costs less than half the U.S. price and about one-twentieth of what Asian buyers pay for LNG. LNG Canada, the country's only operating export terminal, can ship about 1.8 Bcf/d , less than a tenth of Canadian production. When the Iran war pushed Asian LNG prices to their highest since December 2022 in September, Alberta prices stayed below 2 Canadian dollars per gigajoule .\nEconomist Jim Stanford calculates in a new report for the Centre for Future Work that six West Coast LNG projects would lift Alberta gas from 1.65 Canadian dollars per thousand cubic feet this year to between 3.30 and 4.95. That would add 1 billion to 1.9 billion Canadian dollars a year to residential bills, and at the top of that range, Alberta gas would cost about the same as U.S. gas at Henry Hub. Stanford based the estimate on how domestic gas prices moved in Australia and the United States after they started exporting LNG in bulk.\nThe United States exports more LNG than any other country and sends about 20.9 billion cubic feet a day to its export terminals. Yet its gas has remained cheap through the war. When fighting in the Middle East doubled spot LNG prices this year, Henry Hub held steady . In mid-November, LNG delivered to Northeast Asia sold in the low 30s of U.S. dollars per million Btu, European gas at 29.50 and Henry Hub at 3.20. Stanford calculates that Henry Hub has risen about a third since 2016 as LNG exports grew. Export terminals can liquefy only as much gas as they were built to handle, so the wartime spike in Asia and Europe couldn't pull more American gas overseas.\nCanada produces far more gas than it uses and sends much of the surplus to the United States. Last year it produced a record 21.29 Bcf/d , and on November 17 about 5.9 Bcf/d was flowing south by pipeline. New West Coast LNG plants can draw their supply from that U.S.-bound gas, leaving untouched the gas Canadians use. Australia's east coast had no pipeline exports to divert, so its LNG plants drew on gas that had been reserved for Australian homes and businesses.\nCanada is most likely to face Australia's problem, with home prices tied to what Asian buyers pay, if it reaches Ottawa's 2040 export target, which is more than twice the size of the six projects now being built. Gas prices on Australia's east coast have tripled since Queensland began exporting LNG in 2015. The three Gladstone terminals ship more gas than the region burns at home, and the exporters and their partners influence almost 90% of its proven and probable reserves. One of those terminals is operated by Santos, the company Abu Dhabi's XRG and MidOcean Energy are now discussing a bid for. Canberra brought in export controls in 2017 and a temporary price cap in December 2022 to protect domestic buyers.\nStanford's six projects would send 6.32 Bcf/d abroad, a quarter to a third of future Canadian supply and only slightly more than the 5.9 Bcf/d recently flowing south. Stanford calculates that the federal 2040 target would take exports to 13.2 Bcf/d, more than twice the volume now flowing south by pipeline. Canada is expected to reach about 33 million tonnes a year of LNG capacity by 2030, and Wood Mackenzie says it will fall well short of Carney's goal of 100 million tonnes.\nCanadian producers are still looking abroad for the prices they can't get at home. Tourmaline, the largest, planned to sell an average of 213,000 MMBtu a day in 2026 at prices linked to European and Asian benchmarks, rising to 333,000 by the end of 2028 . In November, it expanded its supply deal with Centrica and signed a new one with Germany's SEFE. Canadian Natural, the second largest, agreed to buy Advantage Energy for C$2.53 billion with AECO prices still weak .\nThe 2040 export volumes that would put Canada in Australia's position are still a government target. Stanford wants the Canada Energy Regulator to weigh domestic price effects before it approves new export licences, and he wants producers required to supply the home market at reasonable prices. Australia's export controls and price cap were implemented only after its prices had already risen.\nQatari LNG Tanker Ablaze After Strike in Strait of Hormuz\nGrid Constraints Prompt Frequent UK Warnings of Tight Power Supply\nUAE’s Alterra Bets on AI Power Demand with $1.6 Billion Climate Fund\nEU Gas Storage Retreat Leaves Europe Exposed to LNG Prices\nEU Gas Storage Retreat Leaves Europe Exposed to LNG Prices\nSoaring Freight Costs Wipe Out Asian Refiners’ Profits\nBrent Breaks Below $90 as the 2027 Demand Outlook Darkens\nThat email address is already in the database. Please login to your account to post your comment, or enter a different email address to continue with your comment & account creation.\nPlease understand that, by submitting this form, you will be creating a free OilPrice.com account, and therefore agree to abide by our Terms of Use . Your details will be stored in our database and shared with our third party mailing list provider. You will be sent an email containing a link that will ask you to generate a new password - please follow the link to complete your OilPrice account activation.\nWe will save the information entered above in our website. Your comment will then await moderation from one of our team. If approved, your data will then be publically viewable on this article. Please confirm you understand and are happy with this and our privacy policy by ticking this box. You can withdraw your consent, or ask us to give you a copy of the information we have stored, at any time by contacting us .\nRussia Nears a Second Gas Route to China as Europe Closes Its Market\nNew Canadian Pipeline Would Export LNG from the Beaufort Sea\nOil Prices Tumble as Demand Fears Overshadow Hormuz Risks\nBy signing up to our newsletter, you agree for your email address to be shared with our third party mail providers.\nThe materials provided on this Web site are for informational and educational purposes only and are not intended to provide tax, legal, or investment advice.\nNothing contained on the Web site shall be considered a recommendation, solicitation, or offer to buy or sell a security to any person in any jurisdiction.\nMerchant of Record: A Media Solutions trading as Oilprice.com",
+      "published": "2026-12-09T01:00:00+00:00",
+      "source": "GN Energy",
+      "sources": [
+        "GN Energy"
+      ],
+      "source_count": 1,
+      "category": "energy",
+      "category_zh": "能源",
+      "stars": 3,
+      "score": 14.3,
+      "is_hypothetical": true,
+      "why_important": "含假设 / 演习 / 推测成分，实际落地前影响力有限，已降权。",
+      "possible_impact": "可能影响：原油 / 能源股 及相关产业链。",
+      "assets": [
+        "原油",
+        "能源股"
+      ]
+    },
+    {
+      "title": "Why France is betting billions on nuclear power amid Europe’s energy crisis",
+      "link": "https://www.aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis?traffic_source=rss",
+      "summary": "Macron wants to reduce France&#039;s dependence on fossil fuels, but the first new reactor is more than a decade away.",
+      "content": "Share Why France is betting billions on nuclear power amid Europe’s energy crisis on social media\nFrench President Emmanuel Macron takes part in a meeting of the Nuclear Policy Council (CPN) dedicated to the new EPR2 nuclear program, at the Elysee Palace, in Paris, on December 8, 2026 [AFP]\nFrench President Emmanuel Macron announced plans to build eight additional nuclear reactors, bringing the total number of planned next-generation reactors to 14, in what he described as a “real revolution, the likes of which we have not done since the ’60s or ’70s”.\nOn Tuesday, the French president said he is seeking to finalise the project he views as a defining part of his presidency before his mandate ends in May 2027, marking France’s energy development as a cornerstone of his legacy in the Elysses.\nlist of 3 items list 1 of 3 France’s Macron announces major nuclear energy expansion\nlist 2 of 3 UN Security Council plans record 11th poll to agree on new UN chief\nlist 3 of 3 Iran reaffirms nuclear red lines amid calls for diplomacy\n“Over the past five years, we have essentially decided to launch the largest energy project of the century,” Macron said in a video shared after a meeting of the state’s Nuclear Policy Council.\nAnd with France supplying electricity to countries across Europe, the success or failure of Macron’s nuclear ambitions could have consequences far beyond its borders.\nFor a country already grappling with mounting public debt, the expansion represents a considerable financial and technological gamble. The first six reactors alone are expected to cost 72.8 billion euros ($78.95bn), with the first due to begin generating electricity in 2038.\nOn Tuesday, Macron unveiled the locations for eight new nuclear reactors as part of a decades-long effort to expand France’s electricity generating capacity.\nThe reactors will be built in pairs at Chinon in western France, Nogent-sur-Seine near Paris, Blayais in the southwest and Creys-Mepieu in the southeast.\nMacron first outlined plans to build six new reactors and study the feasibility of another eight in February 2022, marking a major reversal in French energy policy as Paris had previously sought to reduce nuclear power’s share of electricity generation to 50 percent by 2035.\nMacron said on Tuesday that he has also asked state-owned energy utility Electricite de France (EDF) to decide by 2030 on the need for another six on top of the 14 planned.\nEDF is set ‌to make ⁠a final investment decision on the first six, estimated to cost a combined 72.8 billion euros ($78.95bn) at 2020 values, before the end of the year.\nThat could bring the total number of new reactors to 20.\nAccording to the World Nuclear Association, France is the world’s largest net exporter of electricity due to its very low cost of generation – thanks in large part to its 57 nuclear reactors – and earns more than 3 billion euros ($3.3bn) per year.\nThe announcement comes as Macron approaches the end of his second and final consecutive presidential term in May 2027, seeking to cement a shift in French energy policy that could outlast his presidency by decades.\nWhile nuclear power accounts for roughly 70 percent of France’s electricity generation, electricity represents just one part of the country’s overall energy consumption.\nFossil fuels still account for 60 percent of the energy France consumes, a figure Macron said on Tuesday he wants to halve by 2035.\nIn 2021, the country’s grid operator said France must build 14 new nuclear reactors alongside a surge in renewable investment to meet its carbon-neutral goals at the cheapest cost.\nAchieving that would require a significant shift towards electric vehicles, electric heating and the electrification of industrial processes traditionally powered by fossil fuels.\n“This decision on the eight new reactors is the choice of sovereignty, of independence. It is the choice of competitiveness, job creation, climate, and decarbonization,” Macron said.\nThe rapid development of artificial intelligence (AI) has added another source of demand for electricity.\nIn February 2025, Macron announced 109 billion euros ($118.5bn)  in AI investment commitments in advance of a summit in Paris, touting France’s abundant supply of low-carbon electricity as a competitive advantage in the global race to develop AI.\nBut most of the country’s existing nuclear fleet was built in the 1980s and 1990s, meaning many will be approaching or exceeding 60 years of operation by the middle of the century.\nWhile the expansion supports Macron’s drive to re-industrialise France with low-carbon electricity, the reactors’ reliance on water raises questions about climate change amid a surge in demand from AI.\nFounder of Beyond Nuclear Linda Gunter says nuclear energy investments are a difficult investment “under climate change conditions, as France has already discovered”. EDF temporarily shut down two nuclear reactors during Europe’s summer as the country grappled with heatwaves and limited available water needed for cooling.\nAs one of Europe’s largest electricity producers, France supplies power to neighbouring countries through an interconnected network of electricity grids, helping meet demand when domestic production elsewhere falls short.\nThe announcement comes as governments in Europe, but largely around the world, grapple with how to secure affordable energy supplies while meeting climate commitments and accommodating growing electricity demand from industries such as artificial intelligence.\nAlso on a geopolitical level, Washington and Israel’s war on Iran and Russia’s ongoing invasion of Ukraine have led energy prices to skyrocket, shocking citizens across the European bloc, sending many to the streets in protests against rising costs .\nFrance still remains heavily dependent on imported fossil fuels to power its cars, heat its homes and run parts of its economy, leaving it exposed to international energy crises.\nBut even if France delivers its new nuclear reactors on schedule, they will do little to alleviate the continent’s immediate energy concerns.\nMacron wants to halve the share of fossil fuels in France’s energy consumption by 2035. The first of his new reactors is not expected to generate electricity until three years later.",
+      "published": "2026-12-08T21:09:23+00:00",
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "source_count": 1,
+      "category": "europe",
+      "category_zh": "欧洲",
+      "stars": 3,
+      "score": 14.3,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Germany's Thyssenkrupp warns of cash burn as auto crisis hits hard - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaENsdW5tZUV3cF9PMWtBRF9YSWVvaThSRDBKaDRsc1JjdTR3OXJnNnpyYUwtZXRKeUVrTDZ1dmRTTkgyajRsczREYjNFcUxKTTFhUDNZa0xhVmhZNk5pM2xsZjNCMnQ4UzNCYklqZGllVVlSYVVNUXc1bXRGNFBQaWxmMURhdjVTREdKZ2RYQndiTTZ4dFlKWDktVG5kUmlJVmVTajdtZkEzaVRRaUx2T09UYWs?oc=5",
+      "summary": "Germany's Thyssenkrupp warns of cash burn as auto crisis hits hard&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-08T16:04:22+00:00",
+      "source": "Reuters Markets",
+      "sources": [
+        "Reuters Markets"
+      ],
+      "source_count": 1,
+      "category": "europe",
+      "category_zh": "欧洲",
+      "stars": 3,
+      "score": 14.2,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "China & Taiwan Update, December 8, 2026 - Institute for the Study of War",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZlBudl90VnVPMGNBMG1XVGhBOXNhbEJDNFZNWVhmcWswSmVvU2JBUW9WTVU5S25WcVRscEUzaXVFS0JxTi1fZGpWckpRcHZKMzQwd280eU1oRERqN0VtU3ZIaWoxY0FBS1FSU2RrTlJsU1BHOGxlWjY4eXo4WTNYQnFBTi1XR1BEQ1JGYXRIODE?oc=5",
+      "summary": "China & Taiwan Update, December 8, 2026&nbsp;&nbsp;Institute for the Study of War",
+      "content": "",
+      "published": "2026-12-08T21:52:36+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 14.1,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响：A股 / 港股 / 人民币 / 台积电 / 半导体 / 亚太市场 及相关产业链。",
+      "assets": [
+        "A股",
+        "港股",
+        "人民币",
+        "台积电",
+        "半导体",
+        "亚太市场"
+      ]
+    },
+    {
+      "title": "Democrats say they’re close to deal with White House to stop funding Iran war - The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVUxhM0xwd0J1SkI5aVlNbGtqMEt2bTNuN0sxbkxTZFdPNEpLeUQtbGpacHk2U0M3WTlHOFgzOGZVR25ZTnVPMzlGSjdqUlo2X3piWHljRnZ1TDBZblp4VTZHc3BWejYyLUVYZlZjM2lzNXd5dk9HZERBNGVrV24tR3kxN0xxTTc4eVIyM2xMWUdEemJqdGo2ZXVkYzljakhjYzBiRk9Zelg3V3IzVE9leWx6aldrbGNra3I3T2d4WQ?oc=5",
+      "summary": "Democrats say they’re close to deal with White House to stop funding Iran war&nbsp;&nbsp;The Washington Post",
+      "content": "",
+      "published": "2026-12-09T02:05:13+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics",
+        "Guardian World"
+      ],
+      "source_count": 2,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 14.1,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "North Korea: Kim Jong Un turns to crowdfunding to build his warships - CNN",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdjdvLW8wb2owU3dyUkthSkxqaS1WV1hhanhxOERQRXJ5MWhWVkVFd2RFZDBMQUUzVXE3WXgwbmZPcS1YU2NscjNKdjlvcUNvc0NBTkhfaVNldkxSOWg1MHVGQ3FNMlFHbUpsX2RmOHNMM1hFUlFjSHlHVGZzeTc4cTVnTktFYnpDS1hJU0RvOGN5RlRCbnc?oc=5",
+      "summary": "North Korea: Kim Jong Un turns to crowdfunding to build his warships&nbsp;&nbsp;CNN",
+      "content": "North Korean leader Kim Jong Un inspecting the destroyer Choe Hyon at an undisclosed location in North Korea in March\nNorth Korea has been crowdfunding donations to finance the construction of warships, a state television broadcast revealed, as strongman leader Kim Jong Un continues his push to transform Pyongyang’s navy .\nThe heavily sanctioned and reclusive nation has gone to extreme lengths to fund Kim’s growing military and nuclear ambitions –– including through cyberattacks and cryptocurrency theft that US officials and analysts say have netted the impoverished state billions of dollars in violation of international law.\nIt’s also been asking its people for cash. Video shown on state-run KCTV last week showed families making donations to state projects, including warships, through a smartphone app. One clip showing a smartly dressed little girl effortlessly using the app while sitting on her mother’s lap.\nNorth Korean propaganda regularly calls on citizens to support and build up the state, couching the regime’s need for cash as a patriotic exercise.\nIn addition to funding the country’s defense development, citizens can use the app to donate to other infrastructure and education projects, including sports, railways and rural construction, according to KCTV.\nNew students attend class at the Pyongyang Middle School No. 1 in the capital of North Korea on April 1, 2019.\nHow North Korea built the world’s best army of hackers\n“The education funding project using electronic payment methods have been actively underway since 2024,” Park Yong Sin, head of the project, told KCTV. A clip of a smartphone screen showed how many people had donated (2,500) alongside comments from donors.\nOne woman interviewed by KCTV said she was donating to fund school meals. CNN could not verify the veracity of the report.\n“The Kim regime’s call for digital donations to build warships is part patriotic propaganda campaign, part revenue generation by a state that lacks a modern tax system,” said Leif-Eric Easley, a professor at Ewha University in Seoul.\nCommunist North Korea officially abolished its public tax system in 1974, but analysts say citizens are expected to make regular contributions to the local government, companies or schools, in the form of money, essential goods or labor.\n“But the North Korean people face more serious forms of extraction. The state coerces people to work in mines, on construction sites, and on farms, while entrepreneurs often pay bribes to operate their businesses,” Easley said.\nSecretive North Korea is well known for extreme censorship and tightly controlling the daily lives of its citizens to the extent where most have no access to the outside world . But a 2024 report from the Korea Institute for National Unification, based in South Korea , suggests that more than 6 million individuals in the country – around 22% of the population – owned a phone in 2020, using data from the International Telecommunications Union.\nNorth Korean leader Kim Jong Un attends the commissioning ceremony of the destroyer \"Kang Kon\", in North Korea, on September 6, 2026\nNuclear-capable warship that capsized when launched finally joins North Korea’s fleet\nThe market “has progressed significantly over the last few years,” with at least 24 different smartphone brands and hundreds of domestic apps available, said a May report from NK Tech Lab\nBut smartphone use remains heavily regulated, monitored and restricted.\n“Smartphones are usually tools of individual empowerment and social networking, but Pyongyang uses them as instruments of economic manipulation and social control,” said Easley.\nA North Korean smartphone app, which can be used to make donations to state projects, according to state media.\nKim has made upgrading the country’s naval capabilities a national priority.\nThe North Korean naval fleet has long been eclipsed by South Korean and United States naval forces, which have modern warships and submarines with sophisticated electronics and powerful missile launch capabilities.\nKim’s aim is to transform Pyongyang’s navy into a “nuclear armed force” to deter its adversaries. New naval bases are being constructed on the country’s east coast to host an expanding fleet, Kim said in September, according to state media KCNA.\n“North Korea is building up its navy, financing weapons programs with stolen cryptocurrency, and procuring dual-use components through networks in China. It has also received Russian military technology in violation of UN sanctions in return for supporting Putin’s war on Ukraine,” said Easley.\nKim Jong Un ahead of boarding his private train for a State visit to China on November 30, 2026.\nWeeks after ghosting Trump, North Korea’s Kim gets the red carpet treatment in China. Here’s why that matters\nEarlier this year, the country commissioned its second modern guided-missile destroyer — the vessel had previously capsized upon launch — with Kim saying at the time that it represented a new chapter in North Korea’s military history and that its navy has “put an end to over 70 years of its stagnation.”\nKim has called for North Korean shipyards to turn out two new surface ships a year, including cruisers double the size of the new destroyer. North Korea has also claimed to be building a large nuclear-powered attack submarine , equal in size to the US Navy’s attack subs.\nCNN’s Brad Lendon and Jessie Yeung contributed reporting.",
+      "published": "2026-12-08T23:00:17+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 14.1,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "EU proposes ban on crypto exchange KuCoin in Russia sanctions package, document shows - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamdZTlM2NEJOQkNMOGp0a0xtWW1zSmhhVTZuY1dtZEZSSzVhUFUwaWxZSmhKbUxSaXBZV29qOWl3Nld5a0c0bWdFcDBWa0NHNnZxNTVnYklsRHMzRUV5V3QzVmRnYk05SFNaTW1JMkVoTnBXUGRsR2tEUEF5b3lXeE44UzYyTnBMU2x3WG9UQTBWR0FBTFJSTW9VckNjUGFkTV80dnFEMkpUUFVzU192VGdvYks?oc=5",
+      "summary": "EU proposes ban on crypto exchange KuCoin in Russia sanctions package, document shows&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-08T18:06:37+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 14.0,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic - AP News",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ2tDUEJOclNqdXRucW1PTjdaRFhZaVNqelRzWW1GZXNHOVJhQ1RXQWtKMEdsbmFCeGtrazExUS1vUmc3anZRVk94MU5oaWtYVlViYktRZTNJU3ZpVFVwejNCQ2FLUHJXaERhUlRNVzlUVURsd1BodWhkSEJsMklrcVdVckhzS2cyUmgxeU54VnhhTDJkNGln?oc=5",
+      "summary": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic&nbsp;&nbsp;AP News",
+      "content": "",
+      "published": "2026-12-08T14:57:27+00:00",
+      "source": "AP World",
+      "sources": [
+        "AP World"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 14.0,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响：原油 / 能源股 及相关产业链。",
+      "assets": [
+        "原油",
+        "能源股"
+      ]
+    },
+    {
+      "title": "Could China hold the key to ending the Russia-Ukraine war? - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMDIwMnR1NmRwMmQ0alZPQ2FaUWxRWTJVSm5Ib0FGekpOVk4xUDBpU2lmckJKSWo3OEo3R0x3WU5iVnFSelFjaHhPY2Z5bGp3MTh0LW8yb1Q4WEY4c29peVM0SGV2a3c4QjNZd2owWG5vUEtLOFFPWVAxVE5hRDZKNUR4UlNRX3g1bk5EVGZrbVVRRDZrRXZwNkNYV1dhRngteE5ud0ZWcHF1c2tw0gGyAUFVX3lxTE9hVXlQU2V1dUxZYnZ4alFDdGJYbTFoZEU2cFJ2VzlYaXFpMHdGMldRSFQybFFwSXJMcFhmYy1Rb0hNLUpIeXMwTFhlY2ExX3RDWTBBblR3MTVncjczOWJKQW1FNFkzQ3NIbFRDbVQ5eUYtNkUzM2pTTW1Cdk1DTGduWEZUbHlTTlN2ZlhnT3FGdHR2ejZUZjhVWU5YLWFpZndfWUJjek5zUmFlM3N2VjBuLVE?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOMDIwMnR1NmRwMmQ0alZPQ2FaUWxRWTJVSm5Ib0FGekpOVk4xUDBpU2lmckJKSWo3OEo3R0x3WU5iVnFSelFjaHhPY2Z5bGp3MTh0LW8yb1Q4WEY4c29peVM0SGV2a3c4QjNZd2owWG5vUEtLOFFPWVAxVE5hRDZKNUR4UlNRX3g1bk5EVGZrbVVRRDZrRXZwNkNYV1dhRngteE5ud0ZWcHF1c2tw0gGyAUFVX3lxTE9hVXlQU2V1dUxZYnZ4alFDdGJYbTFoZEU2cFJ2VzlYaXFpMHdGMldRSFQybFFwSXJMcFhmYy1Rb0hNLUpIeXMwTFhlY2ExX3RDWTBBblR3MTVncjczOWJKQW1FNFkzQ3NIbFRDbVQ5eUYtNkUzM2pTTW1Cdk1DTGduWEZUbHlTTlN2ZlhnT3FGdHR2ejZUZjhVWU5YLWFpZn",
+      "content": "Could China hold the key to ending the Russia-Ukraine war?\nSeveral European leaders, including Poland’s prime minister, are meeting with Chinese President Xi Jinping and are pushing Beijing to help bring an end to Russia’s war in Ukraine. Al Jazeera’s Katrina Yu reports.\nShare Could China hold the key to ending the Russia-Ukraine war? on social media",
+      "published": "2026-12-08T15:30:55+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 14.0,
+      "is_hypothetical": true,
+      "why_important": "含假设 / 演习 / 推测成分，实际落地前影响力有限，已降权。",
+      "possible_impact": "可能影响：A股 / 港股 / 人民币 及相关产业链。",
+      "assets": [
+        "A股",
+        "港股",
+        "人民币"
+      ]
+    },
+    {
+      "title": "Will the Stock Market Crash in 2027? - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZNmV0SG1nX0NwdEVWdjN4OXVDVnRRV1lmdU9xVHJ2VVVUWnhxUFFONVdFZVY0a3ZqbkU0RFhiQWl2WFVQbW9iVFVBRVlWZ3plSG8tODQ0ZEZMQW5tYmNXWGVSa3VZMy1qcFFRRQ?oc=5",
+      "summary": "Will the Stock Market Crash in 2027?&nbsp;&nbsp;Nasdaq",
+      "content": "",
+      "published": "2026-12-08T15:00:00+00:00",
+      "source": "GN Markets",
+      "sources": [
+        "GN Markets"
+      ],
+      "source_count": 1,
+      "category": "markets",
+      "category_zh": "市场",
+      "stars": 3,
+      "score": 14.0,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "European shares rise as lower oil supports sentiment; Thysenkrupp falls - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZHRrQmJIN1dqV2t4SHdseWRkNTNCSXFiQTVOZGhfQWNFVDdyNVhHQTQySmNxM3ZjUjhqM080MlA3V1NvaFNlVlp2bmlDdTAzNEUtd1Ytb1JzdHZfd2JGbENtRnlORjR6NzNwVXVZRDJnRUs5NDA5THZRMmh0a1JPWUVldVFKb0ZFSDUwa1JhWWMwOFpuaTlDUXpXUENrb0E3bm5SWmZCXzJKSjlDLW5TOW1QQ0tKeTV4aFE?oc=5",
+      "summary": "European shares rise as lower oil supports sentiment; Thysenkrupp falls&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-08T08:28:58+00:00",
+      "source": "Reuters Markets",
+      "sources": [
+        "Reuters Markets"
+      ],
+      "source_count": 1,
+      "category": "europe",
+      "category_zh": "欧洲",
+      "stars": 3,
+      "score": 13.9,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响：原油 / 能源股 及相关产业链。",
+      "assets": [
+        "原油",
+        "能源股"
+      ]
+    },
+    {
+      "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83TVlKT0t6Z2M4OXNjY1BRemN5X0NkbFBQV0p6ZWxOZTgzclg3VjFxdmh2RklkNG9fNEJ5R2w1RWliTEpFRlFibVRoRHVBY2swRmJveDdleE5IcWJkRUk3emhXLVRjbDNhcWxOLUZZNNIBdEFVX3lxTE9rMlBpQWF6UjdvT1lySDNrRE9YbF9TaS01MWEzUkpaRVpNWW1uaWVMUmlQY1Z2U1d5TFhrZWNocGpycVo0ckJKRVpjaTdla0dEUWRLRlBWUlpxSUJPWFVNWERYYV9ZNjdZU2x6U0xUVVRrR0c2?oc=5",
+      "summary": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran&nbsp;&nbsp;<font",
+      "content": "LNG tanker attacked in Hormuz; Vance talks U.S. strategy on Iran\nAn outbound liquefied natural gas tanker caught fire after being struck by an &#x27;unknown projectile.&#x27;\nIran&#x27;s foreign minister, Abbas Araghchi, said the peace deal is dragging because of the lack of trust when dealing with the U.S.\nU.S. Vice President Vance on Monday said the risk to U.S. troops at present &#x27;is not at a level where major combat operations are justified.&#x27;\nWASHINGTON DC, UNITED STATES - DECEMBER 7: US Vice President JD Vance speaks during a press conference on the activities of a White House anti-fraud task force at the Eisenhower Executive Office Building in Washington, D.C., on December 7, 2026.\nAn outbound liquefied natural gas tanker caught fire after being struck in the Strait of Hormuz by an \"unknown projectile&#x27; on Monday, as hostilities escalated in the energy chokepoint.\n\"The LNG tanker has suffered a fire onboard which has not yet been fully contained,\" U.K. Maritime Trade Operations said, adding that the crew is safe and no environmental damage has been reported.\nThe incident comes on the back of the U.S. military disabling a commercial tanker in the Gulf of Oman on Sunday for trying to breach its blockade. Attacks on vessels transiting through the Strait of Hormuz have escalated in recent weeks, as mediators are still struggling to revive stalled peace talks.\nIran&#x27;s foreign minister Abbas Araghchi, speaking with Tucker Carlson on Monday, said that the peace deal with the U.S. is dragging because there is a lack of trust. \"This time, we want this war to be ended, in a way that it is not repeated anymore,\" he said.\nU.S. Vice President JD Vance on Monday said that despite accelerated activity, the administration was confident that it could ensure the \"free energy flow\" coming out from the Gulf.\nThe risk to American troops at present \"is not at a level where major combat operations are justified,\" Vance said, in response to a question on whether the military conflict with Iran was at risk of escalating, following multiple drone and missile strikes.\nMeanwhile, U.S. Treasury Secretary Scott Bessent said that the Iranian regime would lose \" ALL oil income by the end of the month.\" His comments come after a CENTCOM estimate on Sunday that the U.S. military&#x27;s naval blockade has prevented Iran from exporting more than $35 billion worth of crude oil during the blockade enforcement this year.\n\"Where we stand today is kind of like no peace, no war zone, which means that a lot of the alleged fleets are staying off the coast of Oman,\" Parash Jain, global head of transport and logistics research at HSBC, told CNBC&#x27;s &#x27; Squawk Box Asia &#x27; on Tuesday.\nHe added that as a result, ship-to-ship oil transfers, which used to take up to 10 days before the Iran war, can now take 23 to 24 days. Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while increasing the risk premium on vessels, Jain said.\n--CNBC&#x27;s Anniek Bao contributed to this article.\nChoose CNBC as your preferred source on Google and never miss a moment from the most trusted name in business news.",
+      "published": "2026-12-08T07:53:49+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 13.9,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响：原油 / 能源股 / 油运 及相关产业链。",
+      "assets": [
+        "原油",
+        "能源股",
+        "油运"
+      ]
+    },
+    {
+      "title": "Far-right party takes power in a German state for the first time since World War II - AP News",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5",
+      "summary": "Far-right party takes power in a German state for the first time since World War II&nbsp;&nbsp;AP News",
+      "content": "",
+      "published": "2026-12-08T04:06:58+00:00",
+      "source": "AP World",
+      "sources": [
+        "AP World",
+        "BBC World"
+      ],
+      "source_count": 2,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 13.9,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ2Rjel9kT25JUVRpQkwtWDFoYlgxQnNzZk94eU43dk95dFRsbjhLRGlod2NodWxONGpPY1Aza2xpSDc2UUJJTFN5QkRYZEJ1R0tZVDI1Mkg2YWpCLVk2V1IxcGhndml3RzZLVzJfQlJZWXl5RXVWdUFCenBUWFdVbzFIZ3daNFRxSTg1QkxqQm5XR2VwTkNxQXhpRjNRRk9TLVV0NUc5ZWdDOFlDYlg1eUh30gG3AUFVX3lxTE5YWl9YQWo1b3hXUUphTW1oZWNDeXhfT3AyaDliWmcxM0FZUGpzZ0tKSEtxOWwtdWtNWnl1NTVHbTBITU1YNFBGRl92LUlPa1FvUDhPVW9xSVZnT0RhZlNoUFlOVTNVbnpjYkdlbVJoeWRXMHlhR0lHc2twczkyQnQ2M3BQRW1qdjdFcEUwVXpMcTl4dnRCTjB2ZklieFNiUXJYbkhuXzVPRF9TS0R5TjFDQy0xRGtvTQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ2Rjel9kT25JUVRpQkwtWDFoYlgxQnNzZk94eU43dk95dFRsbjhLRGlod2NodWxONGpPY1Aza2xpSDc2UUJJTFN5QkRYZEJ1R0tZVDI1Mkg2YWpCLVk2V1IxcGhndml3RzZLVzJfQlJZWXl5RXVWdUFCenBUWFdVbzFIZ3daNFRxSTg1QkxqQm5XR2VwTkNxQXhpRjNRRk9TLVV0NUc5ZWdDOFlDYlg1eUh30gG3AUFVX3lxTE5YWl9YQWo1b3hXUUphTW1oZWNDeXhfT3AyaDliWmcxM0FZUGpzZ0tKSEtxOWwtdWtNWnl1NTVHbTBITU1YNFBGRl92LUlPa1FvUDhPVW9xSVZnT0RhZlNoUFlOVTNVbnpjYkdlbVJoeWRXMHlhR0lHc2twczkyQnQ2M3BQRW1qdjdFcEUwVXpMcTl4dnRCTjB2Zk",
+      "content": "Share An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions on social media\nUS Treasury Secretary Scott Bessent, left, speaks alongside Director of National Intelligence Jay Clayton on December 8, 2026 [AFP]\nThe United States has imposed new sanctions on what it calls an illicit global shipping network accused of helping Iran transport hundreds of millions of dollars’ worth of oil out of the country.\nThe US Department of the Treasury announced the measures on Tuesday, targeting two oil tankers and several individuals and companies operating across Europe, the Middle East and Asia.\nlist of 3 items list 1 of 3 Does the US have an exit strategy for the Iran war?\nlist 2 of 3 Iran reaffirms nuclear red lines amid calls for diplomacy\nlist 3 of 3 Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?\nOne of them is former Ukrainian parliamentarian Viktor Baranskyi, who has since become a Russian national. The Treasury accuses Baranskyi of bypassing the US blockade of Iranian ports to export its oil abroad.\nIn a speech, Treasury Secretary Scott Bessent hinted at a new chapter for  Operation Economic Outcast , a campaign under President Donald Trump designed to isolate Iran from the global financial system.\n“We’ve only just begun,” Bessent said. “Though much of our next phase will necessarily unfold beyond public view — in agencies and offices whose work is seldom acknowledged from a podium — its intensity will be unmistakable to the leadership in Tehran.”\nOperation Economic Outcast was launched in August, and it completed its first 100 days this month.\nThe US has placed sanctions on Iran for decades, stretching back to the Iranian Revolution in 1979. Not everyone is convinced of their success.\nCritics have argued that the long-running sanctions campaign has emboldened the Iranian government, while exacerbating humanitarian concerns in the country.\nBut on Tuesday, Bessent argued that, under Trump, the US had finally “cut the financial head off of the snake”. He described Iran as in an economic tailspin.\n“Tehran has lost control of its treasury,” Bessent told reporters, adding that the administration expected Iran’s gross domestic product to contract by 25 percent from March 2026 to March 2027.\nTuesday’s announcement comes as Washington takes a more selective approach to sanctions on Iran’s shadow fleet, the group of vessels it allegedly uses to smuggle oil.\nThe Treasury removed eight Iran-linked tankers from its sanctions list on Monday, saying the ageing vessels were no longer operational. The administration is also considering lifting restrictions on other ships to ease global shipping costs.\nThis month has also seen an increase in fighting between Iran and the US, with the two sides exchanging fire in the Strait of Hormuz, a key shipping channel.\nSince the start of the US-Israel war against Iran in February, Tehran has blocked the strait, and the US has responded with a naval blockade of Iranian ports.\nBessent warned that Washington would intensify financial pressure on Iran over the next 100 days, including by identifying and restricting Iranian officials’ overseas financial assets.\nThe sanctions will freeze any assets the targeted individuals and companies hold in the US and prevent American businesses and citizens from conducting transactions with them. Companies majority-owned by those sanctioned will also face restrictions.\nBessent emphasised that the next phase of Operation Economic Outcast may be less visible to the public, but he argued it would be no less effective in puncturing Iran’s economy.\n“The first 100 days of this campaign were an extraordinary demonstration of American economic power,” he said. “The next 100 will be a reckoning, a reckoning for those who thought themselves beyond its reach.”",
+      "published": "2026-12-09T02:10:11+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics",
+        "Al Jazeera"
+      ],
+      "source_count": 2,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 13.7,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "'Batman' and 'Sin City' comic book writer Frank Miller dies at 69 - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ09mREZPdEV5RHJobTNJX3gxblB6N3ZZYlhVZ0VtcUNtam1jOWwtS2Y5NU9XU3pkTWpxdUhXMkstYTJoei1zd1dhbWRjOHF1UmhqV0ZNOGFHZll2YzNFNFRweF8yWDZLMnpyaDJsSWJxTTVqWEg1SUhFdDdxNXBwSTI0Z3p1cHpGUXhHV1dnNEJ3Zk85cEt2dlhzckZ5ZnRs?oc=5",
+      "summary": "'Batman' and 'Sin City' comic book writer Frank Miller dies at 69&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-08T20:03:31+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World",
+        "GN Top",
+        "Al Jazeera"
+      ],
+      "source_count": 3,
+      "category": "europe",
+      "category_zh": "欧洲",
+      "stars": 3,
+      "score": 13.6,
+      "is_hypothetical": false,
+      "why_important": "多源确认（3 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "China, Russia pledge closer strategic coordination at security talks in Beijing - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZmVyQ3g1SWp1am1QYmVrdVhuSTU5QzFaeEtKOWdhQ1NtSXZCUlg2SmktZWlKOTI3M1cxQXJvTE5XaEFKMzlpMVE0aU10dmMzQ0tYNzlHOWZHaHhYczUzamhqa0lPc1RrTl9tVkdId1JnODhZVGM1dE5TQlJCYnZ5blllR2VRblk0QnEzeG1ET0MwMk1NR2N6S3Nja2ZCclNqTVlqWVllZmE2dE9ldkQ0Wl91WTR1bmloNHEzSQ?oc=5",
+      "summary": "China, Russia pledge closer strategic coordination at security talks in Beijing&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-08T14:09:03+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World",
+        "GN China"
+      ],
+      "source_count": 2,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 13.6,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响：A股 / 港股 / 人民币 及相关产业链。",
+      "assets": [
+        "A股",
+        "港股",
+        "人民币"
+      ]
+    },
+    {
+      "title": "China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSkdBaVNjbGNHWEg3N3BLTmlrdTFYNUxEbC0xUFEzbUNHY2VfbFoyN2wtWENjSGhlT0JCNjRiOUdYVElha1hrTGVxQjloMTJoRU12NnkyUEFYSElSUndWX2Ftd1dJSEhFcDhoNFhjRjFYd3hKdzA1Nk9uUkxSNGRuS05sQ3VabmZ3VWNhRGU5R0pLMTRsMEhXR0VKUjhoZmlaS0FJRGswZjVfWTNsdHVvckt1N293TVIzYjk0VV9JSQ?oc=5",
+      "summary": "China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-08T13:33:43+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World",
+        "Reuters Markets",
+        "GN Top"
+      ],
+      "source_count": 3,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 13.6,
+      "is_hypothetical": false,
+      "why_important": "多源确认（3 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响：A股 / 港股 / 人民币 及相关产业链。",
+      "assets": [
+        "A股",
+        "港股",
+        "人民币"
+      ]
+    },
+    {
+      "title": "Zelenskiy says US troops in Europe vital to deter Russia after Trump threatens pullout - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV0VZVU14VUZuNkQzUk1ubDRzRk1WTjZPTzZqMXVGbmNwQTlQRUVBZ1JHcTRNU3JwVVUtWUV3SHpRd2FUdWd3c25EbkpRWF9DY3puandjWTJxME5Iazlwcm5SSW9fa2x2WmJTSUFNWHVSRDgxNDZVNUN5emYwclZKUl9pUTA2X2Rham9VVU54VlpudXRTTUdORFdTVVl0U1Z2b1hKWFFOUk8?oc=5",
+      "summary": "Zelenskiy says US troops in Europe vital to deter Russia after Trump threatens pullout&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-08T18:20:37+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World"
+      ],
+      "source_count": 1,
+      "category": "europe",
+      "category_zh": "欧洲",
+      "stars": 3,
+      "score": 13.6,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY09tcTh6NW5TMDE3NmRIQlQ0ZGNlT1ZXMEtUS2xmbTdNSjFzM0JVbmtzdzBxbFV3blppaXJJTVJzNnJMYUtjdTBtZVlEc3hNNGd2V0Njb2oxQ2VNcUdSV3lPLTNIcC1QbEgxWjNkSXpkR2RXVjA0OWxRcXUyVzlGb05idXhickk4WnRBamkyN3ZhN28?oc=5",
+      "summary": "Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell&nbsp;&nbsp;Yahoo Finance",
+      "content": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell\nNVIDIA sank more than 5% on chip export worries, and Tesla slid after SpaceX merger talks collapsed, dragging the S&P 500 down 1%.\nQQQ leads the premarket bounce while IWM barely moves, though small caps still outpace SPY this year, up 10% versus 6%.\nTraders see a 95% chance of a quarter-point Fed hike Wednesday, so officials' signals about 2027 matter most for tech valuations.\nRead: Building a portfolio and living off one are two completely different skills, and almost nobody teaches the second. This problem is what The Definitive Guide to Retirement Income helps with, and it is free today. Read more here .\nS&P 500 futures are pointing to a modest rebound after NVIDIA ( NASDAQ:NVDA ) led a tech selloff on Monday. The bigger story starts today in Washington. The Federal Reserve opens its final two-day meeting of 2026, and traders see roughly a 95% chance of a quarter-point rate hike on Wednesday. After the S&P 500 fell 1% Monday, the real question is whether a tightening Fed caps the bounce.\nWikimedia Commons Premarket Snapshot at 8:48 a.m. ET\nThe readings below come from the SPDR S&P 500 ETF Trust ( NYSEARCA:SPY ), the Invesco QQQ Trust ( NASDAQ:QQQ ), the fund that follows the Nasdaq-100, and the iShares Russell 2000 ETF ( NYSEARCA:IWM ). Prices are delayed. Monday's closes are listed next to them.\nMost of Monday's damage came from mega-cap tech. NVIDIA fell more than 5% on renewed worries about U.S. chip export restrictions. It is one of the largest weights in both the S&P 500 and the Nasdaq, so its slide pulled both indices down. Tesla ( NASDAQ:TSLA ) also fell after it and SpaceX ended merger talks over differences in valuation.\nNow Available: The Definitive Guide to Retirement Income\nMany successful investors eventually reach the same moment. The saving is done, the portfolio is built, and the question quietly changes from how much can I grow this to how much can I take out? Get that second question wrong and decades of good investing can come apart in a handful of years.\nThat is exactly what The Definitive Guide to Retirement Income helps answer. It covers what your retirement could actually cost, which income sources are worth using, and the withdrawal math that decides whether the money lasts. It is free today from Fisher Investments. Read More Here ›\nThe early rebound is concentrated in the same names that sold off. QQQ is leading the tracking ETFs, which suggests buyers are testing tech first. Small caps are barely moving.\nThe Fed is widely expected to lift its benchmark rate to a range of 4% to 4.25%, a response to hot inflation. Treasury yields fell Monday after payrolls missed. That leaves Wednesday's decision as a hike into a cooling labor market.\nThis matters for stock valuations. The 10-year Treasury yield stood at 5.1% in Thursday's Treasury data. At that level, bonds compete directly with expensive growth stocks for investor money. The VIX shows the strain: it jumped 3 points Friday into elevated territory, though it has not come near the high of roughly 36 set on November 20.\nSmall caps have led this year. IWM is up 10% year to date, compared with 6% for SPY. If you hold a portfolio heavy in mega-cap tech, check how much of it depends on a handful of AI names that are sensitive to policy headlines.\nThe key event comes Wednesday, December 9, when the Fed announces its rate decision. A hike is largely priced in. The bigger question is what officials signal about 2027, because that guidance will shape yields and tech valuations heading into the new year.\nReleased: The Definitive Guide to Retirement Income\n(Sponsor) Most people spend their entire working lives focusing on one thing: growing a pile of money. Then they retire and discover the skill they actually need is close to the opposite. Turning that pile into steady income, year after year, through good markets and bad, without ever running out.\nIt may be the least discussed and most consequential transition in personal finance, and plenty of otherwise careful investors walk into it with no real plan. That is exactly what The Definitive Guide to Retirement Income helps answer. It is a free guide from Fisher Investments covering what your retirement will really cost, where the cash flow should come from, and how much you can safely withdraw each year. Learn more here. Learn More Here ›\nContact editorial@247wallst.com for any questions or corrections.",
+      "published": "2026-12-08T14:15:36+00:00",
+      "source": "GN Markets",
+      "sources": [
+        "GN Markets"
+      ],
+      "source_count": 1,
+      "category": "markets",
+      "category_zh": "市场",
+      "stars": 3,
+      "score": 13.5,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Gold edges down as traders brace for Fed's final rate decision of the year - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5",
+      "summary": "Gold edges down as traders brace for Fed's final rate decision of the year&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-08T19:12:53+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World"
+      ],
+      "source_count": 1,
+      "category": "finance",
+      "category_zh": "全球金融",
+      "stars": 3,
+      "score": 13.4,
+      "is_hypothetical": false,
+      "why_important": "央行与利率相关信息会快速传导到全球资产定价。",
+      "possible_impact": "可能影响：黄金 / 美债 / 美元 / 美股 及相关产业链。",
+      "assets": [
+        "黄金",
+        "美债",
+        "美元",
+        "美股"
+      ]
+    },
+    {
+      "title": "Kevin Warsh is about to raise rates, but the Fed's own models can't agree whether hikes will even fix inflation - Fortune",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPM1FLVXc4RUtabjU5RGJZeWpSSVB6ZU9RR0xJclZ6UmhHNXFUdy11NTNHZUttMndpNDlycnRnb3g3SWVPRDBfQVhrdlE5bFg0VkRBaG9VY1gxbXNKUFY5YWxsRnZhRkE4QllsYUhWclBOUUNJVUtqeVVJVjZxRU45RFY0dTVVcDRsV1E?oc=5",
+      "summary": "Kevin Warsh is about to raise rates, but the Fed's own models can't agree whether hikes will even fix inflation&nbsp;&nbsp;Fortune",
+      "content": "Nvidia admits its SEC filings describing Jensen Huang’s $26 billion tax shielding strategy were incorrect\nFor the ninth straight year, Jeff Bezos and Lauren Sánchez Bezos are giving about $100 million to fight family homelessness\nThe Trump administration has removed 33,000 truck drivers from roads as part of a migrant crackdown. It’s jostling an already unsteady labor force\nNvidia admits its SEC filings describing Jensen Huang’s $26 billion tax shielding strategy were incorrect\nFor the ninth straight year, Jeff Bezos and Lauren Sánchez Bezos are giving about $100 million to fight family homelessness\nThe Trump administration has removed 33,000 truck drivers from roads as part of a migrant crackdown. It’s jostling an already unsteady labor force\nKevin Warsh is about to raise rates, but the Fed’s own models can’t agree whether hikes will even fix inflation\nKevin Warsh, chairman of the Federal Reserve. The Fed can’t agree if inflation is due to supply or demand. Photo by Al Drago/Getty Images\nEven as the year comes to a close, inflation remains elevated. And there’s still no consensus on how—or why—it continues to be so high. Even the Fed’s own models disagree, according to a recent note by Apollo chief economist Torsten Slok.\nThe Fed’s two-day meeting, which began Tuesday, ends with a rate decision Wednesday. According to a Reuters poll, all 93 economists expect the central bank to raise rates by a quarter percentage point, bringing the benchmark range to 4% to 4.25%. Nearly 60% of the economists also anticipated another increase after December.\nAccording to Slok, the Federal Reserve Bank of St. Louis attributes nearly all elevated inflation to supply shocks. But the Federal Reserve Bank of San Francisco estimates that demand and supply factors contribute about equally, he says.\n“The bottom line is that there is no consensus on whether inflation is elevated because of demand or supply,” Slok wrote.\nSo for Fed Chair Kevin Warsh and his colleagues, that presents a difficult decision. Higher interest rates alone won’t solve the problem—the Fed can’t reverse tariffs, reopen disrupted shipping routes, or directly lower the price of oil. But raising borrowing costs can instead make mortgages, business investment, and consumer credit more expensive—slowing economic activity.\nThe Federal Reserve’s inflation gauge—the personal consumption expenditures price index— rose 3.8% in October from a year earlier. That’s nearly double the Fed’s 2% annual target, a benchmark the central bank has struggled to achieve for years.\nAnd the latest consumer price index offers little evidence that price pressures disappeared. The Bureau of Labor Statistics reported that consumer prices increased 0.4% in October, following a 0.6% jump in September. Shelter accounted for more than 30% of October’s monthly increase in the overall index. Food prices climbed 0.5% and energy prices rose 0.7%, following a 5.2% increase in September.\nThat persistence of inflation undercuts the progress the U.S. made in bringing prices under control after the pandemic-era inflation surge. Consumer price inflation peaked at 9.1% in June 2022, as the Fed carried out one of its most aggressive monetary tightening campaigns in decades. But the improvement stalled from new economic and geopolitical shocks.\nPresident Donald Trump’s tariffs have increased the cost of imported goods and components, putting pressure on businesses that rely on global supply chains. The Iran war also created pressure from disruptions to oil shipments and energy infrastructure, pushing up fuel and transportation costs.\nFed officials have also pointed to the AI boom as a source of inflation. Heavy investment in data centers, computing equipment, and energy infrastructure increased demand for certain goods and services, creating even more pressure on supplies.\nIn a September speech, Fed Governor Michael Barr described the cumulative effect of these developments as a major obstacle to returning inflation to the target.\n“While the effects of tariffs may have diminished, high energy prices are still with us, and there is considerable uncertainty about when the conflict driving them may be resolved,” he said. “At the same time, it is apparent that the surge of investment, and related demand from the AI buildout, is having a measurable effect on prices. The combined effect has meant we have been knocked off course on our progress toward our 2% goal.”\nIn October, the Federal Open Market Committee voted 10–2 to leave its benchmark interest rate unchanged at 3.75% to 4%. But policymakers were divided on how aggressively to respond, with Governor Lisa Cook and Cleveland Fed President Beth Hammack dissenting—preferring “to raise the target range for the federal funds rate by 1/4 percentage point at this meeting,” the Fed said a statement .\nThat means policymakers broadly agreed inflation remained elevated but split on how quickly to respond.\nBut Slok believes it’s possible to get back to the Fed’s 2% target.\n“Our view is that 2026 marked the peak of the AI spending boom,” he wrote. “In 2027, aggregate demand will slow, and the magnitude of policy shocks will diminish. As a result, we expect inflation to gradually decline through 2027 and end the year close to the Fed’s 2% target.”\nFortune Daily breaks the traditional barrier between audience and newsroom. The show transforms Fortune ’s trusted reporting into actionable, conversational, and entertaining insights for an emerging class of business leaders. Watch here.\nJoshua Hong is a News Fellow at Fortune covering data, AI, cybersecurity, energy, and retail.",
+      "published": "2026-12-08T20:19:00+00:00",
+      "source": "GN Fed",
+      "sources": [
+        "GN Fed"
+      ],
+      "source_count": 1,
+      "category": "finance",
+      "category_zh": "全球金融",
+      "stars": 3,
+      "score": 13.4,
+      "is_hypothetical": false,
+      "why_important": "央行与利率相关信息会快速传导到全球资产定价。",
+      "possible_impact": "可能影响：美债 / 美元 / 美股 及相关产业链。",
+      "assets": [
+        "美债",
+        "美元",
+        "美股"
+      ]
+    },
+    {
+      "title": "Zelensky Calls for Europe-U.S. Unity as Trump Threatens to Pull Troops and Cut Ukraine Aid - Time Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaDh5OElSb0R6RVN5QkxWUXNnZGpJZnNhaU0tZS1mVzhRQUZKaV81TTRXSjJYTTdERFc0Y3M5UkhkYTBYdXFzdHNDLS10ZFU5cjBha3A3WEVYYVd6UWFDMlpZdS1XOVBIankyN2dWbTZ6eTE5X2xiWUxicUNvdWhpWHFJUllreTY1eXhLLVc3T09QSTFPNi1hbGstOWtEU083YURn?oc=5",
+      "summary": "Zelensky Calls for Europe-U.S. Unity as Trump Threatens to Pull Troops and Cut Ukraine Aid&nbsp;&nbsp;Time Magazine",
+      "content": "Follow this section to personalize your feed and get instant alerts.\nCustom Feed: See the stories that matter most to you.\nSmart Alerts: Get notified about major news as it happens.\nFollow this tag to personalize your feed and get instant alerts.\nCustom Feed: See the stories that matter most to you.\nSmart Alerts: Get notified about major news as it happens.\nZelensky Calls for Europe-U.S. Unity as Trump Threatens to Pull Troops and Cut Ukraine Aid\nFollow this author to personalize your feed and get instant alerts.\nCustom Feed: See the stories that matter most to you.\nSmart Alerts: Get notified about major news as it happens.\nUkraine&#x27;s President Volodymyr Zelensky meets with U.S. President Donald Trump on the sidelines of the 81st United Nations General Assembly in New York on Sept. 22, 2026.\nUkraine&#x27;s President Volodymyr Zelensky meets with U.S. President Donald Trump on the sidelines of the 81st United Nations General Assembly in New York on Sept. 22, 2026. Brendan Smialowski—Getty Images\nFollow this author to personalize your feed and get instant alerts.\nCustom Feed: See the stories that matter most to you.\nSmart Alerts: Get notified about major news as it happens.\nUkrainian President Volodymyr Zelensky on Tuesday said keeping U.S. troops in Europe was necessary to deter Russian aggression . His public plea came a day after U.S. President Donald Trump threatened to pull troops and cut Ukraine aid if Congress doesn’t avoid a government shutdown.\n“I think the most important thing is that the United States stays on our side, on the side of Europe and Ukraine. Not to pull the American troops out,” Zelensky said at a press conference in Helsinki. “They are very important because they are a signal to Russia that it can’t go further and occupy someone else. And the Russians want that.”\nZelensky emphasized the need for “unity between Europe and the United States ,” saying he hopes that connection will not be lost and that Russia will not be successful in “dividing” the two.\nTrump on Monday outlined a series of cutbacks he said would have to be carried out if the Democrats and Republicans don’t come to an agreement on the funding legislation ahead of the Dec. 11 deadline. Blaming the opposing party, he argued : “If the Democrats force a shutdown, we will be forced to move our troops from Asia, Europe (including Ukraine and NATO), Africa, and other parts of the World. In addition, we will not be in a position to give any further foreign aid, including to Ukraine.”\nUkraine relies on U.S.-made weaponry, such as the Patriot missile interceptors , and U.S. intelligence as it defends itself against Russia.\nIn response to Trump&#x27;s threat, Zelensky said “it’s not the first time the current U.S. Administration has signaled that it might cut something for Ukraine.” Suggesting that the White House should instead consider restricting Moscow, Zelensky added: “I think it&#x27;s high time to switch off something on the territory of Russia, cut off something for Russia, and pressure Russia.”\nPolish Prime Minister Donald Tusk dismissed Trump&#x27;s potential cutbacks as domestic \"political manoeuvring\" and said he did not think the threats would materialize.\nJim Townsend, a senior associate fellow at the Center for a New American Security (CNAS), who previously served as the Deputy Assistant Secretary of Defense for European and NATO Policy, also dismissed the threat as something that was unlikely to happen. He argued that U.S. forces were merely being used as “political pawns.”\nDefense Secretary Pete Hegseth has drafted a memo mapping out how the U.S. would “suspend all activities in support of Ukraine” and pull U.S. troops from Europe if a budget deal is not reached.\nThe unsigned memo, a copy of which was provided to TIME by a senior Pentagon official, cites “insufficient funding for the Joint Force” as the reason behind the cutback measures.\nThe proposal of withdrawing troops comes as the Pentagon is due to release its review of the U.S. military posture in Europe. The six-month review was announced in June, after Hegseth accused several European allies of exhibiting “shameful” behavior after they refused to get actively involved in the Iran war.\nAs of April 2025, the U.S. had approximately eighty thousand U.S. service members stationed in Europe, according to the United States European Command (EUCOM).\nAmid heightened tensions between the U.S. and its European allies, Trump has previously threatened to pull troops from Germany , Italy, and Spain since returning to office in early 2025.\nZelensky voices concerns over U.S. and Russia relationship\nTrump has come under scrutiny over his approach to Russian President Vladimir Putin amid widespread efforts to end the Russia-Ukraine war, which started when Russia launched a full-scale invasion of Ukraine in February 2022.\nIn October, Trump waived sanctions on Russia to progress the controversial diesel deal he made with Putin in an attempt to lower fuel prices, which soared in the wake of the Iran war . The move drew condemnation from European leaders and Republican lawmakers .\nTrump faced additional criticism in November after greeting Putin as a “friend” while meeting him on the sidelines of the Asia-Pacific Economic Cooperation (APEC) summit in China.\nFurther tensions arose when Trump invited Putin to attend the upcoming G20 summit in Miami and didn’t extend the same offer to Zelensky. Putin will not attend and is set to send Russian Foreign Minister Sergey Lavrov to represent the Russian delegation in his place. But the fact Putin was invited in the first place has stirred debate, as he hasn’t attended a G20 summit in person since 2019, with most western countries admonishing his aggression against Ukraine.\nWhen asked by a reporter on Monday why he hadn’t invited Zelensky to the meeting, Trump said : “Never even thought of it. You know what, though, if he ends that war, he’ll be the first one that gets invited.”\nZelensky had criticized the move in an interview over the weekend, asking : “Who is [the] boss in the room, Putin or Trump? President Trump invited Putin and didn’t invite me. Why? I think America decided not to invite me because if you invite Russia and me, then Russia will not come.”\nHe went on to express deep concern over the Russia-U.S. relationship under the Trump Administration.\nThe Ukrainian people are “afraid of the close relations between the United States and Russia,” Zelensky said, referring to it as “dangerous” and “painful.”\nU.S.-mediated talks between Russian and Ukrainian delegations resumed last month following a nine-month hiatus, but major obstacles over territory disputes and security guarantees remain, and there is still no clear pathway to peace.",
+      "published": "2026-12-08T18:31:58+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics"
+      ],
+      "source_count": 1,
+      "category": "europe",
+      "category_zh": "欧洲",
+      "stars": 3,
+      "score": 13.3,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Bessent tightens noose around Iran by targeting shadow oil network, as US military ramps up pressure, blockade - Fox Business",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeGQzWGxuZFFYLU55Z0ZUaHk0cUR2WXcydzFTQkptd1NxRHZlUGhmV3NnUW9oMTVBNE56UVVaZHhSN0ptS0hHSjJ0SXpSMlRBOFFvcFpCZXpHNTJmY0IyZmw3UEpJa01HeGY1NGVFbUgyVmhqWGs4QWI2dXByY3RXY29CczdINnlUMzAtajR4NGpVRVNCRnNsaVR0TDJ6RXNz0gGmAUFVX3lxTE14NXFESW1wVEtWMy1jdzJCT2poQW52czhxM3BSdHZYUS1sZmNNS2tUR25ZbHd2V1hrazZyWE1tSG5QaDhKS0ZybmRNZFpZSEc0ZGM4SWpwbG40Z1BzVnRGVlgtRUJXbW1UMGVSb196b2oyRWhyeVhkRDlkcUlTdUlkXzUxMi1CSjFyaWdUMnk1dDNaWnZVU0pIeFQ4X3ZoTzl1NlRwRlE?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNeGQzWGxuZFFYLU55Z0ZUaHk0cUR2WXcydzFTQkptd1NxRHZlUGhmV3NnUW9oMTVBNE56UVVaZHhSN0ptS0hHSjJ0SXpSMlRBOFFvcFpCZXpHNTJmY0IyZmw3UEpJa01HeGY1NGVFbUgyVmhqWGs4QWI2dXByY3RXY29CczdINnlUMzAtajR4NGpVRVNCRnNsaVR0TDJ6RXNz0gGmAUFVX3lxTE14NXFESW1wVEtWMy1jdzJCT2poQW52czhxM3BSdHZYUS1sZmNNS2tUR25ZbHd2V1hrazZyWE1tSG5QaDhKS0ZybmRNZFpZSEc0ZGM4SWpwbG40Z1BzVnRGVlgtRUJXbW1UMGVSb196b2oyRWhyeVhkRDlkcUlTdUlkXzUxMi1CSjFyaWdUMnk1dDNaWnZVU0pIeFQ4X3ZoTzl1NlRwRlE?oc=5\"",
+      "content": "Iran faces a 'reckoning' in next 100 days of Operation Economic Outcast, Bessent says\nTreasury Secretary Scott Bessent speaks about the U.S. campaign against Iran's economy, calling it an \"extraordinary demonstration of American economic power.\"\nTreasury Secretary Scott Bessent vowed Tuesday that \"Iran is running out of options\" as the Operation Economic Outcast campaign targeted a&#xA0;major oil network accused of&#xA0;conducting&#xA0;illicit trade for the regime.&#xA0;\nThe fresh sanctions come as the Treasury said it&apos;s&#xA0;doubling down on \"severing the regime&#x2019;s remaining economic lifelines\"&#xA0;during the U.S.-Iran war. &#xA0;\n\"With its shadow fleet decimated, its economic lifelines cut off, and a successful Department of War blockade at its doorstep, Iran is running out of options,\" Bessent said in a statement. \"Under Operation Economic Outcast, we will continue to map the regime&#x2019;s networks to ensure it cannot sell a single drop of oil.\"&#xA0;\nTreasury said that \"while this network has facilitated illicit petroleum trade for Iran, the regime has not loaded any oil onto vessels under Operation Economic Outcast and has sold off its remaining available oil on the water.\"&#xA0;\n&apos;DOMINOES ARE FALLING FOR THE IRANIAN REGIME&apos; AS OPERATION ECONOMIC OUTAST HITS 100-DAY MARK, TREASURY SAYS &#xA0;\nSecretary of State Marco Rubio, Treasury Secretary Scott Bessent and Secretary of War Pete Hegseth meet with President Donald Trump and Iraq's Prime Minister Ali al-Zaidi in the Oval Office of the White House on July 14, 2026. (Graeme Sloan/EPA/Bloomberg via Getty Images)\n\"Through an opaque network of front companies and shipping facilitators connected to former Ukrainian parliamentarian turned Russian national Viktor Baranskyi, this network has transported hundreds of millions of dollars&#x2019; worth of Iranian oil,\" it added. \"The Baranskyi Network has&#xA0;facilitated shipments involving vessels linked to Iran&#x2019;s Islamic Revolutionary Guard Corps (IRGC) and the IRGC-Qods Force (IRGC-QF), and was tied to the operations of the tanker BELLA 1, which was seized by the U.S. Coast Guard following a pursuit in the North Atlantic&#xA0;Ocean. &#xA0;\n\"Earlier this year, Baranskyi and his associates sought to break the U.S. blockade of the Strait of Hormuz through deceptive shipping practices,\" it also said.&#xA0;\nAs part of Tuesday&apos;s sanctions, the Treasury said it identified two ships as blocked property for transporting Iranian petrochemicals or petroleum.&#xA0;\nIt described how&#xA0;Baranskyi controls his network&#x2019;s \"multi-layered web of front companies,\" such as the Moldova-based Zolos Shipping SRL, \"through family members who establish and nominally operate the network&#x2019;s companies in multiple jurisdictions in Europe, the Middle East, and East Asia.\"&#xA0;\nBESSENT VOWS US WILL KEEP SEVERING IRAN&apos;S &apos;FINANCIAL LIFELINES&apos; AS RIAL PLUNGES TO RECORD LOW &#xA0;\nThe Treasury Department said that \"through an opaque network of front companies and shipping facilitators connected to former Ukrainian parliamentarian turned Russian national Viktor Baranskyi, this network has transported hundreds of millions of dol (Treasury Department)\n\"Baranskyi&#x2019;s cousin, Moldovan national Alina Samson, incorporated a series of shell companies formed for the purpose of providing ship management and crewing services to vessels actively evading U.S. sanctions on Iranian and Russian oil,\" according to the Treasury. \"Similarly, Moldovan national Ludmila Romanovscaia, Baranskyi&#x2019;s aunt and Samson&#x2019;s mother, serves as the nominal owner of multiple vessels associated with Baranskyi&#x2019;s networks.\"&#xA0;\nBoth individuals were among those sanctioned by the Treasury.&#xA0;\nBessent said at a press conference on Tuesday that \"the regime&apos;s revenues have collapsed.&#xA0;\n\"For the first time since the country started exporting crude at the beginning of the 20th century, Iran has no oil on the water. The rial is worthless. Distress is coursing through the Iranian economy,\" he continued. \"We have proven to the world that it can live without Iranian oil. We do not have to bomb their factories. We have closed them by squeezing working capital and materials. The regime&apos;s own members are exposing their financial networks.\"\nHe described the first 100 days of Operation Economic Outcast as an \"extraordinary demonstration of American economic power, and the next hundred will be a reckoning, a reckoning for those who thought themselves beyond its reach.\"\nTreasury Secretary Scott Bessent and Iran’s new supreme leader, Mojtaba Khamenei. (Vincent Alban/Reuters; Majid Khahi/ISNA/WANA/Reuters)\n\"Under President Trump, the combination of our kinetic action, naval blockade and economic onslaught has brought Iran to the brink and the IRGC to a panic,\" Bessent said. \"Like rats scurrying from a sinking ship, those who made common cause and plundering Iran&apos;s wealth are now turning on one another in pursuit of their own exit strategies. And we&apos;ve only just begun.\"\n\"Now, make no mistake. A rabid, cornered and badly wounded animal is dangerous,\" Bessent also said. \"If the Iranians want to lash out at our U.S. forces or our allies, that will be met with a devastating response. The IRGC leadership has no idea how to run an economy, only how to ruin it.\"\nDirector of National Intelligence Jay Clayton, speaking alongside Bessent, said \"thanks to the efforts of this administration, and in particular the efforts of the Treasury Department, the world now knows it does not need Iranian oil.&#xA0;\n\"So Iran now has a choice. Are they going to be part of the world economy and not a belligerent nation, not a terrorist nation, not a nation that extorts?\" Clayton asked. \"Or are they going to be an economic outcast, a bankrupt country?\"\nCLICK HERE TO READ MORE ON FOX BUSINESS &#xA0;&#xA0;&#xA0;&#xA0; &#xA0; &#xA0;\nTreasury highlighted that in late November, the Iranian rial \"fell to its lowest point to date, approximately 3 million to the U.S. dollar &#x2014; over a 60% depreciation in less than a year.\" &#xA0;",
+      "published": "2026-12-08T17:42:00+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 13.3,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响：原油 / 能源股 及相关产业链。",
+      "assets": [
+        "原油",
+        "能源股"
+      ]
+    },
+    {
+      "title": "DOJ releases new charges in Nvidia chip smuggling case - The Hill",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS3hLX2U5dTdqZG8tcVFlQlJyNHVOZjZVLVFGRldWam9vQkd1UHJfNlBTNDRVLUFpcHRCUE1RN1k0NTJjRmtLQmRhalJfRHlQb0pfSWJkUktvbW1Jai15cWp3YWNPR2NRMUhQdnVja2tHVFZCSFdzZWlJdnczN0N6NkNneWtWbzlXM3o5Wl9pWkJyX1BxUU9GSlhMcTBvQXk3YlVzN0xuN2dBT0l3WEJCYjd30gG3AUFVX3lxTE9CZVVRSUxUUmZUQndCeDlOS05KTlRXR1hMQTFOU2MzSFJvS0FFYmdjSVpSMHJSd1A0Q2xwN0QzRy1Uc3paQkhxSTdDWDRpSHFwWk1fLW9CZTJfV2RGTG5fcjVVc2FUY01xTXZaR1BTTDJpRzlXbFZtQkR6ZUZRdGJjUXh1TUFVOTdFemlrY0NLYWtQOXcyZ0M0WGtPZnR1UmJ0NmVaQkhyelBXdUo0R1JBYlBjSGtNaw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNS3hLX2U5dTdqZG8tcVFlQlJyNHVOZjZVLVFGRldWam9vQkd1UHJfNlBTNDRVLUFpcHRCUE1RN1k0NTJjRmtLQmRhalJfRHlQb0pfSWJkUktvbW1Jai15cWp3YWNPR2NRMUhQdnVja2tHVFZCSFdzZWlJdnczN0N6NkNneWtWbzlXM3o5Wl9pWkJyX1BxUU9GSlhMcTBvQXk3YlVzN0xuN2dBT0l3WEJCYjd30gG3AUFVX3lxTE9CZVVRSUxUUmZUQndCeDlOS05KTlRXR1hMQTFOU2MzSFJvS0FFYmdjSVpSMHJSd1A0Q2xwN0QzRy1Uc3paQkhxSTdDWDRpSHFwWk1fLW9CZTJfV2RGTG5fcjVVc2FUY01xTXZaR1BTTDJpRzlXbFZtQkR6ZUZRdGJjUXh1TUFVOTdFemlrY0NLYWtQOXcyZ0M0WG",
+      "content": "",
+      "published": "2026-12-08T22:44:00+00:00",
+      "source": "GN AI",
+      "sources": [
+        "GN AI"
+      ],
+      "source_count": 1,
+      "category": "ai_tech",
+      "category_zh": "AI/科技",
+      "stars": 3,
+      "score": 13.3,
+      "is_hypothetical": false,
+      "why_important": "科技与半导体龙头动向常带动整个板块情绪。",
+      "possible_impact": "可能影响：科技股 / 半导体 及相关产业链。",
+      "assets": [
+        "科技股",
+        "半导体"
+      ]
+    },
+    {
+      "title": "NextEra, Dominion address legacy nuclear costs in merger agreement - Oil & Gas 360",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZVlYUnI1WFVUYUdhd2ZvVThqdm8wdDNiRHN2NFhhQlM5QnpCV3R0QXR2dHRlVjZ0azVMNktBMEhrZGJfMFlJeWZyZWdhX1dTWndJMk5vLThFWVlnbFpqM0RUQml0TlR3TVZzazNrSGtzWURZbzRjZ0xTX1ZWTnFZQ0lLTTlWem40OWhRV0xGZXNhbmhrSjY0QXVpWQ?oc=5",
+      "summary": "NextEra, Dominion address legacy nuclear costs in merger agreement&nbsp;&nbsp;Oil & Gas 360",
+      "content": "NextEra, Dominion address legacy nuclear costs in merger agreement\nDominion Energy , Mergers & Acquisitions , NextEra Energy , nuclear , power surcharge , South Carolina\n(Oil & Gas 360) &#8211; NextEra Energy (NYSE: NEE) and Dominion Energy (NYSE: D) announced Tuesday a proposed settlement with South Carolina regulatory staff and consumer advocates that would accelerate the elimination of a nuclear power surcharge as the companies seek approval for their proposed $66.8 billion merger.\nThe agreement includes $499 million in customer benefits funded by shareholders, of which $494 million would be allocated toward eliminating charges associated with the abandoned V.C. Summer nuclear expansion project. An additional $5 million would support natural gas customer bill credits.\nResidential customers and churches would stop paying the nuclear surcharge upon completion of the merger, anticipated in the second half of 2027. Small businesses would continue paying until 2030, while medium and large commercial customers would see the surcharge eliminated in 2036.\nSouth Carolina electricity customers have been paying costs associated with the nuclear expansion since 2009. Construction was abandoned in 2017, and certain financial obligations remained after Dominion acquired SCANA in 2019.\nThe settlement would also restore the South Carolina Electric & Gas name, retain local management and maintain the utility's operating headquarters in Cayce, South Carolina.\nBeyond customer savings, the agreement includes up to $1.75 billion in contracting opportunities for South Carolina businesses and $22 million for workforce development. At least five suppliers have signed preliminary agreements associated with approximately 600 potential new jobs in the state.\nThe proposed merger comes as U.S. utilities face growing electricity demand from artificial intelligence infrastructure, data centers, advanced manufacturing and broader economic development.\nNextEra and Dominion anticipate approximately $59 billion in annual capital investment across the combined company from 2027 through 2032. Management expects greater operating scale and purchasing power to improve infrastructure development and financing efficiencies.\nHowever, regulators continue to examine whether utility consolidation could increase market concentration or expose existing customers to additional infrastructure costs.\nFor natural gas producers, pipeline operators and power generation equipment suppliers, the combined company's infrastructure spending could create additional commercial opportunities as electricity demand expands.\nFor institutional investors and family offices, the settlement illustrates the increasingly important relationship between regulatory approval, electricity affordability and utility shareholder returns. Shareholder-funded concessions may improve the prospects for transaction approval but also represent financial commitments that must be incorporated into merger economics.\nBoth companies received shareholder approval for the transaction in September. The merger remains subject to outstanding regulatory requirements, including approval of the South Carolina settlement.\nThe agreement also carries broader implications for nuclear energy investment. As utilities consider new nuclear developments to meet rising electricity demand, the financial legacy of V.C. Summer underscores the importance of construction cost controls, risk allocation and protections for ratepayers.\nThe proposed merger's long-term investment appeal will ultimately depend on whether operating efficiencies, infrastructure investment and electricity demand growth can support shareholder returns while maintaining affordable and reliable energy services.\nThis informational, opinion, and insights article is provided for informational purposes only and does not constitute investment, legal, or financial advice. The views expressed are based on publicly available information and market conditions at the time of publication and are subject to change without notice.\nAvenrock advances Canadian energy expansion with Artis deal\n360 Energy Pulse: What mattered this week in energy\nCenovus expands heavy oil footprint with Athabasca acquisition\nTransocean expands offshore drilling footprint with Valaris acquisition\nChevron's offshore expansion gains momentum with potential Beacon deal",
+      "published": "2026-12-08T19:34:07+00:00",
+      "source": "GN Energy",
+      "sources": [
+        "GN Energy"
+      ],
+      "source_count": 1,
+      "category": "energy",
+      "category_zh": "能源",
+      "stars": 3,
+      "score": 13.2,
+      "is_hypothetical": false,
+      "why_important": "能源相关事件通常直接影响油价、航运与通胀预期。",
+      "possible_impact": "可能影响：原油 / 能源股 及相关产业链。",
+      "assets": [
+        "原油",
+        "能源股"
+      ]
+    },
+    {
+      "title": "Special Canada elections give Carney a boost as well as a warning - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY0hVd2tRR0xSaHVzRHpNdVdvLVJpTGNuNXRZZG1hc0JyZTBxR2t1MW1ESGdZcngtYmJPNHAwOTI5QnFIWkxhNmhrSHZldUpoNkZPQ082anZGNW9HaXJZbVMxLVdXbGhkMElwbnBLRzRXREJlV2dBUlNId1NseFp5a2c5M1NSWUxOdGdKV0RFYXBYRVRiNXp4RHRQSlJTdw?oc=5",
+      "summary": "Special Canada elections give Carney a boost as well as a warning&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-08T15:23:55+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 13.2,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Epic swamp rescue frees 9 European bison in western Poland - AP News",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZFZJTmI5OEFlOV9VV0xUV3hCQW5GdTh6aHNFUHNocG9IanFMQVJYU0lnekw4Tk8yVmFGYVFabU8xN2RtN0dhc2h5QUpzN1dvM0RGVFpPNlYwV2VVekV6b0tqcnlqTVkxSl9UQ3VyS203Q3BiVE1HcWNmb3IxRjNLRzVvb2k4ZjF1VmFVMXFNMUlObFFVblBabzlEa0VZUWZrUFZBNVRtTkRfdXozWWZyTGplbVI?oc=5",
+      "summary": "Epic swamp rescue frees 9 European bison in western Poland&nbsp;&nbsp;AP News",
+      "content": "",
+      "published": "2026-12-08T12:34:00+00:00",
+      "source": "AP World",
+      "sources": [
+        "AP World"
+      ],
+      "source_count": 1,
+      "category": "europe",
+      "category_zh": "欧洲",
+      "stars": 3,
+      "score": 13.1,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+      "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+      "content": "Image caption, Tim Teter is Nvidia&#x27;s top lawyer and has become a crucial witness\nBy Kali Hays ,Â  Technology reporter Â  and Â  James FitzGerald\nA transcript of the testimony provided to the US Congress by Nvidia&#x27;s top lawyer has been published - revealing more about a \"non-public\" agreement with Chinese regulators, and what he knew about his boss&#x27;s affair with an alleged Chinese spy.\nTim Teter was questioned for hours on 2 December behind closed doors by a pair of committees on the same week that Nvidia chief executive Jensen Huang faced lawmakers himself.\nAmong other issues, the committees have been trying to get to the bottom of the question of whether and how the company&#x27;s highly sought-after technology ended up in the hands of Beijing, as the US and China remain in fierce competition for supremacy in AI.\nHere are four key takeaways after the publication of the transcript.\nNvidia&#x27;s deal with China included &#x27;weird provision&#x27;\nTeter was questioned by the committees about Nvidia&#x27;s acquisition of an Israeli firm, Mellanox, that did business in China - a deal that was closed in 2020.\nHe stated that his company had been required to agree to \"non-public\" conditions in order to win the approval of Chinese regulators.\nTeter said one of the provisions of the deal had been that the US firm keep the business of Mellanox in Israel. Otherwise, he explained, Chinese regulators had been concerned that \"all of a sudden Mellanox would be controlled by the US and they couldn&#x27;t access whatever they were accessing from Mellanox before\".\nAsked if he felt it was strange that certain confidential terms were requested as part of the deal, he responded: \"I thought it was a weird provision. I thought it made no sense.\" But he said Nvidia had planned to keep Mellanox&#x27;s business in Israel anyway. Nvidia ultimately agreed to the terms and Chinese approval was given.\nIt was this deal that John Moolenaar, the Republican chairman of the foreign affairs committee, appears to have been referencing when he gave an assessment of Teter&#x27;s testimony immediately after the interview on 2 December.\nTeter had \"revealed that Nvidia made a secret agreement with the Chinese Communist Party\", according to Moolenaar&#x27;s characterisation.\nThe same statement from Moonelaar had said there were \"multiple discrepancies\" between Teter&#x27;s words and the statements provided by Huang over issues including the company&#x27;s security policies.\nTeter was unaware of Huang&#x27;s affair with alleged Chinese spy\nHuang said in his own testimony that he did not tell anyone with Nvidia that he had had an intimate relationship with Alice Huang, who was an executive at Megaspeed.\nThe company, based in Singapore, was buying billions of dollars worth of Nvidia&#x27;s most advanced computer chips.\nIt is now suspected of diverting some of those chips to companies inside China, violating US export laws. Alice Huang is also suspected of sharing intelligence with the Chinese government. Beijing denies that she was its spy.\nIn his testimony, Teter said he did not know of Jensen Huang&#x27;s affair with Alice Huang until roughly the same time the rest of the world learned about it through the media.\nIn the newly-published transcript, he said: \"I was driving to a meeting on the Friday of whenever that article came out, and... I had a communication with Jensen where he acknowledged it.\n\"And so that&#x27;s how I found out. If you look at the article, there&#x27;s no statement from us. It says, &#x27;Nvidia declined to comment.&#x27; Well, that&#x27;s why. And that&#x27;s how I learned.\"\nAsked how he felt after finding out about the affair, Teter simply said: \"Not good.\"\nHuang seemed to ignore Nvidia security protocols for China travel\nIn one exchange with lawmakers, Teter said Nvidia had a \"basic\" training program in place to help employees who may travel to China keep the company&#x27;s work secure.\nA key part of that training was about bringing \"loaner\" devices, like smartphones and laptops, instead of those people used daily, Teter explained.\n\"When I went to China - the last time was six years ago, I think - I brought a, you know, loaner and a different phone and things like that,\" Teter said.\nHuang, however, admitted in his own testimony to bringing his personal devices on his travels to China. He was even backed into an admission that he had left his devices unmonitored in the presence of Alice Huang, the woman suspected of being a spy for China.\nThe chief executive also claimed he had little to no knowledge of China&#x27;s interest in US technology, or in the way its government intelligence operations worked.\nTeter was asked if Jensen Huang bringing his own devices to China surprised him, replying: \"Maybe a little.\"\nHe said Nvidia engineers who travel to China \"are pretty careful, in my experience, when I hear about it\".\n\"They bring loaners, and they do things like that. I don&#x27;t know what Jensen was thinking about that.\"\nNvidia noticed no &#x27;red flags&#x27; with Megaspeed\nDespite Megaspeed having likely been transferred to a shell company, Teter said Nvidia did not notice anything unusual during a review before it became a buyer of its most advanced chips.\nLawmakers said Megaspeed was not only transferred to a new company just days before it began working with Nvidia in 2023, but that the firm itself showed no revenue.\nTeter said Nvidia&#x27;s process of checking out a new customer was handled by two company departments, the worldwide field operations team and the global trade team.\nThose two teams would look into and vet new Nvidia customers, Teter said, but added that he \"would not be surprised\" if they did not ask to see a company&#x27;s financial records.\n\"Whatever it was that was enough to give them comfort, they would do,\" Teter said.\nTeter noted during his testimony that Megaspeed was among the first, if not the first, customer it had in Singapore.\nHe also recalled details about Megaspeed&#x27;s business, including its core subsidiary, Speedmatrix, based in Malaysia.\nTeter said he decided in October 2025 to put Megaspeed and Speedmatrix on Nvidia&#x27;s internal do not sell or \"block\" list. He made that call after Nvidia was not allowed to complete a full inspection of its operations in Malaysia.\nBy contrast, Huang said repeatedly in his testimony that he did not know or could not recall basic things about Megaspeed, including when or why Nvidia put it on a block list.\nNvidia shares fall further as Huang&#x27;s affair delays financial filing\nJensen Huang&#x27;s Senate grilling may be just a preview for what big tech has coming\nAnalysis: Trump&#x27;s total backing for Nvidia&#x27;s boss comes with stark political risk\nHow Nvidia became a money-making machine worth trillions",
+      "published": "2026-12-08T10:17:17+00:00",
+      "source": "BBC World",
+      "sources": [
+        "BBC World",
+        "BBC Business"
+      ],
+      "source_count": 2,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 13.1,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响：A股 / 港股 / 人民币 / 科技股 / 半导体 及相关产业链。",
+      "assets": [
+        "A股",
+        "港股",
+        "人民币",
+        "科技股",
+        "半导体"
+      ]
+    },
+    {
+      "title": "Asian Stocks Fall as Markets Await Fed Rate Decision - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV2hLaVEwQU84LUVad1J6VW12cWtaX2lzQWd0MmdQZER1S3FLNnZTV01TT2FWT2dDejcwWWI0OU5KVGhzWEx2M0RGLXQ3UlFmNDY3Vk9UYnpoTjhaR3VKWDM2c2JweUFaXzFITERDaTBhT3pQQzNiN3liLVA5VGR5UVpzMDRJc1c4VmxzZGpkV0VYcHp2WEhiYVNoTE8?oc=5",
+      "summary": "Asian Stocks Fall as Markets Await Fed Rate Decision&nbsp;&nbsp;WSJ",
+      "content": "",
+      "published": "2026-12-09T02:08:00+00:00",
+      "source": "GN Fed",
+      "sources": [
+        "GN Fed",
+        "GN Markets"
+      ],
+      "source_count": 2,
+      "category": "markets",
+      "category_zh": "市场",
+      "stars": 3,
+      "score": 13.1,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响：美债 / 美元 / 美股 及相关产业链。",
+      "assets": [
+        "美债",
+        "美元",
+        "美股"
+      ]
+    },
+    {
+      "title": "WATCH: Bessent and Clayton announce new sanctions against 'illicit shipping facilitators' helping Iran - PBS",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWEJkemQ4MllvUERRU0hjWVJxUkp5ckxCWmVvdWlxUzNCdi1PVGVRNGYyVXNqbjBIb0poZExSd3dOaXVwbVZoRGZtT0p3M0o3dUxmSzIyS29XT1cweDdobTBhTk1pc3JQb2Z5Z1NVQTlTaW9MYUVaeWhfRU1xQVBjbTJmVWxsRU52dWpsTjRHaHJ4WWJNWEg3eGR5dS16MG9hNDhqckRUM1FzQnE5R0poQTRTYUNZLV92TWpLLWhmMXlnYVJ3RE92S01BSkRhd0pWTFHSAdcBQVVfeXFMTk11aWtsMEpGV1V5RE12OHNKdlQzcG9jWEdGbzFKcFp3ODJ6b2k2V29ERl9GUWVwZUlGUndnZlROTERGdEhoQ0pOWVpxV0ZwNVdEa2RTc3B1SjlfbFQtcG45bTRsWldQLXgwb0tiUTBMUWlpN0ZNcjRJeHY3RHRSWDJkVE5BUjRhWndUNVlRcG9jRUdaTzNZbFB2LXBCOXZaVmp2dTJKQjlRdl9lX0M5bGxtTEVqN2RINDV5Qm11WDJIXzctTWw0VU9SbTRZMnZvNjYwUFFlQms?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWEJkemQ4MllvUERRU0hjWVJxUkp5ckxCWmVvdWlxUzNCdi1PVGVRNGYyVXNqbjBIb0poZExSd3dOaXVwbVZoRGZtT0p3M0o3dUxmSzIyS29XT1cweDdobTBhTk1pc3JQb2Z5Z1NVQTlTaW9MYUVaeWhfRU1xQVBjbTJmVWxsRU52dWpsTjRHaHJ4WWJNWEg3eGR5dS16MG9hNDhqckRUM1FzQnE5R0poQTRTYUNZLV92TWpLLWhmMXlnYVJ3RE92S01BSkRhd0pWTFHSAdcBQVVfeXFMTk11aWtsMEpGV1V5RE12OHNKdlQzcG9jWEdGbzFKcFp3ODJ6b2k2V29ERl9GUWVwZUlGUndnZlROTERGdEhoQ0pOWVpxV0ZwNVdEa2RTc3B1SjlfbFQtcG45bTRsWldQLXgwb0tiUTBMUWlpN0ZNcjRJeH",
+      "content": "",
+      "published": "2026-12-08T15:32:45+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 13.0,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响：油运 及相关产业链。",
+      "assets": [
+        "油运"
+      ]
+    },
+    {
+      "title": "UK cannot intervene in Venezuela's efforts to recover gold at Bank of England - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVW0taDZuR2RMUlBjdm5Cci00NlVzbEZ1bEItNU4waFJRcHlIQ085eDlRTzdILTlqRjNYTTVfU2lFTDBnYnQ2TTcyTTRENXFrTjRVM0JhY0lkejFxT1BUR290V2lhVHlkcDVIVFdzWlBNQkZzWndkMEZoOHlZQ3JoVE16dTRGUEE2bjRPYkp2Ynl6andQNFZ5ODBlMDRfckRUSnRpMTZuRFdqTmk3MEZsYm9YSDRTUQ?oc=5",
+      "summary": "UK cannot intervene in Venezuela's efforts to recover gold at Bank of England&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-08T18:02:51+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World"
+      ],
+      "source_count": 1,
+      "category": "europe",
+      "category_zh": "欧洲",
+      "stars": 3,
+      "score": 12.9,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响：黄金 及相关产业链。",
+      "assets": [
+        "黄金"
+      ]
+    },
+    {
+      "title": "Iran war has cost the typical U.S. household $2,340, economist estimates - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTNXFfdGFwVkk1R25VQkp6OFR6UE55WG9DVFk3Q2U5REIxS2lnRU9NcUZOcnRCaFFqLVdxdE5qWHJKTURraU1NZ0hjVU5Kcy1EdWJuN3pnRHVBenpkRGJ4OFJJQy1EeUZDZjJsdy1XaFBTNVNyS18yZjlrd2I?oc=5",
+      "summary": "Iran war has cost the typical U.S. household $2,340, economist estimates&nbsp;&nbsp;CBS News",
+      "content": "As of Dec. 1, the war in Iran has cost the average U.S. family $2,340 since the conflict began earlier this year, according to a recent estimate from Moody's Analytics.\n\"It's a direct hit to households' finances. If you put more hard-earned dollars into a gas tank or to buy groceries, you have less to spend on everything else,\" Mark Zandi, chief economist at Moody's Analytics, told CBS News. \"It's gas, it's groceries, everything that gets delivered to your doorstep\"\nIn June, Zandi estimated that the war had cost Americans roughly $1,000 per household in higher fuel, food and other costs. In Moody's Analytics' latest estimate, households have seen their overall energy costs rise by $1,408 since the U.S. and Israel attacked Iran in late February, due to higher fuel, home heating and travel costs.\n\"You're paying a lot more for all of those, which are important for most households. As the price goes up, purchasing power goes down,\" Zandi said.\nAccording to a tracker from The Watson School of International and Public Affairs at Brown University, the typical U.S. household has spent $1,323 more on gas and diesel since the Iran war erupted.\nThe national average price of gas on Tuesday was $3.46, according to AAA . That's down from $4.02 a month ago, but remains above the average price of roughly $2.98 a gallon just before the war.\nThe White House did not respond to a request for comment on the war's financial impact on U.S. households.\nZandi also said roughly $567 of the estimated increase in cost to Americans stems from the Federal Reserve raising interest rates to curb inflation.\nAccording to a June analysis from the Center for American Progress, households will pay at least $4.6 billion more in mortgage, credit card, auto loan and other borrowing costs in 2026 because of the Iran war. The nonpartisan think tank estimates that long-term interest rates are roughly 0.5 percentage points higher than they would've been had the U.S. and Israel not attacked Iran.\nIn October, the Pentagon estimated that the cost of the war had grown to $47.1 billion . Most of the cost reflects spending to replace munitions, which the U.S. Central Command tallies at around $29 billion, according to the latest estimate shared with lawmakers.\nNavy tallies suicides in carrier strike groups since Iran war began",
+      "published": "2026-12-08T18:01:54+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 12.9,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Ukraine’s Next Revolution in Warfare - The Atlantic",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWWh6X1FVSUV2SGVTY25IUVdsTG9MbzY1dzVtSkszSkdBUElsYzcwWFU3VUxrWjJTTi15aDM1ZUk5MTA3cVpzUEZ0YTFNazN3Y0kzV0h3MWJDcEQ0TGw5UnZGSGhQc0szWThHeW9VQlZYYlA3NnhXRU1kdE9IVndkYnpCNWhPTlA2R0NCcTJVZ2FrQQ?oc=5",
+      "summary": "Ukraine’s Next Revolution in Warfare&nbsp;&nbsp;The Atlantic",
+      "content": "",
+      "published": "2026-12-08T12:30:00+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 12.9,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Paul claims Trump administration is ‘acting in an unconstitutional fashion’ on Iran war - The Hill",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORHU1UG15ZGNocjNWQjJPLXVta1BNVWZENC1tLVVlUWlXQ1FLWE1MWm1waFpqcUFGRzhoejN4WFhIVnVtSUg5VnRjM1pieFJzalVlS0dZV2MyRWFMeXEzUFVKT3dSS0UxSVczckxVVzNEV3VTcG8tQV9UNkVsSWxaR3NHRFFJbFnSAYwBQVVfeXFMT19pdTNqbGxNU0I5blZWdldxNXF4Q3RpSlZDNUFkaTltZTRtY1ZpZ2huRlJlbGtFRTlpZl80ZDhLYkxXZmpxWUNUZUhlY1JRVklIZ1NyRTdzemxXUENHNzRZQmNTUlpFdzZ0X3NxYXprNGhJMlpQOVI1dDRoTXk3a3NOMXFqUURQdjlWaTU?oc=5",
+      "summary": "Paul claims Trump administration is ‘acting in an un",
+      "content": "",
+      "published": "2026-12-08T19:55:00+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 12.9,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Fourteen US sailors took their lives during Iran war, Pentagon confirms - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wc1YzWTJvaXh0dERvVDRHOUxVdEJ4YXRHOGRwN2NGci1NMEp2Z1E2bmNqRHZ3dDRkRFJJNFQzcGhTYzRzcVR6RWVrS3hwOXdkODRrY1VPZFJhcEtKdE5qUEJNNm5CR2Z3RDRCbk1Bd1NMaUJaVF9lZ2ln?oc=5",
+      "summary": "Fourteen US sailors took their lives during Iran war, Pentagon confirms&nbsp;&nbsp;The Guardian",
+      "content": "",
+      "published": "2026-12-08T21:41:00+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 12.9,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Duckworth says Senate ‘very close’ to deal on Iran war language to avoid shutdown - The Hill",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORFlMR2FZTktYXy1PVWYzcGswRnRNR2hTcXdzdUoxYVMwRzQwWE1VOGhfV2R0X2s2MlNyME1nM092aXNhOWZHOUMzZnFBejI2RG1taGhLRmJ3TlFzRDVuTE9MbXUyZUtBam5MNWliZGlVNEIyc2Q5akk5c3F0eHl2Y2diaU16a0dQUUE4ZHpZZllPUdIBlwFBVV95cUxQcTVJbVp6d3J0VVBZeEh1Rl9yYmZpa1g5ZEYxb3FlRUtNWVBPcFBoYkVjbWVlNjVJRVRGQW10bmZYOFlfRGhsYXlLOF82MkVLVmdmOUoxdlpxTjM4bFNPel9EUWhrSkNaeXdweFpiRV9LVDZwX0R5a2NZbzdwb1llUGZUSlhDWXZ1QUxOdUd3SHZVQ2V5bWlJ?oc=5",
+      "summary": "Duckworth says Senate ‘",
+      "content": "",
+      "published": "2026-12-08T18:52:00+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 12.9,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Germany Urges China to Tell Putin War “Will Not Succeed” During High-Level Talks in Beijing - UNITED24 Media",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdkxqWktiWlpJSlJYVXpNd21GTloweGRZaW9QMzRrY1FEOGNJcU5SZVJHdUJSbEZqYmJrOTBxTzZfM3cyWFotNjk1enNYVDlWc2RnN3k0UDZmZjRhZjJMbWk3NmNsMmxNbEcwaVhCMGc5aW1rSVhkZUNtZElqd1FYREhzd2hLQ0xPRmF5TkUxV1ZaaFZwS0xKNWVtcnNVT29FU3RTdkxNUl9VSE42bm1Jcjd3NWctanV0S0JhekgxckJJaUczakE?oc=5",
+      "summary": "Germany Urges China to Tell Putin War “Will Not Succeed” During High-Level Talks in Beijing&nbsp;&nbsp;UNITED24 Media",
+      "content": "China and Germany agreed to strengthen diplomatic coordination and promote peace negotiations over Russia’s war against Ukraine during high-level security talks in Beijing, China’s Ministry of Foreign Affairs reported on December 7.\nWe bring you stories from the ground. Your support keeps our team in the field.\nJohann Wadephul and Chinese Foreign Minister Wang Yi held the ninth round of the China-Germany Strategic Dialogue on Diplomacy and Security. According to the Chinese ministry, the two discussed bilateral relations and exchanged views on Russia’s war against Ukraine, which Beijing calls the “Ukraine crisis,” as well as the situation in the Middle East.\nSpeaking to journalists after the meeting, Wadephul said China, as a permanent member of the UN Security Council, must make clear to Putin that his aggression “will not succeed,” dpa reported . He added that anyone with influence over Putin must use it to bring the war to an end, and questioned whether a country that supports Russia can be considered neutral.\nChina describes its position on the war as neutral, but it remains Russia’s key economic partner. Russia has also used Chinese technology to build its Iskander and Kinzhal missiles.\nThe Chinese ministry reported that both sides agreed to strengthen communication and encourage negotiations to resolve international conflicts. Beijing did not disclose any specific proposals concerning Russia’s war against Ukraine.\nWadephul stressed the importance of cooperation between Germany and China in resolving international conflicts amid growing global instability.\nCategory World Russia Needs China Far More Than China Needs Russia\nWang called for closer coordination between Beijing and Berlin to defend multilateralism and free trade. He said China was ready to resolve differences with Germany and the EU through dialogue.\nAccording to the Chinese readout, Wadephul reaffirmed Germany’s commitment to the one-China policy and said Berlin does not support “decoupling.” The ministers also discussed expanding economic and investment cooperation ahead of the 55th anniversary of diplomatic relations between China and Germany in 2027.\nIn separate talks with Chinese Commerce Minister Wang Wentao, Wadephul called for more balanced trade and warned that export restrictions on rare earths would damage trust.\nEarlier, on October 29, German President Frank-Walter Steinmeier called on China to help end Russia’s full-scale invasion of Ukraine. He argued that restoring peace in Ukraine would benefit China’s economy by securing supply chains, maritime trade routes, and energy supplies.\nWe report from the front lines to show the reality of war. Your support helps us stay there and tell the stories that matter.\nWestern Union Exits Russia, Selling Its Local Subsidiary to a Kaliningrad Company\nEstonia Warns NATO Countries Could Withstand Russian Air Attacks for Only a Week\nLatvia Tightens Russian Border Security With Mandatory Scans for Every Entering Vehicle\nPutin's Global Power Likely to Wane, Says Former US Secretary of State Mike Pompeo",
+      "published": "2026-12-08T11:09:58+00:00",
+      "source": "GN China",
+      "sources": [
+        "GN China"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 12.9,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响：A股 / 港股 / 人民币 及相关产业链。",
+      "assets": [
+        "A股",
+        "港股",
+        "人民币"
+      ]
+    },
+    {
+      "title": "Futures edge up on commodity gains; rate hike worries persist - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLVM2Ym9CbHl0WUpseVBRSHpUSTBtMzdhU0Z5TmhZeldLQXd6TkJ6M0RYY1RuMjlMV3g5cTVOUDhCLW02QWlfU2ZTX3cwN1poOTRpTjJXSUxDTXlvN05wU0drUk9QZmRlTDdmRUtwTWV3SFZKR2dNekFPTXdONTZMTi0ycUx1ejdMMlJ0MUExX0M1eXRMOS1LczNhUnpsVVgwX254SXlKWFlzMUpQ?oc=5",
+      "summary": "Futures edge up on commodity gains; rate hike worries persist&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-08T11:15:44+00:00",
+      "source": "Reuters Markets",
+      "sources": [
+        "Reuters Markets"
+      ],
+      "source_count": 1,
+      "category": "finance",
+      "category_zh": "全球金融",
+      "stars": 3,
+      "score": 12.8,
+      "is_hypothetical": false,
+      "why_important": "央行与利率相关信息会快速传导到全球资产定价。",
+      "possible_impact": "可能影响：美债 / 美元 / 美股 及相关产业链。",
+      "assets": [
+        "美债",
+        "美元",
+        "美股"
+      ]
+    }
+  ]
+}
