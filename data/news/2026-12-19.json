@@ -1,0 +1,1342 @@
+{
+  "generated_at": "2026-12-19T04:11:08.043248+00:00",
+  "window_hours": 24,
+  "count": 60,
+  "window_start": "2026-12-18T04:10:38.819157+00:00",
+  "window_end": "2026-12-19T04:15:38.819157+00:00",
+  "publication_time_rule": "published only; updated is never used; missing published is discarded",
+  "items": [
+    {
+      "title": "Ukraine war briefing: Zelenskyy says upcoming truces with Russia offer ‘good chance’ for longer ceasefire - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcmItam5NbnNnLWR2dV81blctQ0FTZDRzNEhFek9hVFBxWVFaX1NhanZsZGFJNlBfejJhQUFNMDR1Q0k0NUhBS29XS3pwT28xTnpkUWFid2pXYTJxZEdnMG9hNkdGbjNyZldEOHpvT0Zob3k4Mk8xSWFwUnY4YUtpOUh3M1FUcEVIZmlycmstSzltazdXMjdKX191cWZiN0dDZ2RYR1BBeFd3SWMyenBKekc5OUtwaUdmQjR4LXNqeDRTc1BGeFRtRmdjTVlxZlUzVmQ5X2pUcXI0MWdBNWE4dWZR?oc=5",
+      "summary": "Ukraine war briefing: Zelenskyy says upcoming truces with Russia offer ‘good chance’ for longer ceasefire&nbsp;&nbsp;<f",
+      "content": "",
+      "published": "2026-12-19T02:08:00+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics",
+        "NPR World"
+      ],
+      "source_count": 2,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 4,
+      "score": 16.8,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Trump threatens to pull troops from South Korea unless Seoul pays more - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJ2V1Nsel9BWjA2cVo5VmliaXVQcHltejFsUFpNVWtrRndsY1BFcWJlOGsxUnJ2VWZmSjR5RUVzakhVanhGR19tU2RQLXU3a3dxZnlFRGRmZFFDcmlPUW52UmxZYkhRNXQ2c0tVWTc5UWp0OE04Ukhtaml3a21RZU11Z2FGU1JxU3JwYi1mMTlXZ1J1UXNtMVB1RmRtTUhtR3RyWm9Bb3I1U3F5cmpGVDRPb3dqWV9s?oc=5",
+      "summary": "Trump threatens to pull troops from South Korea unless Seoul pays more&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-18T23:14:52+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World",
+        "AP World",
+        "GN Geopolitics",
+        "GN Top",
+        "Guardian World",
+        "Al Jazeera"
+      ],
+      "source_count": 6,
+      "category": "asia",
+      "category_zh": "亚洲",
+      "stars": 4,
+      "score": 16.4,
+      "is_hypothetical": false,
+      "why_important": "被 6 家主流媒体同时报道，且命中高影响关键词，属当日核心事件。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5",
+      "summary": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-18T16:50:29+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World",
+        "AP World",
+        "GN Geopolitics"
+      ],
+      "source_count": 3,
+      "category": "europe",
+      "category_zh": "欧洲",
+      "stars": 4,
+      "score": 16.3,
+      "is_hypothetical": false,
+      "why_important": "被 3 家主流媒体同时报道，且命中高影响关键词，属当日核心事件。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Russian central bank warns of rate hikes as drone attacks drive up prices - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeU0xVGZWZkMtcUZEdklnMWdDbXh5dDJfSm1IeXVzVUYtYUZqX2xkTlN6M281cDAzdi1rQjY4WjNQTDFOQUZxV0NrcURGTFgweE1iYThxM24yR3NObXg0ZFhMRkY2MHpRYm1FXzZYX2ZKN1BqcE53RlVha2Q4VU5KSHd5SUk0WGZKTjZfM2UyVndCNmxDaW5sd3M0djAxZHItRWppZDlOd2Z0d1JiTmRkSU9QV1R3QjlWZlE?oc=5",
+      "summary": "Russian central bank warns of rate hikes as drone attacks drive up prices&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-18T14:06:54+00:00",
+      "source": "Reuters Markets",
+      "sources": [
+        "Reuters Markets"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 4,
+      "score": 16.0,
+      "is_hypothetical": false,
+      "why_important": "高权重来源 + 高影响关键词，可能对市场或地缘产生连锁反应。",
+      "possible_impact": "可能影响：美债 / 美元 / 美股 及相关产业链。",
+      "assets": [
+        "美债",
+        "美元",
+        "美股"
+      ]
+    },
+    {
+      "title": "'Offered a job, not a war': Southeast Asians duped into Russia's fight - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEVYemdocm1qVTJKam5QTk9NMjBrb0xxMzRHamZCak9GaE5EOS1FZXZXZzlCQ3dOWjJabm12OS1zdVhaLS1jV3FQcFBRNXR3eGUzSEExNmY3MmxhanpjRmRfSHc1aUx4MjV3bmpsRDFZd2dNVW9qTVlhUUZjNDczNnhoVWRqV1hLeHp1UjIxZ2VnSE92SlI1dFZ3RTlRRzlxaGJ2TkZBVHlfSGNadHl4SHlId1pteWs?oc=5",
+      "summary": "'Offered a job, not a war': Southeast Asians duped into Russia's fight&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-19T02:15:49+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World",
+        "GN Geopolitics"
+      ],
+      "source_count": 2,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 15.6,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrdGcxRGszQmVzWG1EQ1MtMml5TVNsNzZOd3dDQ1YwalkzREtNTDhVeDhsZUVZcVhiUm5xNzZRbnZyZU9kdThmZWhQemdnb3FQSndOUmN0dGtOWU8tdDRUXzF0MjFkb0x6OW82OHJidWlvNF9vUzhqUG0xZVTSAYIBQVVfeXFMUFVTeHdfazNlRFZGUmoyWVczLVViSWJic2JlNUZVNF9yZF92Wl8teE15WkNOcWM5d190OFZ5ckt0Z0gzRThGRFFqbjg4MDZVR29BZUJZdXAwcFcyR0NMT0F6SVItWk5kN1FYSElZbVZNUTlvbEVyOUVHLUZWMG1scTBkZw?oc=5",
+      "summary": "Oil prices: Brent and WTI in focus amid spike in Iran tanker attacks\nIran hit at least eight oil tankers across the Middle East, Reuters reported on Thursday, the highest single-day tally since the U.S.-Israeli war with Iran began on Feb. 28.\nMore than half of recorded attacks on vessels since the start of December have occurred outside the Strait of Hormuz, a shift from October and November, acco",
+      "content": "Oil prices: Brent and WTI in focus amid spike in Iran tanker attacks\nIran hit at least eight oil tankers across the Middle East, Reuters reported on Thursday, the highest single-day tally since the U.S.-Israeli war with Iran began on Feb. 28.\nMore than half of recorded attacks on vessels since the start of December have occurred outside the Strait of Hormuz, a shift from October and November, according to Verisk Maplecroft.\nThis photograph obtained from Iran&#x27;s ISNA news agency shows ships in waters of the Strait of Hormuz, in Bandar Abbas on December 13, 2026.\nOil prices were mixed on Friday but notched weekly gains of more than 5%, after several attacks on tankers renewed concerns about supply disruptions in the Persian Gulf.\nIran hit at least eight oil tankers in incidents across the Middle East over a 24-hour period, Reuters reported Thursday, citing maritime security sources, reflecting the largest number of strikes in a single day since the U.S.-Israeli war with Tehran began on Feb. 28.\nInternational benchmark Brent crude futures rose 36 cents to close at $90.02 per barrel. U.S. West Texas Intermediate crude futures fell 26 cents to settle at $81.25.\nBoth contracts settled more than 4% higher in the previous session and up around 3% on Wednesday, recovering from four-month lows.\nBrent crude futures and WTI futures over the last six months.\nSome of Thursday&#x27;s attacks included strikes on two oil tankers loading fuel near Iraq&#x27;s port of Basra, while two other vessels were damaged off the coast of the United Arab Emirates in the Gulf of Oman.\nThe U.K.&#x27;s Maritime Trade Operations Centre reported two separate incidents of tankers being struck by unknown projectiles within the Strait of Hormuz, an energy choke point that typically handled around 20% of the world&#x27;s global oil and liquefied natural gas supplies before the war.\nIran&#x27;s Revolutionary Guards Navy on Wednesday declared a \"new phase\" of management of the strategically vital Strait of Hormuz as Tehran seeks to resist economic and military pressure from the Trump administration.\nSince the beginning of December, over half of recorded attacks have been on vessels outside the Strait of Hormuz, according to analysis by Verisk Maplecroft. That is a marked change from the overall pattern in October and November, the risk intelligence company said.\nDon&#x27;t expect an oil glut in 2027: Energy Outlook Advisors\n\"By maintaining the intensity of its attacks and expanding their geographical range, Iran is seeking to raise the cost to the US of maintaining its role in helping commercial shipping enter and exit the wider Persian Gulf region,\" Hamish Kinnear, principal Middle East and North Africa analyst at Verisk Maplecroft, said Thursday in a research note.\nHe added that Iran is likely maintaining its attacks to keep the U.S. Navy&#x27;s operational costs high and to retain leverage in diplomatic talks, particularly given that U.S. naval activities in the Persian Gulf region and their associated costs will come under scrutiny once Congress begins a new term next year.\nChoose CNBC as your preferred source on Google and never miss a moment from the most trusted name in business news.",
+      "published": "2026-12-18T09:54:53+00:00",
+      "source": "GN Energy",
+      "sources": [
+        "GN Energy",
+        "CNBC Top"
+      ],
+      "source_count": 2,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 15.6,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响：原油 / 能源股 / 油运 及相关产业链。",
+      "assets": [
+        "原油",
+        "能源股",
+        "油运"
+      ]
+    },
+    {
+      "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
+      "summary": "Gold set for second weekly fall as hawkish Fed keeps investors wary&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-18T19:21:40+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World"
+      ],
+      "source_count": 1,
+      "category": "finance",
+      "category_zh": "全球金融",
+      "stars": 3,
+      "score": 15.4,
+      "is_hypothetical": false,
+      "why_important": "央行与利率相关信息会快速传导到全球资产定价。",
+      "possible_impact": "可能影响：黄金 / 美债 / 美元 / 美股 及相关产业链。",
+      "assets": [
+        "黄金",
+        "美债",
+        "美元",
+        "美股"
+      ]
+    },
+    {
+      "title": "How long can US hold out in Hormuz as Iran pushes back against blockade? - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY2lwSXd6enpaTjVBTHYtNjJHcUtTQXo4TXViVEd0TTl0LUlDUndGUy1yZS1uMGFGam1NR2ZncEN4amtCTk9RZVhRMm10WkNZOVZ5NUE2a0FuMndFU1J6a2VpWVVNVnJqeWpWcldBazNXS3JFd25uRXIzZlRhQW5GWjdLd011RnNCa2U2cFF4TG1TN0NIN0xSMDdmbUtwZDY5MWQ5LTZHYkliUk96aXhoVS1OONIBuAFBVV95cUxQdVdwU0hOUzNUeEVxSnJyWU1UcmtpNnFEYXpjVTNLcjd5VWlMN01OOGt6ZGtNNFhjYnBobFVLSFJPUlg4WXhxZDNwbjhqSW91WkcyWU80YWZHS2VXVmgwWmdKdGNQZE1BaGVXUkRhNDF4TDFZTmh6NW5SWFFqbW84aHVMTkV2dF84TFNjWnNOTk9EWEhYdEYwRmlSeDFVUWg1OG9mcTIxQ2NOeTFDS05EdlprdUgybnhX?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPY2lwSXd6enpaTjVBTHYtNjJHcUtTQXo4TXViVEd0TTl0LUlDUndGUy1yZS1uMGFGam1NR2ZncEN4amtCTk9RZVhRMm10WkNZOVZ5NUE2a0FuMndFU1J6a2VpWVVNVnJqeWpWcldBazNXS3JFd25uRXIzZlRhQW5GWjdLd011RnNCa2U2cFF4TG1TN0NIN0xSMDdmbUtwZDY5MWQ5LTZHYkliUk96aXhoVS1OONIBuAFBVV95cUxQdVdwU0hOUzNUeEVxSnJyWU1UcmtpNnFEYXpjVTNLcjd5VWlMN01OOGt6ZGtNNFhjYnBobFVLSFJPUlg4WXhxZDNwbjhqSW91WkcyWU80YWZHS2VXVmgwWmdKdGNQZE1BaGVXUkRhNDF4TDFZTmh6NW5SWFFqbW84aHVMTkV2dF84TFNjWnNOTk9EWEhYdEYwRm",
+      "content": "Share How long can US hold out in Hormuz as Iran pushes back against blockade? on social media\nThis handout picture provided by the Iranian presidency shows Iran's President Masoud Pezeshkian (R) and National Security Council head Mohsen Rezaei (L) during their meeting with Saudi Arabia's Defence Minister, Pakistan's army chief, and Turkey's intelligence chief in Tehran on October 26, 2026 [Photo by Iranian Presidency via AFP]\nIran says it has begun breaking the United States naval blockade of its ports in and around the critical Strait of Hormuz, and events this week are showing it, analysts say.\nIran’s Islamic Revolutionary Guard Corps (IRGC) says its forces struck eight oil tankers in the strait in a single day this week – a record number .\nlist of 3 items list 1 of 3 Iranian FM visits western Africa to build trade and security relations\nlist 2 of 3 US’s Bessent says the dollar’s reign will endure. Why he’s probably right\nlist 3 of 3 Qatar continuing mediation efforts between US and Iran, prime minister says\nThe United Kingdom Maritime Trade Operations (UKMTO), which monitors shipping in the region, also logged four attacks on one day, its highest daily count this month. It has recorded 10 attacks on ships across the Gulf, the Arabian Sea and the Red Sea since Sunday, eight of them on oil tankers.\nThe escalation comes as Mohsen Rezaei, secretary of Iran’s Supreme National Security Council, has announced that “the armed forces have received their orders” to break the US naval blockade in stages, on what he has called a “predetermined timeline”.\nWashington, for its part, shows no sign of backing down. US President Donald Trump has called the blockade, which has largely prevented Iran from shipping oil exports for months, the “most effective in history” and says he is no longer seeking a deal to end the war.\nHow many ships have been hit in Hormuz, and is Iran getting better at this?\nAt least 15 vessels appear to have been struck between December 13 and 17, including eight oil tankers within a single 24-hour period, Elijah Magnier, a military and intelligence analyst, told Al Jazeera, citing combined maritime security reports. The real figure could be higher, he said, because many shipowners are reluctant to report incidents and ships often turn off their transponders while crossing the strait, for security.\nUKMTO has recorded 93 attacks on ships over the past three months, 33 of them in the past month.\nThe IRGC’s claims about the number of vessels it has struck and independently verified figures do not always match – mostly because of ships turning off their transponders and being harder to track. The US military has disputed several Iranian claims about tankers being sunk or set ablaze following collisions with sea mines.\nBut Magnier said the trend shows that Iran has learned a great deal from nearly a year of war with the US.\n“Iran has had 10 months to study American naval behaviour, identify the shortcomings of Washington’s protection arrangements and adapt accordingly,” he said.\n“Tehran understands that it does not need to sink every tanker to impose its will. It needs to convince shipowners, insurers and oil traders that American guarantees of safe passage are commercially unreliable. Washington must protect every vessel. Iran needs only a handful of successful attacks to undermine that confidence.”\nAlexandru Hudisteanu, a maritime security expert who served 13 years in the Romanian navy, told Al Jazeera it was too early to say whether the surge had shifted the baseline in Iran’s favour, however.\n“Looking at the numbers published by UKMTO and other such aggregators in the past six months, there was a visible upward shift starting with October,” he said. “While the current average sits just above one attacked ship per day, these attacks do happen in surges followed by periods where no attacks take place.”\nThat pattern, he said, reflects Iran’s “desire to increase the pressure felt by operators engaged in transits under US forces’ guidance and protection”.\nJoey Hood, a former US deputy assistant secretary of state, told Al Jazeera this week’s figure was high but needs context.\n“According to all the different statistics, including the Iranians’ own, they have hit 120 tankers in the past six months, and this has not changed Trump’s negotiating behaviour,” he said. “Even now, with these strikes increasing, there are still 10 million barrels of oil leaving through the strait, in addition to the pipelines.”\nGulf oil exports have recovered to roughly 80 percent of pre-war levels, although tanker crossings remain far below normal.\nParliament Speaker Mohammad Bagher Ghalibaf said earlier this month that if Iran could not export oil from the Gulf, no one else would either.\nNow, the IRGC navy has, therefore, declared what it calls a “new phase of management” of the strait. Rather than closing the waterway outright, analysts say Tehran is trying to control who passes and on what terms, insisting that vessels coordinate with Iranian authorities and avoid routes it has declared off-limits.\n“We see that Iran has begun a new phase of maritime control, targeting ships that travel on the unauthorised routes Iran has announced,” Abas Aslani, a researcher at the Center for Middle East Strategic Studies in Tehran, told Al Jazeera. “Passage through the Strait of Hormuz must be coordinated with the Iranian authorities.”\nThe goal, he said, is to show Washington that its economic squeeze will fail just as its military campaign did. “Iran wants to convince the United States that this will not work,” he said.\nThe most significant shift is geographic. Attacks earlier in the war were concentrated on the southern side of the strait, off Oman’s Musandam peninsula, where tankers hug the coast. Iran is now also hitting vessels off the UAE port of Fujairah , outside the strait itself.\nFujairah has become the hub for Gulf shipping’s workaround: Oil is shuttled without transponders through Hormuz or piped overland, then transferred ship-to-ship onto tankers for the onward voyage. On Wednesday, the Marshall Islands-flagged crude tanker Ocean Loyalty was reportedly struck by four drones while at anchor off Fujairah, and another tanker was hit and caught fire in the ship-to-ship transfer area.\n“The targeting of tankers off Fujairah, including vessels involved in ship-to-ship oil transfers and floating storage, demonstrates that the confrontation has moved beyond the Strait itself,” Magnier said.\nHudisteanu said Iranian forces had attacked ships along Iran’s entire coastline over the past week, “from north of the Gulf, near Basra, all the way to the Gulf of Oman in Fujairah”.\nHe said he does not expect Iran’s playbook to change much, however: Attacks on shipping, claims of mine threats, small boats used as spotters and possibly for short-range attacks, attempts to capture US drones and to bring them down where possible.\nTehran has also announced new rules of engagement for US warships enforcing the blockade. Rezaei said Iranian forces would strike US vessels that came within an unspecified distance of Iranian ships.\nThe message, Magnier said, is straightforward: “If Iran cannot export its oil, Washington’s regional allies should not expect to export theirs with impunity.”\nIran’s aim appears to be not to defeat the US navy but to make the blockade economically and politically unsustainable for Washington, through lower-grade, “sub-threshold” attacks that steadily raise the cost.\nThe Gulf states are adapting too, Hood said, by shipping more of their oil on their own national tankers.\n“When Iran fires on these tankers, it is firing on Qatar and the United Arab Emirates, not on ships from Panama or Liberia,” he said. “That makes it harder, economically and politically, for Iran to target them.”\nThis photograph from Iran’s ISNA news agency shows ships in waters of the Strait of Hormuz on December 13, 2026 [AFP] What state is the US Navy in?\nThe USS George HW Bush, one of the US aircraft carriers in the region, has had its deployment extended for a third time, and a planned December port call in Thailand has been cancelled.\nIn a letter to families on Thursday, the carrier’s commanding officer, Captain Justin Issler, said the ship’s time on station had been extended again, without saying for how long or why. The Bush left Norfolk, Virginia, on March 31 and has made just one port call since, a four-day stop in Phuket in October. US carriers normally deploy for six to seven months and stop in port every 30 to 45 days to resupply, carry out maintenance and rest crews. Sailors’ families have reported strained morale and dwindling supplies on board.\nOn Thursday, US Congresswoman Sara Jacobs called for the USS George HW Bush to be returned home, in a post on X. “These extended deployments – for a reckless, illegal war we don’t need – are hurting our service members. Bring the USS George H.W. Bush home now and end this war!” Jacobs wrote.\nEarlier this year, it was revealed that several sailors had attempted suicide on board the USS Abraham Lincoln , which also endured an extensive deployment before being finally recalled.\nMagnier said that cancelling a single port visit in wartime is routine in itself.\nHowever, “keeping an aircraft carrier originally scheduled for a six- to seven-month deployment at sea for more than 260 days, extending its mission again and cancelling its planned visit to Thailand is considerably more revealing,” he said.\n“Washington has sufficient naval power to maintain its presence, but increasingly limited flexibility to rotate its forces without compromising commitments elsewhere. Every additional month affects crew endurance, maintenance schedules and the availability of carriers for other theatres, particularly the Indo-Pacific.”\nHudisteanu said the US Navy is built around extended deployments, so time on shore is normally an important part of keeping crews’ morale and readiness up. Furthermore, port calls are opportunities for warships to undergo essential maintenance.\n“However, under war conditions, the crew is expected to be on extended sea duty and this is what we see just now,” he said. The cancelled leave might also be linked to Tehran’s announced intention to break the blockade, he said.\n“Given that a blockade requires constant presence and engagement, these types of extended sea duties are expected when the US Navy needs to sustain presence in other theatres as well,” he said.\n“Let’s not forget we’ve had thousands of soldiers and sailors in this region for more than 30 years,” Hood said. “Of course it’s hard, but it’s not impossible. This is just a different mission, that’s all.”\nMilitarily, the US can sustain the blockade for many more months, Magnier said.\nHood said the blockade is currently costing about $1bn a month, “an operation President Trump can sustain for years, as we have seen in Cuba and elsewhere”.\nThe bigger constraint may be political. Democrats, who won sweeping gains in November’s midterm elections, take control of both chambers of Congress on January 3.\nTheir first attempt to choke off funding for the war has fallen short. Congress passed a stopgap spending bill on December 11 that keeps most of the government funded until March 19, without the restrictions on Iran war funding that Democrats had sought.\nA Senate amendment from Tammy Duckworth that would have cut off money for offensive operations against Iran and for the naval blockade never got a vote. The bill also left out the money the administration wanted to replace munitions used up in the war. Republicans have signalled they do not consider the blockade an “offensive” operation.\nMagnier said January and March will be critical months for the US blockade. “Their proposed restrictions explicitly include the naval blockade of Iran,” he said. “Donald Trump’s greatest difficulty will be explaining what another six months of war can achieve that the previous 10 months have failed to deliver.”\nHood said Democratic opposition has limits, however. “Everyone is calling for an end to the war, even Trump himself, but they all want it to end on different terms,” he said. “There isn’t a single Democrat willing to accept Iran’s seven demands .”\nHudisteanu said the blockade could become a tacit compromise in Washington. “History shows us that there is always a risk that a certain administration’s war becomes a US war if sufficient time or events take place,” he said.\nEven a Congress opposed to the war, he said, might conclude that the situation cannot be left unresolved and accept some form of action against Iran. “The blockade might be that tacitly accepted compromise. If that is the case, Washington would be in a position to sustain this blockade indefinitely, unless some material conditions change dramatically between the belligerents.”\nTehran, meanwhile, is under enormous economic strain. Seaborne oil exports have collapsed from 1.8 million barrels a day before the war to about 300,000, inflation has topped 80 percent for seven straight months, and the International Monetary Fund expects the economy to shrink by more than 7 percent this year. Schools and universities have been closed in several provinces to save power.\nAslani said Iran is feeling the strain. “Of course this puts heavy pressure on Iran, and Iranian officials acknowledge that more than anyone,” he said. “But this pressure has not translated into surrender, the surrender the United States wants to see.\n“This is not a GDP contest between the United States and Iran to see who wins,” he said. “What we want to see is the threshold of endurance that will decide who wins this war.”\nIran has “no choice but to endure it”, Aslani said, and is trying to blunt the blockade by refining more of its crude and turning it into petrochemicals, and by using costlier export routes. Surrender, he said, “would be interpreted as a sign of weakness” and would bring new hostilities rather than a better deal.\nWashington can give up the blockade without giving up its military presence in West Asia, Magnier said.\n“The most plausible face-saving arrangement would involve the simultaneous lifting of the American blockade and Iranian restrictions on commercial navigation, accompanied by a negotiated maritime security arrangement involving regional countries,” he said.\nThat would allow both sides to claim victory. “Trump could declare that he had restored freedom of navigation, secured international energy supplies and prevented a wider regional war. Tehran could claim that it had forced the world’s most powerful navy to lift its blockade.”\nHood said the way out could come from the region. “The only solution here could come from the regional countries, if they find a third path, like peacekeeping or peace-monitoring missions that ensure commercial shipping continues without any threat to Iran, and Trump ending the naval blockade,” he said.\n“That won’t solve all the problems between them, but at least they will be able to breathe economically.”",
+      "published": "2026-12-18T10:38:27+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 15.3,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响：原油 / 能源股 / 油运 及相关产业链。",
+      "assets": [
+        "原油",
+        "能源股",
+        "油运"
+      ]
+    },
+    {
+      "title": "Stock Market Today: Dow, S&P 500 Futures Mixed After Howard Lutnick Faces Scrutiny at Nvidia Hearing — MU - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNQnpfYWtsRkRXNjVncmFBWHNEZGFwYVBjc05KZjd0NXJyNGpBSE04ZGVDQmdiM01qdWdKdkVyalBrNV95ME5CMTVtWW5JRlE5T0w1MS1LYVRlaGFrRUhjamVxdERqYVBMbkFsYzVWVGp6Vk5XRVF1dFN1UVhWS1FjUkt0c3piMzRUSVN2Z2pydF8zMkI3bVZ3VVhWZ0VadzdhWWVmMWhoajlHOUs1d29raDhXYVZ2OTZsb0lEbC14RUNwRHNkYzVDaHctNjdXcmM2bTdZOFRfM0RJemVFQkowSE53YWNlRDJUYW9kMENDNXRZTWhjV3NuVVBxXzkzdzk3NDhPWg?oc=5",
+      "summary": "Stock Market Today: Dow, S&amp;P 500 Futures Mixed After Howard Lutnick Faces",
+      "content": "",
+      "published": "2026-12-18T10:02:14+00:00",
+      "source": "GN Markets",
+      "sources": [
+        "GN Markets"
+      ],
+      "source_count": 1,
+      "category": "markets",
+      "category_zh": "市场",
+      "stars": 3,
+      "score": 15.3,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响：科技股 / 半导体 及相关产业链。",
+      "assets": [
+        "科技股",
+        "半导体"
+      ]
+    },
+    {
+      "title": "This Ukrainian shelter was the pulse of the community. Then a Russian strike killed 72 - AP News",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SSXZMcWhaRVh1VDljX0p5NnpBNVJkdWNFblRzY2cwWnktZFVvd0ZHZk1md0V5cWNyRFpFdGVzRkl3Z1poRC0xYWxRQkp0OTh3TW5HeWJhWkcyc2MxTjB6QnBPejNxOWR6LUZKS1NB?oc=5",
+      "summary": "This Ukrainian shelter was the pulse of the community. Then a Russian strike killed 72&nbsp;&nbsp;AP News",
+      "content": "Inside the Ukrainian underground shelter where a Russian strike killed 72 | AP News\nThis Ukrainian shelter was the pulse of the community. Then a Russian strike killed 72\nAn AP reconstruction draws on survivor accounts, police body-camera footage and floor plans to piece together what happened.\nPolice officers carry a body recovered from an underground school destroyed in Komyshuvakha, Ukraine, Nov. 6, 2026. (AP Photo/Evgeniy Maloletka) By Vasilisa Stepanenko , Samya Kullab , Volodymyr Yurchuk and Evgeniy Maloletka\nThe underground shelter had become the community’s last lifeline.\nBeneath the grounds of an old school in this front-line settlement in southeastern Ukraine lay a fortified subterranean civic center, 15 kilometers (9 miles) from the battlefield. The vulnerable few left in Komyshuvakha came to collect bread, see a doctor, sort out documents and survive another day of Russia’s war .\nNov. 2 began much like any other Monday. Administrative staff arrived early. In the kitchen, a volunteer began preparing food. Residents left home, making their way to the weekly bread distribution. Local police escorted aid convoys.\nBut by midmorning, the shelter would become the site of a mass killing – the second-deadliest attack on civilians in Russia’s full-scale invasion, after the Mariupol theater strike .\nRussia's Defense Ministry has said its forces struck Ukrainian military formations in the area. But an Associated Press investigation — reconstructing the attack through exclusive reporting in and around Komyshuvakha; interviews with survivors, witnesses and community leaders; police body-camera footage; floor plans; and Ukrainian probe findings — found that the shelter’s humanitarian role was public and unmistakable, with no evidence the compound was used for military operations.\nRescue workers clear rubble to recover bodies from an underground school destroyed in Komyshuvakha, Nov. 6, 2026. (AP Photo/Evgeniy Maloletka)\nOver nearly three hours, a morning of aid distribution and routine community work turned into a desperate rescue effort. After the first bombs struck the school grounds, warnings of another attack sent residents, police officers and rescuers rushing underground. A third bomb pierced the shelter’s reinforced-concrete roof and exploded inside. In all, 72 people were killed.\nRussia's Defense Ministry did not respond to AP's questions about the strikes, the intended target, the civilian nature of the site, and any evidence of military work there.\nThe floor plans — obtained exclusively by AP — show classrooms, aid storage, administrative offices, a medical clinic and overnight accommodation, with no facilities designated for storing weapons or ammunition. Interviews, notices of aid distribution and body-camera footage confirm that residents, aid workers, police and emergency responders used the site exclusively for civilian services and humanitarian work.\nThe U.N. Human Rights Monitoring Mission, after its own interviews and extensive outreach, reached a similar conclusion.\n“We have nothing to indicate that this site was being used for anything other than providing services to the most vulnerable people living in the front-line area, many of whom had nowhere else to go,” said Danielle Bell, head of the U.N. Human Rights Monitoring Mission in Ukraine. She said the attack appeared to violate fundamental principles of international humanitarian law.\nSusan Farbstein, director of Harvard Law School’s International Human Rights Clinic, cited the principle of distinction, which requires parties to distinguish between civilian and military targets.\n“It’s hard for me to see how this could have been understood to be or be mistaken for a military object,” she said.\nFour military personnel and one medic serving with a territorial defense unit were among the 72 people killed, Ukraine’s National Police confirmed to AP, noting that they'd arrived to help people wounded in the initial strike. Military personnel are not uncommon in front-line communities, where they may be present for logistical support, rest or other duties.\nNearly five years after Russia launched its full-scale invasion of Ukraine, the war has devolved into a grinding struggle across the country’s vast eastern front. Russian forces continue to make slow, costly gains, while Ukrainian troops hold on to positions under relentless pressure, sometimes withdrawing only after fighting leaves towns and villages in ruins. The U.N. says nearly 18,000 civilians have been killed and over 57,000 wounded.\nThe Komyshuvakha attack is notable for the use of a guided 3-ton bomb that investigators said appeared to have been fitted with a delayed fuse to penetrate the ground before detonating and for the presence of a Russian reconnaissance drone overhead between strikes — both pointing to a deliberate attack.\nAbout 400 residents — most retirees, a quarter needing constant care — remained in the settlement, from a prewar population of 5,000.\nDrones increasingly have made movement dangerous, and the shifting of aid and services essential to survival underground is a reality reflected along Ukraine’s 1,200-kilometer (745-mile) front line. But residents are harder to reach, putting them and aid workers in danger.\nIn this settlement, the school was one of the last places to get help.\n“I would say it was the safest place in Komyshuvakha for all of us,” said firefighter Radion Palii, who would become one of only four to survive.\nThe following account was pieced together through AP's investigation, with on-the-ground interviews in Komyshuvakha, body-camera footage and other documentation.\nAs a survivor, Palii — now undergoing treatment for injuries, including fractures to his jaw and collarbone and an arm wound that required surgery — is still coming to terms with what happened.\nHe didn’t understand when people called him lucky. He said it’s sinking in, but he has no answer for why he lived.\n“There were many details that could have played a role, where someone stood, where someone sat,” said Palii, whose grandmother was among those killed. “I can’t say what made the difference.”\nParamedics perform CPR on a woman injured in the strike, Nov. 2, 2026. (AP Photo)\nA family member cries beside three coffins, Nov. 7, 2026. (AP Photo/Evgeniy Maloletka)\nGone, too, were social workers, caregivers, spouses.\nFour employees of the community’s territorial social services center died. They brought food and assistance to elderly residents, people living alone, the sick and disabled.\nIn the confusion after the attack, no one reached out to one bedridden man. His caregiver had been killed. By the time people eventually came to evacuate him, days later, he was already dead.\nCommunity leader Karapetian does not yet know how Komyshuvakha will carry on. He’s stepped back from his duties in the wake of Nataliia's death. The remaining staff has tried to keep services running for residents who still depended on them.\nHe plans to return and find another basement – a new place to distribute bread, deliver services, give residents a new lifeline.\n“The main thing is not to break,” he said, bending down and holding onto the earth above his wife’s grave. “We have a responsibility to the people who are still alive.”\nOver three hours, a morning of aid distribution and community work at the shelter in Komyshuvakha turned into a desperate rescue effort. In all, 72 would die in a Russian strike. Watch AP’s video on the Nov. 2 attack.\nKullab reported from Kyiv. Associated Press journalist Susie Blann contributed from Kyiv.",
+      "published": "2026-12-18T09:04:12+00:00",
+      "source": "AP World",
+      "sources": [
+        "AP World",
+        "BBC World",
+        "GN Geopolitics",
+        "GN Top",
+        "Guardian World"
+      ],
+      "source_count": 5,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 14.7,
+      "is_hypothetical": false,
+      "why_important": "多源确认（5 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Wary China warns Japan on nuclear weapons after Tokyo revises defence policy - South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTkVzRHNPZmdmRV90alJjdWJMSndmanJ2SG9mU3B0ZUVBMUlxYWFqNXU5NURnTFpFeV9yNEV5bFlpZEJuMXhUUU5DRXBCWnI4dkprNHZTMFFpSEZWNk5uNGlqSUp0VWdaTDJxQ0pMSFU4cE1kSmprbjZvMEpLNVJybnFpTDV3Um90aDRQN1Z4VGxyRnJoQnhYcThNeEdFNlJmS0JEUnJraVZ0MmNnZ0txU2xXVnJaME1BOG5lYjlTUjdjdXZ4OFBUdkpmVdIBywFBVV95cUxOeTJvUS1Ybng5b0ZBMHVlWlVsV3ZYU3dsZkhSUng3b21XOVBBcFhKTkxmR0h6TENXUnVkdUF1Y2lsX2ppU014VjFjM1FfbE5FSmdIV1pacERHYWJZOGdrUFVOWEs0cEpxTnFmSGV2ZERjUnhFbzZsSDFfQ08xX0oxZGR3c2hEQ1FTQkpqWl9sRnZTbXlKS2pyM2VLa0R2bEoxYzZsa3ZQV21sMHVob3BBN3VMYnp3ekVBN3NPLXZqUUhONUt6b3NCOGR4UQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOTkVzRHNPZmdmRV90alJjdWJMSndmanJ2SG9mU3B0ZUVBMUlxYWFqNXU5NURnTFpFeV9yNEV5bFlpZEJuMXhUUU5DRXBCWnI4dkprNHZTMFFpSEZWNk5uNGlqSUp0VWdaTDJxQ0pMSFU4cE1kSmprbjZvMEpLNVJybnFpTDV3Um90aDRQN1Z4VGxyRnJoQnhYcThNeEdFNlJmS0JEUnJraVZ0MmNnZ0txU2xXVnJaME1BOG5lYjlTUjdjdXZ4OFBUdkpmVdIBywFBVV95cUxOeTJvUS1Ybng5b0ZBMHVlWlVsV3ZYU3dsZkhSUng3b21XOVBBcFhKTkxmR0h6TENXUnVkdUF1Y2lsX2ppU014VjFjM1FfbE5FSmdIV1pacERHYWJZOGdrUFVOWEs0cEpxTnFmSGV2ZERjUnhFbzZsSDFfQ08xX0oxZG",
+      "content": "Wary China warns Japan on nuclear weapons after Tokyo revises defence policy\nJapan endorses higher military spending and says it will decide in the next financial year whether to have nuclear-powered subs\nBeijing said on Friday that it would watch Tokyo’s next steps closely after Japan’s cabinet approved revisions to three key security documents .\nThe changes include a commitment to decide in the 2027 financial year whether to acquire nuclear-powered submarines to bolster its counterstrike capabilities, according to Kyodo News.\nChina warned that Japan’s non-nuclear obligations were absolute and could not be sidestepped.",
+      "published": "2026-12-18T11:56:00+00:00",
+      "source": "GN China",
+      "sources": [
+        "GN China"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 14.7,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响：A股 / 港股 / 人民币 及相关产业链。",
+      "assets": [
+        "A股",
+        "港股",
+        "人民币"
+      ]
+    },
+    {
+      "title": "European shares steady as investors digest ECB decision; Novo Nordisk gains - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVU1nNU0zZ1JpMElvOEM3aGEtZFVXUWtRdWhJT3UzWlRzMnpyQUdpV1NyRERoT3lkaldsT0xhQUd3TEw3WVNDSHFua3NpSm5DOGluQVJBUUNkaGtPNjN0Rm1tcTEySklYTm5lMWo4R3lJSmFvX0N5d18wOURKRDNHWVNoQzVjQXNzcDhIRGprWnc5dTNXd09tbjJET1BKM3RZbVpCMDQtVmRrWHR3d25uYkV1djQtdmNscVZ5RE85aw?oc=5",
+      "summary": "European shares steady as investors digest ECB decision; Novo Nordisk gains&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-18T08:28:14+00:00",
+      "source": "Reuters Markets",
+      "sources": [
+        "Reuters Markets"
+      ],
+      "source_count": 1,
+      "category": "europe",
+      "category_zh": "欧洲",
+      "stars": 3,
+      "score": 14.6,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Japan's biggest postwar military buildup reaches factories and homes - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRjZhYW9PS3VqSVN3U3hfVDBtd3kyTEdJV2ljdzM2aDRFVUx5bkZQOEpUa3NVRW1oS3ZxTEJTOVJsdTdubVpkWG9iU2xLdjJPUDRzbzBRSDRKXzI3bTlRcVhkcmVyOFBYTURCR0kwY29jMFZzZU4xUkw4MlZmM3pWQjNBazF3dldMU0hSMWhabHRCRnMyQnJuMGUySDZ0cXc0a1ZiNnhkN1dRRjA4bkZjdA?oc=5",
+      "summary": "Japan's biggest postwar military buildup reaches factories and homes&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-18T15:10:51+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 14.4,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "US State Department disputes China’s account of Trump’s Taiwan remarks at dinner with Xi - AP News",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ0JkU2RMc0JMSEdRR2w5NXlETE9zeXNfNWw1QVZfVk0tdF94UnhtSFJxbFlHak1vU3FuX2Nkb3VGWlExNm9NcEJNQzU3WVBRUWl0MF9xWV9SS3k0TndhT2xYWjZQOWF1OWlJSkxjclg5Z29PNmNydXAwaXVYNUYzRmlJa0JUODZOSFB1WmlQeVZCOFhDYjZOYUxoRHJ0aWRo?oc=5",
+      "summary": "US State Department disputes China’s account of Trump’s Taiwan remarks at dinner with Xi&nbsp;&nbsp;AP News",
+      "content": "",
+      "published": "2026-12-18T17:17:00+00:00",
+      "source": "AP World",
+      "sources": [
+        "AP World",
+        "GN Geopolitics",
+        "GN China"
+      ],
+      "source_count": 3,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 14.3,
+      "is_hypothetical": false,
+      "why_important": "多源确认（3 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响：A股 / 港股 / 人民币 / 台积电 / 半导体 / 亚太市场 及相关产业链。",
+      "assets": [
+        "A股",
+        "港股",
+        "人民币",
+        "台积电",
+        "半导体",
+        "亚太市场"
+      ]
+    },
+    {
+      "title": "Iran's economy is under siege, but resisting collapse - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHJCZkhaOTl3eGE0YVoyX0ZwLXhqd1UzaTcyblJnaFdiRFpuZVNkbEczRGtoWlNkaW1hS1JWMlk5aS1heDBpR3NtdHNPMEZSMllWZkt6MGg2UThrZkRWUk9zOGgxNDNncVJUVEFDUFk5YWoxXzZDcE5FdV9xaHlWdGU2YnQyMmt0a0lIT1VTMVlmMHRwRXBLU0UzRkRKY1NGRmpv?oc=5",
+      "summary": "Iran's economy is under siege, but resisting collapse&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-18T18:22:31+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World",
+        "GN Geopolitics"
+      ],
+      "source_count": 2,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 14.2,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Air Force officer explains decision to become a conscientious objector amid Iran war - Military Times",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVzhKRzJWZjlXdmZlVUk0RmUzT2doemF5cUE0RkVhOTFXd1BtLUNoam1wWjA0MWxvRDJhY0RmZDI3NjVLUGh3MlJMT0NmZDBpZVRiOVhlU1NpU21mNTZjaUxkOHFsTkFnZllBMzlFajlVdlB1WVFXMjRmQk82ZzltNXpOMVNsX0gtQWFrQlJTbTc0RnVQLVdlRlRFVGFnT2tqM2pPa3NGN0ZRVV9rUE55bnRIR2UxcDJKeWl1TWNRMkctQTFyUHNSMDNuRnRzdHNxOGZmMkxOYmtLV3JEVXc?oc=5",
+      "summary": "Air Force officer explains decision to become a conscientious objector amid Iran war&nbsp;&nbsp;Milita",
+      "content": "Air Force officer explains decision to become a conscientious objector amid Iran war\n2nd Lt. Alejandro Muniz stands for a portrait. (Courtesy of Muniz)\nThe two years 2nd Lt. Alejandro Muniz spent in the U.S. Air Force led him to develop a mindset of peace, ultimately leading to his designation as the first known U.S. service member to receive approval for a conscientious objector application filed since the start of the Iran war.\nMuniz, a former pilot trainee at Vance Air Force Base, Oklahoma, told Military Times that he initially joined the military in 2024 for the \"typical\" reasons: the desire to serve and defend the country. Although becoming a pilot was his dream, he left flight school after the first strikes against Iran, when increased rhetoric surrounding the conflict made him \"uncomfortable,\" he said.\nLike hundreds of other service members who have expressed interest in the conscientious objector process, Muniz considers the war in Iran the “catalyst” for his move to become a conscientious objector, specifically the February bombing of an Iranian girls’ school in Minab.\nOn Feb. 28, the first day of the Iran war, Shajareh Tayyebeh Elementary School was struck by a U.S. Tomahawk cruise missile , killing at least 165 people, most of them schoolgirls.\nThe Pentagon previously announced it planned to hold its internal investigation into the strike until after midterms, despite various independent investigations already pointing to U.S. involvement in the strike . The Pentagon has yet to release its findings.\nMuniz was separated from active-duty service on Monday, an Air Force spokesperson confirmed to Military Times. The Center on Conscience and War , an organization that assists service members with their filings, claims his honorable discharge took effect Tuesday.\nCCW Executive Director Mike Prysner told Military Times that Muniz underwent a “deep moral and ethical transformation” during this process, emblematic of a sentiment within all who question their beliefs.\nFor the conscientious objector application, a service member must prove a moral, ethical or religious objection to participating in war in any form. For his application, Muniz says he centered it around his belief that war usually involves the state pitting the most disenfranchised people of a society or nation against each other, with those ultimately being the ones who suffer the most.\nBooks and philosophers took center stage, with him even quoting an excerpt from Jean-Jacques Rousseau’s “The Social Contract,” which is known for arguing that state authority comes from a collective agreement among citizens instead of force.\n“War is then not a relationship between one man and another, but a relationship between one State and another, in which individuals are enemies only by accident, not as men, nor even as citizens, but as soldiers,” Muniz quotes from the book, saying it resonated with him.\n“I don't believe that the average Iranian hates America or, if they do, it's the state, not the people,” Muniz said. “I really value peace and mutual understanding as a way of going through life, and building, rather than violence and destruction.”\nIn the application, he also referenced “Eichmann in Jerusalem: A Report on the Banality of Evil” by political theorist Hannah Arendt, which was published in 1963. Muniz says that Adolf Eichmann, who was one of the architects of the Holocaust, argued while on trial that he wasn’t an evil person and only a bureaucrat.\nMuniz describes how the book showed that evil doesn’t always look the way you’d expect it to, going on to say the institution of the military itself can be “very destructive and very corrupt.”\n“Being a [conscientious objector], you can't object to one conflict or one administration,” he said. “You're against war as a whole. So I guess in that sense, my framework, it kind of focuses on class. That it's a class issue and my experiences have shown me that it's unethical and it's needlessly violent in my opinion, and I think we should be past the point of needing to do that.”\nPreviously, Muniz likened being a conscientious objector to being a pacifist. But he differentiates violence from the state and war as a different entity than defending family or local community.\nThese thoughts were potentially always in the back of his mind, Muniz says, but it wasn’t until the conscientious objector process began that he really wrestled with his beliefs.\nWhile waiting for his reclassification training to begin, Muniz had a lot of time on his hands to read, helping him to understand what it means to be anti-war. He pondered what it meant as a participant, especially while seen as the “stronger power,” and how veterans from many conflicts return home being anti-war.\n“We're not some tiny country defending our borders from whatever. We got an ocean on two sides and allies on the other two,” he said. “So, in my view, it was like we're exporting our wars for interests. It's not national security; it's not safety; it's not X or Y. It's for capital. It's for corporate interest.”\nHe says he was already in the process of reclassifying into intelligence, without a conscientious objector goal in mind, when Air Force Chief of Staff Gen. Ken Wilsbach visited Vance in April. Wilsbach's remarks made Muniz realize his views were being “challenged.”\nAir Force Chief of Staff Gen. Ken Wilsbach speaks to airmen during a visit to Vance Air Force Base, Oklahoma, on April 15, 2026. (Sarah Smith/U.S. Air Force)\n“When I saw [Wilsbach] speak, and it was right after Minab, and it was right after the president said ‘wiping out an entire civilization,’ which was incredibly unpopular, and then hearing him say stuff … like ‘getting them in the jugular’ or ‘eviscerating’ or ‘destroying,’ it seemed to be pretty inappropriate to be talking that way in a conflict that is deeply unpopular, and I've seen civilian deaths already,” he recalled.\n“Of course it wasn't just Wilsbach,” he continued. “I mean, it was just kind of a culmination of being in the military and seeing what that kind of environment, culture is like.”\nAs time went on and the Iran war escalated, Muniz decided even intelligence, like flight school, wasn’t going to work for him because both could be directly involved in the war.\nThe lengthy process of becoming a conscientious objector involved a hearing with an officer on base to determine the sincerity of the application and to understand the nature of his beliefs. The application went up through the chain of command, with everyone giving their recommendation, and Muniz was also required to meet with the base’s chaplain and a mental health professional.\nIn total, Muniz said the process took around nine months. He received approval in early December.\n“I think right now, I'm grateful that there's even a system that you can do that because not everywhere has that right, so I do still understand that, and I am grateful for it,” he said.\nMuniz said he believes being a conscientious objector isn’t overly political or about being particularly against a certain administration but against the reality that war is “old men fighting and young men dying.” He said upon reflection, he didn’t want to continue on, especially during the Iran war.\nMuniz said that it’s acceptable for one’s views to change and develop, especially as a service member. He hopes that those in service don’t lose sight of what it’s all for, he added.\n“It's about the people. It's not about the nation as it exists, like as its own entity,” he said. “In our founding document it says ‘We the people.’ And that's extremely important because that's what this is all for. I mean, even defense, you're defending the people of the nation, and it doesn't really feel like that's what we're doing anymore.”\nAlthough Muniz was not the first service member to file as a conscientious objector, he was the first to receive final approval, followed closely by a second unidentified member of the Air Force.\nNo other service’s review board has returned decisions since the war began about claims filed by CCW and Quaker House , another organization that provides assistance in the conscientious objector process, Prysner said.\nSince the conflict started, the organizations have assisted approximately 250 service members with conscientious objector requests, a 300% increase in claims from prior years.\nThe Air Force spokesperson said that the service received 14 conscientious objector applications in 2026, adding that as of Wednesday, seven have been approved.\nCristina Stassis is a reporter covering stories surrounding the defense industry, national security, military/veteran affairs and more. She previously worked as an editorial fellow for Defense News in 2024 where she assisted the newsroom in breaking news across Sightline Media Group.",
+      "published": "2026-12-18T18:35:28+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 14.1,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Miliband warns US against renewing hostilities against Iran - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWVdtSUQzbTRua1FKWXZjb1I3MGVOLVAyenZzNTZpaWQ5WEM2UzBzMXFXbkJfcFhpZzJjRFIxY3dzSWtMczZrMldHSjZScmx3cGJJWmlZZXFKUWhjZGQwWThyejFRY3VnbnNtZldNenk3SWtJNWNPN3Yza0l5MlpRSWl5ekd3TVVSRXZyZ05fVlptNW1DSWlna0ZVY3c3U3N6NHBhc2NsVEQ?oc=5",
+      "summary": "Miliband warns US against renewing hostilities against Iran&nbsp;&nbsp;The Guardian",
+      "content": "",
+      "published": "2026-12-18T17:42:00+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics",
+        "Guardian World"
+      ],
+      "source_count": 2,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 14.1,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "The New York Times. . During Thursday’s heated Senate hearing, Commerce Secretary Howard Lutnick blamed other Trump administration officials and Nvidia for how advanced chips ended up in China. Ana Swanson, our trade reporter, explains. - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNGVvaWE5U3BhS1lrX1k2X1pYVFNRay03SEpBY3B0S29jQmhoVGs3R1YwSzFTMjVvSEJpSk0tWXdfNy1pcWxORlNlOWVMb0dwMVQ2MzlZUXdvajI5WnNiUzR1LWJJUEF3Ukd2MTgzWG1HQldweW9pb0VyODdzdTg2N0dIUGlwT1VkbExreXNIU0ZyUnpBWnVyMmZfMG1kcGZCaURVV1ZuMEZQSFdIVU9qMVhmZEk?oc=5",
+      "summary": "During Thursday’s heated Senate hearing, Commerce Secretary Howard Lutnick blamed other Trump administration officials and Nvidia for how advanced chips ended up in China. Ana Swanson, our trade reporter, explains. | The New York Times",
+      "content": "During Thursday’s heated Senate hearing, Commerce Secretary Howard Lutnick blamed other Trump administration officials and Nvidia for how advanced chips ended up in China. Ana Swanson, our trade reporter, explains. | The New York Times",
+      "published": "2026-12-18T19:25:02+00:00",
+      "source": "GN China",
+      "sources": [
+        "GN China"
+      ],
+      "source_count": 1,
+      "category": "ai_tech",
+      "category_zh": "AI/科技",
+      "stars": 3,
+      "score": 14.1,
+      "is_hypothetical": false,
+      "why_important": "科技与半导体龙头动向常带动整个板块情绪。",
+      "possible_impact": "可能影响：A股 / 港股 / 人民币 / 科技股 / 半导体 及相关产业链。",
+      "assets": [
+        "A股",
+        "港股",
+        "人民币",
+        "科技股",
+        "半导体"
+      ]
+    },
+    {
+      "title": "Ukraine broadens its EU negotiations in a major symbolic step toward membership - AP News",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORl9KajFmbnU1WHU5aElGdC1tN1ZINGNsX3VVbE5tbDhBenBGSy1vbWRlamltTHhuT3RHQ2NaYkQyc3BGenk1Wnk5VzAzN05lcm9mWkp3aTNRM0FGMEFLa2hLSkVKQkJDUDM3RWFRN3ZXQ2R5VmViN21MNjFUREJuRWt0TlhqT05CanRWVi1SaGRLdC16QVZRSm9pMDREZw?oc=5",
+      "summary": "Ukraine broadens its EU negotiations in a major symbolic step toward membership&nbsp;&nbsp;AP News",
+      "content": "",
+      "published": "2026-12-18T10:47:00+00:00",
+      "source": "AP World",
+      "sources": [
+        "AP World"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 13.9,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Former German chancellor Schroeder leaves Russian company board after EU sanctions - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLVZCb09ES2FGTVdwWTJ2UHZ4R1o5QmJjLVFXVWtzVlJVdGwxTjJVU0Q3aGlpcjNFXzZjZVVVdDJGZWlsQUhxeUI4MENmd2xzTkZMQnBtdUFJTEk4d3lVVkh0ZWJMODdFUGh3S3BRcGF5cTNGeGRYZDFTOUJONEZLOXhOQ2RzeXhKWjVLRlpNUl9iRHlSV19UUlNrbmcxWUVlb1RmbEdoWVZaVmpMX2RsU1dKR2ROakp4ZDZZaVFMSHVCZmJFN3A4?oc=5",
+      "summary": "Former German chancellor Schroeder leaves Russian company board after EU sanctions&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-18T11:16:51+00:00",
+      "source": "Reuters Markets",
+      "sources": [
+        "Reuters Markets"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 13.8,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Trump says a meeting with North Korean leader will be arranged next year - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWjBjWGxkVmJ5ZS1mbVB1WW5CaGVpN29Fc284QkdEQWJ1dG0xOTYyRDI3UXJpOVF3Wlc4dTFER0MxdDBDV3BlREtXczgyN1pTdHh0eW1RaEVIRDR3T0ZFajlVeDRQWnBhczhkTUhib0ljM1N0RE9DZTFhWXgwOGdTcDJ6cGJJVnItaEFVWGRBQUI5TEJiYW5VaXpyZF96ekF4OWNpVmhIanFWalhvRGtKYlBicUxlSnVqY3o5aFR3RUQ0SVFQ?oc=5",
+      "summary": "Trump says a meeting with North Korean leader will be arranged next year&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-18T22:40:24+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World",
+        "GN Geopolitics"
+      ],
+      "source_count": 2,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 13.6,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Trump administration blacklists Megaspeed unit - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNnhrMDg0TjVlaGVDYWVmSk9qZExOamlaZGxwcHlDbFpCYlZqcEZXSFdRY1AtMy1LR2JOdUpHX0VDY3lBX1ZJdWdNa0JTUk9wN3o5NUdheFk4Z1E5MS1HTGVFaHlDT3dCV1hDWVdPQVA0OERIWEtuZUdnUDdVTU5QS1RDOVNoZXVmQjVLN1FNR3ZKYnFLWm1BdlUwUTdOc09IZlpGa2lfZUJ4SXM?oc=5",
+      "summary": "Trump administration blacklists Megaspeed unit&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-18T18:31:14+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World",
+        "GN AI",
+        "GN Top"
+      ],
+      "source_count": 3,
+      "category": "energy",
+      "category_zh": "能源",
+      "stars": 3,
+      "score": 13.6,
+      "is_hypothetical": false,
+      "why_important": "多源确认（3 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "France passes 2027 budget, Macron's last, ahead of presidential vote - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV092Mm1kal9iTUgxV0tMV213ZERZd2FBZUhCR2ZVT2VkY3BNQ0laYkt2cnVIVFZmRWVDUW1CXzVUSkdQQWJPbW9WU2l3NjZYVTd2a2RkbFBMelFkWjBqUUxKTWpSQVNkdnRVSmtGekpjU2dITG5XMTFwSVR4eGRpQWFyZVV2QlFDOVpvNkRLMmU3bF9yY0FKTWRlREQyTlVCX3N1eU9DSUkxeWg2ckE2Z3psUklKamkxMTZxXw?oc=5",
+      "summary": "France passes 2027 budget, Macron's last, ahead of presidential vote&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-18T21:18:18+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World"
+      ],
+      "source_count": 1,
+      "category": "europe",
+      "category_zh": "欧洲",
+      "stars": 3,
+      "score": 13.6,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWN3cXYxRFlmMnFaQ3JQRWRqYldjbEZJdjdGUi1pOGpxai1qMmQ2Mngya3JVbG4wY25JVnl5ZFlxYkRvRjVJeWtJSW96MGktX1RFRUhSbkdoLXR6TW9TOENiMXlnWHlONUVYZXFwQUhTWl9HZXBibEZhbm1ZM1dCdF82VC1GQVdMUGdUQ3NNRkhOb3lHNlplZjRfRmlkbk1td0tNUlBwUkdjTzBfb1V3bE5BQmVSSkI3S2hGSHQ5VQ?oc=5",
+      "summary": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-18T06:14:56+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World",
+        "GN AI"
+      ],
+      "source_count": 2,
+      "category": "ai_tech",
+      "category_zh": "AI/科技",
+      "stars": 3,
+      "score": 13.6,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响：科技股 / 半导体 及相关产业链。",
+      "assets": [
+        "科技股",
+        "半导体"
+      ]
+    },
+    {
+      "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMXRDQlczbnplbXQxU1A1azJGNDVCRlNMNnQ5aDJ0azBPaGFPLXBmZm9QNWEtS2ZoVU83SVlEYzk2UGVVS25hMVlySXZQUmxlV1JOUFBxODVjTkVJR3pyMHlWWVhlajliMzRrbWVMMnQxcll6dF8tWk5rbmVibkhtWkVzYnRNb0JNUWpsYnpGcTJMemRCejVpMC1iN2pJVHFrSjNxQ0V1Vm1yYjd2aFd6M25jeUYwYmM?oc=5",
+      "summary": "Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell&nbsp;&nbsp;24/7 Wall St.",
+      "content": "Stock Market Today: Dow, S&#038;P 500, and Nasdaq in Focus at the Opening Bell\nPublished December 18, 2026, 10:08am ET · 2 min read\nThis post may contain links from our sponsors and affiliates, and Flywheel Publishing may receive compensation for actions taken through them.\nMicron Technology&#039;s semiconductor chips, like those pictured, remain a vital component in computing as industry figures like Elon Musk highlight the company&#039;s strategic approach to memory pricing. &copy; Micron Technology Inc.\nThe biggest quarter in its history wasn't enough for Micron Technology ( NASDAQ:MU | MU Price Prediction ), and the stock still fell about 8% to roughly $788 in early trading. That drop is holding back the S&P 500, which slipped about 0.3% soon after the opening bell as technology lagged every other sector. For anyone tracking the S&P 500, a stock up about 176% this year now needs more than a beat to keep rising.\nSPDR Dow Jones Industrial Average ETF ( NYSEARCA:DIA )\nAbout 20 [ 1 ] at Thursday's close, down over 3 points\nReadings come from each index's tracking ETF. QQQ follows the Nasdaq-100, a narrower index than the Nasdaq Composite. A VIX near 20 sits right between normal and elevated, well below its 36 [ 1 ] peak on November 20.\nMicron earned $39.93 [ 2 ] per share on revenue of $64 billion, ahead of estimates of $38.32 and $62 billion.\nIt guided to $68.0 billion [ 2 ] in revenue next quarter. According to CNBC, that outlook fell short of the most bullish Wall Street estimates, and the Wall Street Journal described the guidance as disappointing.\nDemand looks solid. Chief Executive Sanjay Mehrotra said \"We are sold out of HBM for calendar 2027, with pricing and volumes finalized.\" [ 3 ] HBM is the high-bandwidth memory that sits beside AI processors. The worry is margins. Gross margin reached 87% [ 2 ] , up from 56% a year ago, and CNBC panelists asked whether peak pricing and margins are already in the rearview mirror.\nMicron makes up about 4% of QQQ, so its slide hits the Nasdaq-100 directly. Money is moving into energy, communication services and consumer staples, a defensive tilt that comes with the 10-year Treasury yield near 5%.\nMicron beat expectations in each of its last four reports, yet the stock averaged a 15% decline in the week that followed. If you own QQQ or other AI-heavy funds, expect chip stocks to swing on margin debates even as orders keep growing (we profiled seven suppliers behind the AI expansion, from power to cooling, in a free report you can grab here ).\nToday is triple witching, the quarterly expiration of index futures, index options and stock options. That can exaggerate late-day moves. Keep an eye on whether Micron's weakness spreads to other AI hardware names or stays isolated to memory.\nContact [email&#160;protected] for any questions or corrections.\nDisclaimer: Investing in securities involves a risk of loss. Past performance is never a guarantee of future returns. Investing in foreign stock markets involves additional risks, such as the risk of currency fluctuations. Guides are provided by Fisher Investments. The publisher may be compensated when readers request a guide.\nAfter two decades of patrolling the dark corners of suburbia as a police officer, Rich Duprey hung up his badge and gun to begin writing full time about stocks and investing. For the past 20 years, he’s been cruising the markets looking for companies to lock up as long-term holdings in a portfolio while writing extensively on the broad sectors of consumer goods, technology, and industrials. Because his experience isn’t from the typical financial analyst track, Rich is able to break down complex topics into understandable and useful action points for the average investor. His writings have appeared on The Motley Fool, InvestorPlace, Yahoo! Finance, Money Morning, and, of course, 24/7 Wall St. He has been featured in both U.S. and international publications, including MarketWatch, Financial Times, Forbes, Fast Company, and USA Today.\n1 CBOE Volatility Index: VIX Chicago Board Options Exchange · Dec 17, 2026\n2 Micron Technology Form 8-K (Q1 FY2027) U.S. Securities and Exchange Commission · Dec 17, 2026\n3 Micron Technology, Inc. Q1 2027 earnings call Micron Technology, Inc. · Dec 17, 2026",
+      "published": "2026-12-18T15:08:00+00:00",
+      "source": "GN Markets",
+      "sources": [
+        "GN Markets"
+      ],
+      "source_count": 1,
+      "category": "markets",
+      "category_zh": "市场",
+      "stars": 3,
+      "score": 13.5,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "US Stock Market Today: Dow Jones, S&P 500, Nasdaq Composite rise for third straight day - CNBC TV18",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZXJMaEN6ZWgyMEZ2UXZBcllyWnlLRjF0Tkk1UzFWSmROYW15Q3BQUTdFSjVRUGtWZ0tJVjhMaXZWRmx6ZG93T0dGLVJSSUpmWEtEQ2ZnVzFGS1JLS3Q2a09UM1RmNGk5RzJrdFpwVUhPSGJ4QV9xNmJpT1hwU28zN0lhSUVTa3dqcU9jZ3Z1ZTBRbHotdW12bVlFcGpjczh5VllxMzIyOUFoQWpaOGpmcVM4cmo1bG1GX2lOTXlHbGdqMU1uTlNN0gHMAUFVX3lxTE53ZElvbzM0a1dPdHZ2bnBIYzItbXZfOTktaVRMei1mdjRQZk45b1RVVkdWVm9VWnF4R2FESlNGY3gxeUdpVW1YcHVlb2dvUENfOTk2VG5LUGNaNzRIT3NiN2x1V2ROVEpwZTNCOVA2ZW43MlR5Wnc5SHd5YW9CZ1pvRFh5aW82VkJheWNhcV9LUF9lekNKcjdUZjdWWjV3R2dENEppcDd3aTJwVy1pVDVHRVNNbjBHa0VrQUFCNG92VVFBcWZrM0stM3hEZw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPZXJMaEN6ZWgyMEZ2UXZBcllyWnlLRjF0Tkk1UzFWSmROYW15Q3BQUTdFSjVRUGtWZ0tJVjhMaXZWRmx6ZG93T0dGLVJSSUpmWEtEQ2ZnVzFGS1JLS3Q2a09UM1RmNGk5RzJrdFpwVUhPSGJ4QV9xNmJpT1hwU28zN0lhSUVTa3dqcU9jZ3Z1ZTBRbHotdW12bVlFcGpjczh5VllxMzIyOUFoQWpaOGpmcVM4cmo1bG1GX2lOTXlHbGdqMU1uTlNN0gHMAUFVX3lxTE53ZElvbzM0a1dPdHZ2bnBIYzItbXZfOTktaVRMei1mdjRQZk45b1RVVkdWVm9VWnF4R2FESlNGY3gxeUdpVW1YcHVlb2dvUENfOTk2VG5LUGNaNzRIT3NiN2x1V2ROVEpwZTNCOVA2ZW43MlR5Wnc5SHd5YW9CZ1pvRFh5aW",
+      "content": "US Stock Market Today: Dow Jones, S&P 500, Nasdaq Composite rise for third straight day\nBy : CNBC-TV18 December 18, 2026 | 20:50 IST Published On Dec 18, 2026 | 20:45 IST\nWall Street secured weekly gains driven by a semiconductor rebound following an early sell-off, despite lingering caution over AI valuations and interest rates. Meanwhile, a major memory chipmaker slumped after its revenue forecast only narrowly beat estimates, prompting portfolio managers to reassess their tech sector exposure heading into the new quarter.\nUS stocks rose on Friday (December 18), with the Dow Jones Industrial Average, S&P 500 and Nasdaq Composite gaining for a third consecutive session. The gains put all three major indexes on track to end the week higher following a volatile start.\nThe Dow rose 215 points, or 0.4%, while the S&P 500 and Nasdaq advanced 0.2% each. For the week, the Dow was up 0.5%, the S&P 500 gained more than 2%, and the Nasdaq Composite rose over 3%.\nThe weekly gains came after a sharp two-day recovery led by chipmakers. The S&P 500 rallied 1.2% on Wednesday and 3.2% on Thursday, marking its biggest two-day advance since April 2025. The Nasdaq climbed 5.6% over the same period, while the Dow gained more than 1,200 points.\nALSO READ | US diplomat behind Pax Silica initiative to counter China steps down in January\nThe rebound followed a sharp sell-off earlier in the week. On Tuesday, the Dow and Nasdaq erased their gains for 2026, while the S&P 500 was holding on to a marginal year-to-date gain. Nvidia had also hit a new low for the year.\nThe recovery pushed all three indexes back into positive territory for 2026. As of Friday morning, the Dow was up nearly 2%, while the S&P 500 and Nasdaq Composite had gained more than 5% each.\nHowever, the indexes remained below their record highs amid investor concerns over the outlook for artificial intelligence-related stocks and interest rates. The Nasdaq was still in correction territory, down more than 11% from its record.\nALSO READ | US Congress passes 15-year ban on Chinese cars and vehicle technology\nAmong individual stocks, Micron Technology fell more than 8% after the memory chipmaker&#x27;s current-quarter revenue forecast narrowly exceeded Wall Street estimates. Other semiconductor stocks also declined, with Intel falling more than 2% and Nvidia losing 0.7%.\nUS consumer sentiment rose to a 10-month high in December, bolstered by growing optimism about the outlook for household finances and the economy. The University of Michigan’s final sentiment index rose nearly five points in December to 56.4, according to the survey released Friday. That exceeded the median estimate in a Bloomberg survey of economists.\nOil held on to its biggest two-day gain in more than three months as traders assessed resilient Gulf supply flows against attacks in the Middle East amid thin year-end trading. Brent crude fluctuated between losses and modest gains, trading near $90 a barrel after rallying nearly 8% over the previous two sessions.\nALSO READ | China guarded on India&#x27;s trade pacts with US, EU, Canada; state media sees supply-chain ambitions\nThe rebound follows a decline in oil prices since the end of October, driven by forecasts of a global supply glut and accelerated by technical selling after futures breached key levels. Prices remain susceptible to sharp swings as trading liquidity thins towards the year-end, with investors scaling back activity.\nDow Jones Industrial Average Nasdaq Composite US markets Wall Street\nAdd as preferred source Follow CNBC-TV18 on Google and never miss an update! Check out our in-depth Market Coverage ,  Business News  & get real-time  Stock Market  Updates on CNBC-TV18. Also, Watch our channels  CNBC-TV18 ,  CNBC Awaaz  and  CNBC Bajar  Live on-the-go!\nHome / Market News / US Stock Market Today: Dow Jones, S&P 500, Nasdaq Composite rise for third straight day\nRBI allows Kotak Mahindra Bank to buy up to 9.99% stake in IndusInd Bank\nDec 18, 2026 Five straight sessions of FII buying: Foreign investors add ₹4,126 crore on Friday\nDec 18, 2026 Brigade Enterprises gets relief as GST demand slashed from ₹123 crore to ₹3 lakh\nDec 18, 2026 Rupee falls 8 paise to close at 92.35 against US dollar",
+      "published": "2026-12-18T15:15:51+00:00",
+      "source": "GN Markets",
+      "sources": [
+        "GN Markets"
+      ],
+      "source_count": 1,
+      "category": "markets",
+      "category_zh": "市场",
+      "stars": 3,
+      "score": 13.5,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcFBRLVIyUTU5LVM5blZGWDUxNWpyUHFSQ3p0bmlMV2FWSFM2aDE4ZUlncjczRDM3dHN5TVhhREtDdnhlWm1vQ3ljcDdpVy1YNkdoWlIwTklReEV4RWx5U1hpclZQOGVTVVZhMTQ4RUoybHhTc2puTEhsZGc0TXdUNjdqYlY0djVnN08zTlJ3enhVV1dZdEt1UW9nendnbGtSSjRtbXZHSkpCR0V3M3gwT2dFOG9pWGlzakp5Yg?oc=5",
+      "summary": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-18T17:10:31+00:00",
+      "source": "Reuters Technology",
+      "sources": [
+        "Reuters Technology"
+      ],
+      "source_count": 1,
+      "category": "ai_tech",
+      "category_zh": "AI/科技",
+      "stars": 3,
+      "score": 13.4,
+      "is_hypothetical": false,
+      "why_important": "科技与半导体龙头动向常带动整个板块情绪。",
+      "possible_impact": "可能影响：科技股 / 半导体 及相关产业链。",
+      "assets": [
+        "科技股",
+        "半导体"
+      ]
+    },
+    {
+      "title": "Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0MVktNWlHaWhQWksxSndJSEE1N1YzanZoSzlOVkhGeTdraXRLSFNUMzF5TDlQaHp4LUVOTUZTQklMUklSYW1adHZxa3otTHpSdXA3QUNXZFFxZEc2NXlrejJZNEhHZjJuM2VNdzhEVmpZWWpZdWtxczd3QTlzak0?oc=5",
+      "summary": "Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine&nbsp;&nbsp;The New York Times",
+      "content": "",
+      "published": "2026-12-18T23:13:00+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics"
+      ],
+      "source_count": 1,
+      "category": "europe",
+      "category_zh": "欧洲",
+      "stars": 3,
+      "score": 13.3,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Stock Market Midday, Dec. 18: Market Rise Makes Santa Rally Seem Possible, BlackBerry Soars 14% - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcGVRMVR6QjBtQ09YdVhmUGRCZjJRTmVTUXlLUC1lQ1dMY29UUW42RVk4V0RxTzhSbHI3MnA3VTV5UUhoN2E4REFuRXE1TlZjb1phTkoyUzlBSDVoZUt4UU9xbDZmUVpFSk0zZHc1UEVkem8yWW4wQTdGX1g5MFV3VWtEUE9ablM3eEs3OXNMN0VSX19jN0NlMTN2UEFPOUhSWjNjNmxlT2ZQV3lyNUE2ZnNOREt2ZWkxeWhJVTJKYw?oc=5",
+      "summary": "Stock Market Midday, Dec. 18: Market Rise Makes Santa Rally Seem Possible, BlackBerry Soars 14%&nbsp;&nbsp;Nasdaq",
+      "content": "",
+      "published": "2026-12-18T17:51:00+00:00",
+      "source": "GN Markets",
+      "sources": [
+        "GN Markets"
+      ],
+      "source_count": 1,
+      "category": "markets",
+      "category_zh": "市场",
+      "stars": 3,
+      "score": 13.3,
+      "is_hypothetical": true,
+      "why_important": "含假设 / 演习 / 推测成分，实际落地前影响力有限，已降权。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Stock Market Today, Dec. 18: Stocks Surge Again as S&P 500 Reclaims 7,300. Can the Rally Continue? - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTHh0UHgyaTRHMmRPMjNxM1kydTNUUEJvaURUY3RPcXpLckZvdUo2b0hSYVVXT3l6MDN0QzdnWkhMamNPSjBTUHAwV1Y1UjJpWWpYTU9wM1RkNE01aVRfaFh1SmFkT3RMMTdRRWFoT09MOFlKYzJQTGY1WTJjbUFOalc4bVRJSk9QakVoblhod1Azc2ViZ3pFSnFUaFBKQ1R6ZjVnV0lOUHBjQnJxSXpWSVZOVlNpZWtBY3owWEVBLTFaTDltVFFLcEltb3RXMDZ0Q0dDY2R2VEVUYXpyajQ3aUhYYjFUYnV5ZTVXT2hwdw?oc=5",
+      "summary": "Stock Market Today, Dec. 18: Stocks Surge Again as S&amp;P 500 Reclaims 7,300. Can the Rally Continue?</a",
+      "content": "The Nasdaq Composite ( ^IXIC +1.92% ) climbed 1.92% to 24,888 on Friday, while the S&P 500 ( ^GSPC +1.46% ) gained 1.46% to 7,301 and the Dow Jones Industrial Average ( ^DJI +1.23% ) advanced 1.23% to 49,575. The gains capped a powerful three-day recovery as investors returned to technology stocks and other beaten-down sectors.\nConsumer discretionary stocks were among the session&#x27;s strongest performers, while semiconductor shares struggled to extend Thursday&#x27;s exceptional gains. Heavy trading surrounding the quarterly expiration of stock and index derivatives added another dimension to the session as investors adjusted positions heading into year-end.\nNorwegian Cruise Line Holdings ( NCLH +6.96% ) surged 6.96% as strong earnings from industry peer Carnival ( CCL +6.51% ) lifted cruise operators. CrowdStrike ( CRWD +5.82% ) gained 5.82% amid continued enthusiasm for cybersecurity stocks.\nMeanwhile, Nike ( NKE -6.64% ) declined 6.65% after disappointing quarterly results highlighted persistent weakness in China. Micron Technology ( MU -6.21% ) fell 6.22% despite reporting record earnings, as concerns over slowing memory demand and future profitability weighed on semiconductor stocks.\nFriday&#x27;s advance capped an impressive recovery for Wall Street, with the S&P 500 gaining nearly 6% over three sessions and the Nasdaq climbing approximately 7.7%. While the magnitude of the rebound suggests investors are regaining confidence, its sustainability will depend on whether improving sentiment is supported by economic conditions and corporate earnings.\nThe divergence within technology offers an important clue. While investors have returned to major AI beneficiaries, Micron&#x27;s post-earnings decline demonstrates that strong results alone may no longer justify elevated valuations. Sustaining the rally will require continued earnings growth, particularly among technology leaders whose share prices already reflect ambitious expectations.\nThe Federal Reserve&#x27;s policy trajectory will also be critical heading into 2027. Cooling inflation and resilient employment could create room for lower interest rates without raising recession concerns, providing a favorable backdrop for equities. Conversely, renewed inflationary pressures and expectations of additional rate hikes could undermine the recovery by increasing borrowing costs and weighing on valuations.\nThe rally has room to continue, but the conditions supporting it remain fragile. Friday&#x27;s massive options expiration may have amplified short-term price movements, making the coming sessions particularly important. Continued gains across a broader range of sectors, improving earnings forecasts, and declining expectations for further Fed tightening would strengthen the case for a sustained recovery. Without those developments, the market risks another pullback as investors reassess whether recent gains have outpaced underlying fundamentals.\nWhen our analyst team has a stock tip, it can pay to listen. After all, Stock Advisor&#x27;s total average return is 767 %* — a market-crushing outperformance compared to 199 % for the S&P 500.\nThey just revealed what they believe are the 10 best stocks for investors to buy right now, available when you join Stock Advisor.",
+      "published": "2026-12-18T22:13:01+00:00",
+      "source": "GN Markets",
+      "sources": [
+        "GN Markets"
+      ],
+      "source_count": 1,
+      "category": "markets",
+      "category_zh": "市场",
+      "stars": 3,
+      "score": 13.3,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Stock Market Today, Dec. 18: Micron Stock Finds Its Footing After Post-Earnings Plunge Despite Record Results - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNnlWb2VVVHprTm91UVVOZUJnWUxvemJyeFgzb25VU012QlNLa0ZtUmtfX2FGNENPUVR0RVMtRnlIa2M2MUxacXZVYk1zUGZpaWFGZnJ2QjRFYjBlbXF5MDlnVkRHbC1xaXJYamJ3R1hmcGdVX2YyWjZmeDl1VUREY1FvbmRfME1jM01iZUxNSlQydVRERk1FUDExZmhpbmF5OTBtUVJJaGIyVkg4bVQ4eXRseWg4QQ?oc=5",
+      "summary": "Stock Market Today, Dec. 18: Micron Stock Finds Its Footing After Post-Earnings Plunge Despite Record Results&nbsp;&nbsp;Nasdaq",
+      "content": "",
+      "published": "2026-12-18T22:06:00+00:00",
+      "source": "GN Markets",
+      "sources": [
+        "GN Markets"
+      ],
+      "source_count": 1,
+      "category": "markets",
+      "category_zh": "市场",
+      "stars": 3,
+      "score": 13.3,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX0JtLWFuc09YNHpicmFMMzhlUFdqLVkxM3F2VW5tZVFMRkh1X1liaGpDQzc0OV9MUjZOLWlMeW81cjZuVVkxLTlpWm1xdTBJOUs1QTd2WFl5MHloemdsSmtIbG9sY25hem1LRW9kX0FjXy1xRldBS1pOa2pMUlVQTTZJNmZjaWI4Vl90akx3YTdZWDVsaDdyVEE5SEJkZUgtVUhqSUp3N1IxTW9pZ3J3RUdfVTI3VTQ?oc=5",
+      "summary": "Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off&nbsp;&nbsp;Nasdaq",
+      "content": "",
+      "published": "2026-12-18T22:23:00+00:00",
+      "source": "GN Markets",
+      "sources": [
+        "GN Markets"
+      ],
+      "source_count": 1,
+      "category": "markets",
+      "category_zh": "市场",
+      "stars": 3,
+      "score": 13.3,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Should You Sell Broadcom Stock After a 20% Rally Since Its Earnings Report? - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUmZZN041SEJEeVlZcU1Oc3d5U2FYdzVuaDA5bVpjTk1VVlAwLXQ3SjM2ZURJOEZZWjI0RkZEcm9NUXpQcU5KNl8zSTlxRXpoRllQbHc2bUprVVJqV2lCdmxYR2RHOWRtaks1b3hGc0VmaFR1NGZ2cVVHUEplWmp0aGtnVnBhdm14VVItZ3FsWEVjNjhsUmhfbmJob2tOQQ?oc=5",
+      "summary": "Should You Sell Broadcom Stock After a 20% Rally Since Its Earnings Report?&nbsp;&nbsp;Nasdaq",
+      "content": "",
+      "published": "2026-12-18T23:37:00+00:00",
+      "source": "GN Markets",
+      "sources": [
+        "GN Markets"
+      ],
+      "source_count": 1,
+      "category": "markets",
+      "category_zh": "市场",
+      "stars": 3,
+      "score": 13.3,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdy10dF91Tjg1SjFJS21JWEs4Q0JLMVczd0hDYjA2WHAtY01sZTRpWUNuSjZMdVpONl9LaUJmdWNfa0R3TUpLMndqcHN2QW11aFZ2OExsV3VDZVVYT2h5VFZxX1ZhNEFRWnZqZkw2SlFIVllxZl9UckNwN1J0X3FWOGxqOEF5dkMwQ2ZJb1A2MzlXeVZrQmZNNEw5Q3hPWjDSAaQBQVVfeXFMUEZOVmxkWktfQnpEdkZZYnpQcjhXTkdCM2p2NlpzWFh0M3JQSS02c2NkSm5UWDNabm9zSTJkdGl2RW5ld2RZRGVOWHFnMndyUzVjTm1VbzdFTUdBaElSTmlvamY4WlJWUmlyU2FhZ05JcEdmXzVXcTcyWmpUZGhEZHFlNHF5NC1xMzJGYkdPNEY0bV9QZDJSQXZZQ2dpcjUyc1VUVFA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPdy10dF91Tjg1SjFJS21JWEs4Q0JLMVczd0hDYjA2WHAtY01sZTRpWUNuSjZMdVpONl9LaUJmdWNfa0R3TUpLMndqcHN2QW11aFZ2OExsV3VDZVVYT2h5VFZxX1ZhNEFRWnZqZkw2SlFIVllxZl9UckNwN1J0X3FWOGxqOEF5dkMwQ2ZJb1A2MzlXeVZrQmZNNEw5Q3hPWjDSAaQBQVVfeXFMUEZOVmxkWktfQnpEdkZZYnpQcjhXTkdCM2p2NlpzWFh0M3JQSS02c2NkSm5UWDNabm9zSTJkdGl2RW5ld2RZRGVOWHFnMndyUzVjTm1VbzdFTUdBaElSTmlvamY4WlJWUmlyU2FhZ05JcEdmXzVXcTcyWmpUZGhEZHFlNHF5NC1xMzJGYkdPNEY0bV9QZDJSQXZZQ2dpcjUyc1VUVFA?oc=5\" targ",
+      "content": "Micron’s $100 billion AI chip bet comes for New York&#x27;s Rust Belt\nMicron&#x27;s $100 billion megafab investment in the Syracuse, New York, suburb of Clay broke ground this year, transforming life for locals in this Rust Belt region.\nDespite rising housing and infrastructure costs and nationwide anti-AI sentiment, the project is broadly popular with locals.\nWhether Micron can revive this former manufacturing hub after decades of decline is an open question.\nMicron’s $100 billion plan to turn New York into an AI chip hub\nAn abandoned Nestlé factory in upstate New York, roughly 90 miles south of the Canadian border by car, shows no outward connection to the artificial intelligence boom.\nShuttered in 2003, the last surviving edifice of the plant, a three-story structure with punctured windows and crumbling brick, sits across the street from an Aldi supermarket and a vacant lot. Other asbestos-ridden buildings tied to the 127-year-old facility were torn down in the 2010s, erasing the remains of the chocolate business that once employed more than 1,500 people.\nIt&#x27;s now a construction site, as crews work to demolish the last vestiges of Nestlé&#x27;s operations. In their place, the city of Fulton, population just over 11,000, is planning to build a manufacturing incubator, alongside hotel and retail space, all in support of an ambitious buildout for trillion-dollar memory chipmaker Micron .\nSeventeen miles southeast of Fulton, in the Syracuse suburb of Clay, New York, Micron has broken ground on a planned $100 billion megafab to manufacture the kinds of advanced memory chips needed for AI systems, smartphones and PCs. The project, consisting of four fabs on a plot spanning roughly 1,400 acres, is expected to take more than 20 years to complete and is unlike anything the state of New York has ever seen. In October 2022 , then-President Joe Biden called it \"one of the most significant investments in American history.\"\nThe last building of the 127-year old Nestlé factory in Fulton, New York is torn down.\nIn this corner of upstate New York, which has been decimated by the slow death of the old economy, Micron and its supporters are trying to sell a vision of reindustrialization. Where Fulton residents currently find empty parking lots and truck yards near the site of a shuttered Miller brewery or old food processing plant, opportunity abounds.\nThere hasn&#x27;t been much of that in Fulton for a long time . About one-fifth of the city&#x27;s population has left since 1960, and decades of Rust Belt decline have pushed almost a quarter of those who remain below the poverty line, according to the Census Bureau .\n\"We had a lot of doubters, early on,\" said Scott Gatzemeier, Micron&#x27;s head of U.S. expansion, in an interview. \"This region, unfortunately, has had some large employers leave.\"\nIn Micron&#x27;s favor, the megafab project has managed to sidestep the prevailing AI antipathy that&#x27;s infected the data center buildout and led voters in November&#x27;s midterm elections to reject much of the industry&#x27;s growth plans. According to a poll conducted in May by Data for Progress, 70% of voters in Onondaga County, home to Clay, supported construction of the fabs.\nDemocratic Gov. Kathy Hochul, in her successful reelection bid, touted the expected jobs Micron will bring, as did Rep. John Mannion, a Democrat representing the district that includes Syracuse and its suburbs. But fears remain around soaring housing costs, water requirements and pollution.\n\"If I am concerned about anything, it&#x27;s about the impact on the environment,\" said Christopher Klamm, a resident of Syracuse who works as a graphic designer for a nonprofit. \"Overall, I think it&#x27;s going to bring a lot of prosperity to the area, which is very well needed.\"\nThe megafab aims to directly employ 9,000 people and bring about 50,000 permanent new jobs overall, while big data centers more commonly hire just dozens or hundreds of long-term employees. That&#x27;s because chip fabrication requires on-the-ground engineering and manufacturing.\nNYC Council passes delivery bill that targets Amazon&#x27;s package network\nMicron offers year-end reassurance on AI buildout. But skepticism remains\nNvidia is making AI cloud providers police their customers’ customers, documents show\nElon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide\nAnthropic announces new voice features, days after OpenAI’s buzzy Skydive launch\nWith prosperity comes a dose of reality. The memory industry is notorious for its boom-and-bust cycles, including in the very recent past. In 2023, Micron&#x27;s revenue was slashed in half following a similar drop in its stock price as the company worked through a supply glut sparked by surging demand in the Covid pandemic. Micron cut about 15% of its workforce.\nThe region that makes up Fulton, Syracuse and dozens of other nearby cities knows what it&#x27;s like when big manufacturing bets go bust, as major employers like Carrier and Chrysler left over the past 20-plus years, contributing to the economic decline.\n\"We need to keep our eye on having a diversified economy,\" said Robert Simpson, CEO of CenterState Corporation for Economic Opportunity, a newly formed chamber of commerce for the region. \"Having all of our eggs in Micron&#x27;s basket or even in the memory manufacturing basket doesn&#x27;t make a whole lot of economic sense.\"\nCNBC traveled to Fulton and Clay to speak with residents, businesspeople, local officials and Micron employees about the company&#x27;s effort to avoid past mistakes in its historic reindustrialization effort.\nHeadquartered more than 2,000 miles west in Boise, Idaho, Micron found its way to central New York via the CHIPS and Science Act signed by the Biden administration in 2022. The legislation, designed to bring critical manufacturing to the U.S., granted Micron $4.6 billion for two of four fabs and gave the company a 25% investment tax credit , which was increased to 35% in 2025 by President Donald Trump&#x27;s \"big beautiful bill.\"\nThe U.S. accounted for 90% of dynamic random access memory, or DRAM, manufactured in the 1970s, according to Micron. But the industry moved to Taiwan, China and South Korea, which is home to Micron&#x27;s two bigger competitors, Samsung and SK Hynix . Now, the company says just 2% of DRAM is made in the U.S.\nIn searching for U.S. manufacturing locations, Gatzemeier said Micron looked at 13 other sites across 11 states. New York lobbied hard under the leadership of Hochul and Democratic Sen. Chuck Schumer, New York&#x27;s senior senator. The state threw in $5.5 billion in funds from its Green CHIPS Act, and Onondaga County provided about $1.76 billion in sales tax exemptions and another $283.9 million in property tax breaks.\n\"I never thought it would happen in my lifetime that we&#x27;d be bringing this industry — that was invented in the U.S. — back,\" said Gatzemeier, in an interview in Boise.\nHochul, a native of Buffalo, called Micron&#x27;s plans \"a win for Upstate and a win for New York,\" telling CNBC by email that the Green CHIPS program is \"creating thousands of good-paying jobs in the semiconductor industry and ensuring New Yorkers in local communities directly benefit.\"\nMicron expects the first two fabs will cost $48 billion through 2033, the year the second facility is projected to come online. The first fab could start initial production as early as 2029, ahead of schedule, according to Gatzemeier, despite three years of delays due to longer construction cycles, labor shortages, and prolonged permitting and environmental reviews.\nMicron has broken ground on a planned $100 billion megafab in Clay, New York to manufacture advanced memory chips needed for AI.\nConstruction on the first fab started in January. Workers are digging 42 feet down into hundreds of acres of wetlands across the site, filling in the earth with stone, gravel and 300,000 cubic yards of concrete.\nWhat was a marshy swath of trees separating a sparse residential area from bustling strip malls is now a giant plot littered with cranes, drill rigs and 600 workers in hard hats. That number could reach 6,000 by 2027 or 2028, according to Jeffrey Maidment, Micron&#x27;s construction director for the site, for development of the first two fabs, an upgraded power station and two wastewater treatment plants.\nThe third and fourth fabs are expected to cost $52 billion, with construction to take place from 2033 to 2043. However, those facilities aren&#x27;t tied to federal grants. Gatzemeier said that the latter two fabs will be built out \"in line with market demand,\" adding that he sees \"the need for four fabs.\"\nRyan McMahon, the Onondaga County executive who was instrumental in shoring up the land in Clay for Micron, says the project could be even bigger.\n\"I can&#x27;t see a scenario where we don&#x27;t get four,\" McMahon told CNBC. \"The question is, do we get a fifth or a sixth in the future, in my opinion, because the company is doing so well.\"\nMicron&#x27;s financial trajectory suggests no slowdown in demand for its memory. Revenue more than quadrupled in the quarter ended Dec. 3 to $63.6 billion, and net income increased ninefold to $47.2 billion.\nEven with its stock down 24% in the fourth quarter due to a broad AI infrastructure sell-off, Micron&#x27;s market cap is still up more than 17-fold since ChatGPT&#x27;s release in late 2022. Analysts expect revenue in the current fiscal year, which started in September, to more than double before growth slows to 15% the following year, according to FactSet, as AI giants pay top dollar to lock in multiyear contracts.\nOn Thursday, Micron said it will spend $25 billion over 10 years on a new fab for advanced packaging in Marcy, New York, on a site that SK Hynix had previously planned to use for a memory fab.\nIn addition to the Micron effect, central New York is getting a boost from GlobalFoundries , which is expanding its manufacturing presence just north of Albany, and from struggling chipmaker Wolfspeed , which opened a fab outside of Utica in 2022. CenterState&#x27;s Simpson expects to see upward of 125,000 new residents over the next 15 years.\nThat rapid growth brings its own set of challenges, notably the increased cost of living. The median price for a home in central New York sat at $265,000 as of October, according to the Greater Syracuse Association of Realtors, up from $165,000 in February 2022 , before Micron arrived.\nRental prices in and around Syracuse are climbing at some of the fastest rates in the country , up 26% year over year in Oswego County , home to Fulton, as of November, compared with the nationwide average increase of 3.1% , according to Zillow.\n\"People know that the initial influx of folks coming to central New York may need to rent,\" Donna Jordan, a local real estate agent at Howard Hanna, told CNBC. \"There are a lot of people purchasing properties as investments for rentals right now in our market.\"\nJordan said a Micron executive moving to the area and looking to buy a home recently told her, \"You guys have no idea what&#x27;s coming.\"\nOne of Jordan&#x27;s properties, a 1,700-square-foot, four-bedroom house built in 1810, sits across the road from Micron&#x27;s megafab. The dull white facade is all that&#x27;s visible from the outside, and the online description provides no added detail of the exterior or interior, but calls the house a \"rare and highly strategic investment property positioned directly across from the future Micron project site.\" The property is listed for $2.25 million.\nA 1,700 sq. ft. house in Clay, New York right next to Micron’s construction site listed for sale for $2.25 million.\n\"I do worry about people having the ability to buy a home,\" Jordan said. \"If you can&#x27;t afford to rent and you can&#x27;t afford to buy, what&#x27;s the solution? So we have to find a solution.\"\nThen there&#x27;s all the infrastructure and water required.\nAssuming all four fabs get built, Micron said they would need an estimated 48 million gallons of water per day. Once they&#x27;re complete, the county wastewater plant is permitted to increase discharge allowed into the Oneida River from 10 million to 30.8 million gallons per day.\nWhile Micron is paying for the wastewater treatment plants and electricity grid upgrades related to its fabs, some financial burden could land on the community.\nIn rural Oswego County, there&#x27;s a sewer line being built, dubbed the Southern Oswego County Regional Interceptor Sewer, or SOCRIS. This summer, facing a budget crisis, Fulton was set to raise its water, sewage and refuse rates for residents, though the measure was rescinded after public backlash. Locals could still end up having to pay higher rates once SOCRIS comes online.\n\"What we&#x27;re doing right now is finding out what is affordable for people,\" said Austin Wheelock, executive director of Operation Oswego County, an economic development agency. Because it&#x27;s a rural county, Wheelock said cost per ratepayer may be too high, and he noted that his organization has contacted Micron about using community investment funds to lessen the burden.\nMicron is investing $250 million alongside state and local contributions into a half-billion-dollar fund for community projects. The company has so far disbursed $50 million, including $30 million into a housing fund, $2.2 million to pay for a new bus route in Clay and millions of dollars for technical education programs, like a new magnet high school called Syracuse STEAM.\nThe Great Lakes region is home to about one-fifth of the world&#x27;s fresh water, portions of which have been famously mismanaged due to centuries of heavy industry and residential waste management. Onondaga Lake, just south of Lake Ontario, was once the most polluted lake in America and remains a designated Superfund site.\nJohn Davis, an electrician who lives in Syracuse, said, \"Growing up around Onondaga Lake and all the pollution issues that we&#x27;ve had to deal with over the generations there, it&#x27;s always something that&#x27;s on a local person&#x27;s mind.\"\nConstruction on Micron’s first Clay, NY fab started in January. Workers are digging 42 feet down into hundreds of acres of wetlands across the site, filling in the earth with 300,000 tons of concrete.\nOf particular concern is the contamination from per- and polyfluoroalkyl substances, or PFAS, also known as \"forever chemicals.\" Jobs to Move America and a local partner, Neighbors for a Better Micron, filed two lawsuits in 2026 challenging the site&#x27;s environmental permits over PFAS water and air contamination concerns.\nPaul Sindberg, counsel to one of the plaintiffs, said in an email that the suits \"aim not to stop the project but to ensure it moves forward with a clear and binding plan in place for environmental issues like PFAS.\"\nA Micron spokesperson said by email that the company will install treatment systems in Clay to reduce PFAS contamination before wastewater enters the county&#x27;s treatment system.\nBob Smith, who lives in Onondaga County and has been in the area since 1966, said the community is \"lucky to get\" Micron.\n\"If I&#x27;m worried about anything, it&#x27;s all the infrastructure we need to take care of it,\" said Smith, a partner at a Syracuse law firm. \"But I think in the long run, it&#x27;ll pay for itself many times over,\" he said, adding that it&#x27;s been \"20 or 30 years with nobody coming to town and helping the economy out.\"\nThe ruins of the old Nestlé factory are emblematic of that view, and serve as a constant reminder of a prosperous past.\nBob MacMartin, a resident of Clay since 1979, spent decades commuting the 17 miles between his home and Fulton, where he worked for 20 years at the Nestlé plant. Of his former employer&#x27;s departure, MacMartin said, \"It really hurt the area.\"\nMacMartin has such fond memories of his experience that, as a retiree, he serves as president of the Fulton Chocolate Works Museum Committee, a nonprofit that organizes reunions for former Nestlé employees and showcases the region&#x27;s role in the history of the chocolate industry.\nIn considering Micron&#x27;s ambitions, MacMartin said he ponders whether the company can \"turn things around\" economically such that his kids might be able to stay in the area.\nFor the most part, he just hopes Micron will be a \"good neighbor.\"\nWATCH: Micron&#x27;s $50 billion buildout in its hometown of Boise is minting millionaires\nMicron’s $50 billion AI chip buildout in Boise hometown is minting millionaires\nChoose CNBC as your preferred source on Google and never miss a moment from the most trusted name in business news.",
+      "published": "2026-12-18T12:30:01+00:00",
+      "source": "GN AI",
+      "sources": [
+        "GN AI",
+        "CNBC Top"
+      ],
+      "source_count": 2,
+      "category": "ai_tech",
+      "category_zh": "AI/科技",
+      "stars": 3,
+      "score": 13.3,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响：科技股 / 半导体 及相关产业链。",
+      "assets": [
+        "科技股",
+        "半导体"
+      ]
+    },
+    {
+      "title": "Canada slaps tariff on some imports containing Russian steel, aluminum - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc19wbDczeVNMeFRBWjBkQmRSMlNsNDRNN0tnTVVEWmdaeDlIcWVrVjVCcHJZV1N4bzhNVkoweG8zcnNMMlMyWlNPVUloR0gxTmROVHhyNk9KTU1pZzdZVDV3SWFaV1ZzeFo5T1FGTkpUVTVfMGFleVZnQUdJaVdTTG5RVGZXeEg5RHRZVUpiQURab1BUTTZOSDE0X09iOUd1X05HbkIzZTJRU2hEVmF3bTd6TUVHSXU3VEJQdWNldw?oc=5",
+      "summary": "Canada slaps tariff on some imports containing Russian steel, aluminum&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-18T18:37:16+00:00",
+      "source": "Reuters Markets",
+      "sources": [
+        "Reuters Markets"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 13.1,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响：铝 / 有色金属 及相关产业链。",
+      "assets": [
+        "铝",
+        "有色金属"
+      ]
+    },
+    {
+      "title": "European Union leaders rally behind Zelenskyy as the US moves closer to Putin - AP News",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX2ZpWlA1cDVRUENiZEczcjZDUU9BaTM2eHRCMzlLbFlPLW1qQUljTlRMdjBCb2xFck95ODkzcmppaThPV2lXd2hsV05mVHRYOVhYbFJ4OWlud3g1bFpfZVplTUdueXh0a09uZ0s0bnE5cFBKSU82V1R4ZnA5X2QtSXdpWWlvVWxoaERUeG1fVWJ3TU94aHRqaW1Dc1RRcXcwSTd5d0JR?oc=5",
+      "summary": "European Union leaders rally behind Zelenskyy as the US moves closer to Putin&nbsp;&nbsp;AP News",
+      "content": "",
+      "published": "2026-12-18T06:21:00+00:00",
+      "source": "AP World",
+      "sources": [
+        "AP World"
+      ],
+      "source_count": 1,
+      "category": "europe",
+      "category_zh": "欧洲",
+      "stars": 3,
+      "score": 13.1,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+      "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+      "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
+      "content": "Image caption, \"The security environment surrounding Japan is increasingly changing and becoming more complex and severe,\" Takaichi told media.\nJapan&#x27;s government has approved a record defence spending boost, in response to an increasingly \"complex and severe\" regional environment.\nThe new five-year plan, which is part of a major national security strategy overhaul, includes 66.3 trillion yen (Â£321bn) in military spending, a 54% increase on the current 2022 budget.\nOn Friday, Prime Minister Sanae Takaichi said it came from a \"strong sense of crisis\", and that current strategies \"no longer safeguard Japan&#x27;s national interests in a rapidly changing world\".\nThe plan said China was Japan&#x27;s \"greatest strategic challenge\". In response, Beijing accused Tokyo of threatening regional peace and violating its pacifist postwar constitution.\nThe Japanese government said the increase would bring the total security spending to 3% of GDP by 2031, from its current level of 2%, which itself was about double of the preceding budget.\nIt includes a target to have 75% of its weapons made domestically, and prioritised the production of combat drones and artificial intelligence (AI) to reflect the new modes of modern warfare. The new plan asked for understanding and resilience from the Japanese people, and flagged the risk of wartime shortages of daily necessities and fuel.\nIt also said the government would discuss acquiring nuclear-powered submarines, but Takaichi told reporters Japan had not changed its \"basic stance\" on the country&#x27;s three non-nuclear principles.\n\"Our country has consistently contributed to peace and prosperity in the international community as a peace-loving nation under its exclusively defence-oriented policy since the end of the war,\" Takaichi told media at a late-night press conference.\nJapan is in the midst of its biggest military build up since World War Two in response to growing threats from Russia, North Korea and China, and increasing military cooperation between the three. China&#x27;s military modernisation, and its growing assertiveness in territorial disputes have increased regional tensions.\n\"The security environment surrounding Japan is increasingly changing and becoming more complex and severe,\" Takaichi said.\n\"Lines between wartime and peacetime have become blurry and we need to strengthen our deterrence and response capability by using our national strength.\"\nTakaichi&#x27;s administration has supported reforming Japan&#x27;s postwar constitution - restricting Japan to military force only in self-defence - including legal revisions spearheaded by Takaichi&#x27;s mentor, the late former prime minister Shinzo Abe, in 2015.\nUnder the reforms, Japan broadened its interpretation of the constitution to allow limited collective self-defence, even if they were not attacked on Japanese soil.\nTakaichi angered Beijing last year when she said a Chinese attack on Taiwan - which is just 70 miles from Japan&#x27;s southernmost island - would meet the threshold as an existential threat to Japan.\n\"The so-called Taiwan contingency has become so serious that we have to anticipate a worst-case scenario,\" she told a parliamentary committee in November 2025, prompting extensive backlash from China .\nThe two countries have also sparred over territorial disputes and Chinese military or coast guard activity inside Japanese or disputed maritime territory.\nOn Friday China&#x27;s foreign ministry accused Japan&#x27;s government of seeking to revive Japanese militarism and threatening regional peace and stability with its defence budget.\n\"The documents distort facts and peddle the so-called &#x27;China threat&#x27;, portraying China as the &#x27;greatest strategic challenge&#x27;, brazenly interfering in China&#x27;s internal affairs on the Taiwan question, and making outrageous assertions on issues related to the East China Sea and the South China Sea,\" it said.\nChina&#x27;s defence spending is four to five time larger than Japan&#x27;s. In June, Japan&#x27;s Defence Minister Shinjiro Koizumi told the BBC it was China and its \"huge arsenal\" of weapons that was of \"serious concern\" to the international community.\nIn response to the new budget, North Korean state media said Japan had \"emerged as a war state and aggressor state in name and reality\" and repeated threats that Japanese military sites could be targeted by North Korean weapons, the Guardian reported.\nJapan ramping up defence is &#x27;critical&#x27; to prevent war, Defence Minister Koizumi tells BBC\nJapan sends up jets after alleged Russian incursion of its airspace\nWhat to know about China and Japan&#x27;s escalating spat over Taiwan",
+      "published": "2026-12-19T03:10:23+00:00",
+      "source": "BBC World",
+      "sources": [
+        "BBC World",
+        "GN China"
+      ],
+      "source_count": 2,
+      "category": "china",
+      "category_zh": "中国",
+      "stars": 3,
+      "score": 13.1,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响：A股 / 港股 / 人民币 及相关产业链。",
+      "assets": [
+        "A股",
+        "港股",
+        "人民币"
+      ]
+    },
+    {
+      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+      "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+      "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+      "content": "By Kurumi Mori ,Â  Japan correspondent , Tokyo Â  and Â  Osmond Chia ,Â  Business reporter\nThe Bank of Japan (BoJ) has raised its interest rate for the third time this year as the nation grapples with controlling inflation.\nThe widely-expected decision marks the first time in 37 years that Japan&#x27;s central bank has increased borrowing costs three times in a single year following hikes in June and September .\nThe BoJ, which raised its policy rate to 1.5% from 1.25%, is in the midst of moving away from a decades-long strategy of holding ultra low interest rates so it can ease the economic pressure facing the nation.\nJapan has maintained low borrowing costs since it cut rates in the 1990s to counter the effects of a severe banking and property crisis at the time.\nJapan&#x27;s central bank moves have implications on the global economy, as investors have long borrowed yen at low interest rates to invest in higher-yielding currencies and other assets.\nTokyo has spent decades trying to get inflation going as a means of breaking out of stagnation, even introducing negative interest rates a decade ago before abandoning them in 2024. It announced in October that the inflation rate had reached its 2% target.\nBut the central bank now faces a very different challenge in keeping inflation under control - it is now consistently hovering above the BoJ&#x27;s 2% target.\nIt wants to gradually normalise interest rates without slowing Japan&#x27;s economic recovery too much.\nThe BoJ has been raising the rate since 2024, when it stood at minus 0.1%, and has since hiked rates seven times in an effort to reach a level closer to other major economies.\nBoJ governor Kazuo Ueda said in a press conference on Friday that the bank would continue to make \"appropriate decisions\" based on conditions including wages, and added that the direction of policy making was to keep increasing interest rates.\nUeda added the timing and pace of the hikes were not set in stone.\nFriday&#x27;s decision to raise rates was backed by a 7-2 vote by members of the BoJ board.\nIn its policy statement, the BoJ said: \"Japan&#x27;s economy has recovered moderately, although some weakness has been seen in part, partly due to the impact of the situation in the Middle East.\"\nThe BoJ also highlighted other risks to its economic growth, including global AI-related demand and rising energy and semiconductor prices.\nImage caption, Kazuo Ueda, governor of the Bank of Japan\nPersistent price increases in recent years have put pressure on the central bank to prevent inflation from becoming too painful for households.\nAnother key reason for inflation is the surge in global energy prices following the Iran war.\nThe interest rate hike is also seen, in theory, as a way to lift the country&#x27;s currency as it makes the yen more attractive to traders.\nThe BoJ&#x27;s move follows the US Federal Reserve&#x27;s decision earlier this month to raise interest rates while signalling that more increases are expected next year.\n\"Inflation is real in Japan now, and of course the exchange rate is also real. So, here are two good reasons to raise interest rates,\" business professor Ulrike Schaede told the BBC.\nIt is unclear the BoJ&#x27;s move will shift the needle dramatically to lift the yen or manage inflation, but is likely to push domestic rates upwards, Schaede said.\nJapan has given Takaichi a landslide win - but can she bring back the economy?\nUS and Japan take action to prop up yen in rare joint move",
+      "published": "2026-12-18T08:12:12+00:00",
+      "source": "BBC Business",
+      "sources": [
+        "BBC Business"
+      ],
+      "source_count": 1,
+      "category": "finance",
+      "category_zh": "全球金融",
+      "stars": 3,
+      "score": 13.1,
+      "is_hypothetical": false,
+      "why_important": "央行与利率相关信息会快速传导到全球资产定价。",
+      "possible_impact": "可能影响：美债 / 美元 / 美股 及相关产业链。",
+      "assets": [
+        "美债",
+        "美元",
+        "美股"
+      ]
+    },
+    {
+      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’? - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdmRJaW9UUG41RjV1eGVILVQ4UlU2Y1F4ZmNYQVNTbE94dzNsZnJsbGI1d2sxREt3QklGeGJzRDExZlhBOWdlUlhKZlY5eE9mc3ZMa3U2dm5RaWFnXzlZMGtpd0xYOHRFQXRBcXppUExSZWhzVDlCSzRQVWZ6SW1VaTVlek1kcmvSAYwBQVVfeXFMUDBpeFB3bExJMGk0bm1PNkpTZERzQ0lxRHJLdnRjMFlUeFRzczBRNlFhUjRXQ001WVFKUEtnTGt3R0p4ejJCT2VJMkF5N01EYVJ3TjRMYmwwZUNCdm9jazZGWkczcW42TTNKR0FQcm0wN1NJeDByNGRNQnBIeGZaY1NSOGh5a3NsQUU1MVg?oc=5",
+      "summary": "The Fed &#x27;dot plot&#x27; could change in 2027. Here&#x27;s what&#x27;s at stake\nThe Federal Reserve&#x27;s dot plot is headed for an overhaul in 2027, and there&#x27;s a chance it might not survive at all.\nGovernor Michelle Bowman this week called the grid of individual officials&#x27; rate expectations a \"distraction\" and said she \"would not object\" to its abolishment or alteration.\nOther off",
+      "content": "The Fed &#x27;dot plot&#x27; could change in 2027. Here&#x27;s what&#x27;s at stake\nThe Federal Reserve&#x27;s dot plot is headed for an overhaul in 2027, and there&#x27;s a chance it might not survive at all.\nGovernor Michelle Bowman this week called the grid of individual officials&#x27; rate expectations a \"distraction\" and said she \"would not object\" to its abolishment or alteration.\nOther officials have spoken in favor of the dots though they say they&#x27;d be open to changes.\nChairman of the Federal Reserve Board of Governors Kevin Warsh speaks during a meeting of the Federal Reserve Board of Governors, at the Federal Reserve in Washington, DC on December 10, 2026.\nOne of the Federal Reserve&#x27;s key guides for where it sees interest rates heading could be in for a major overhaul next year — if it manages to survive at all.\nThe central bank&#x27;s \"dot plot,\" a grid of individual officials&#x27; expectations for the future path of rates, routinely draws microscopic examination on Wall Street and beyond. But under new Fed Chairman Kevin Warsh , the projections face an uncertain future.\nWarsh is pursuing a broad rethinking of how the Fed communicates with the public, and he has argued that the plot can tie the hands of policymakers, locking them into long-term forecasts even when the reality on the ground is changing quickly.\nSince taking office in May, Warsh has declined to submit forecasts for the Summary of Economic Projections, the Fed&#x27;s collection of predictions that includes the interest rate dots as well as outlooks for gross domestic product, inflation and the unemployment rate.\nThe dot plot and the broader SEP face everything from subtle tweaks to moderate remakes to abolishment, depending on whose perspective is heard.\n\"I&#x27;ve been on the record for a long time about my feelings about the SEP, and I think it&#x27;s a distraction,\" Fed Governor Michelle Bowman said earlier this week. \"Frankly, I think it provides oftentimes conflicting information from whatever the chairman is talking about in his press conference about that day&#x27;s decision.\"\nFed may need to raise rates beyond its dot-plot projections: Aperture Investors&#x27; Kraus\n\"So, if there were a way to evolve the dots or get rid of them completely, I would not object to that,\" she added.\nDumping the dots, though, would be complicated and raise important questions about what would take their place.\nMarkets rely on the dot plot for direction, and losing it could place even greater emphasis on the public speeches from policymakers and Warsh&#x27;s news conferences, increasing the reliance on the so-called Fedspeak that Warsh has tried to avoid.\n\"There are many things that you could do to improve the SEP. I just hope that they don&#x27;t throw the baby out with the bathwater,\" said Loretta Mester, who served as Cleveland Fed president from 2014 to 2024. \"There is some value in that set of projections that I don&#x27;t think can be replaced by having each individual policymaker go out and speak.\"\nFormer Chairman Ben Bernanke instituted it back in 2012 as the central bank was coming out of a period of unprecedented intervention in the U.S. economy during the financial crisis. The SEP itself originated in 2007 under Bernanke&#x27;s stewardship and was part of a broader effort aimed at improving Fed transparency.\nOver the years, investors and journalists have obsessed over the plot, even though the predictions it plotted at times proved to be wildly different from what the Fed eventually decided to do with rates.\nAt a post-meeting news conference last week, Warsh strongly hinted that the dot plot era, if not coming to an end, was about to take a substantial turn.\nAs the chairman summarized the most recent updates to the dots, he added that he agreed to do so \"until we&#x27;ve determined a different practice, something I anticipate in the new year.\"\nWarsh&#x27;s changes to Fed communications could lead to more bond market volatility\n\"I expect there to be changes in communications in 2027,\" Warsh added.\nIndeed, communication is the topic for one of the five task forces the chairman set up to address a fundamental reexamination of how the Fed conducts business. Warsh said those task forces will begin reporting their findings at Federal Open Market Committee meetings starting in January.\nThat will set the stage for a broader debate over how much the Fed should tell the public about where it expects the economy and interest rates to be heading.\nNew York Fed President John Williams , who also serves as FOMC vice chair, noted that this isn&#x27;t the first time the central bank has talked about amending the SEP.\n\"It&#x27;s been a lot harder to find a common ground of what would replace the SEP because it serves a useful purpose in my view. It&#x27;s imperfect, but it achieves something,\" Williams said Tuesday during a scrum with journalists. He supported an approach where the Fed would \"get a clean sheet of paper and say, let&#x27;s think about this again and do our best.\"\n\"The question is not what do we do with the SEP. The question is how do we ... most effectively communicate our policy decisions so that they transmit to the economy in a way that supports the achievement of maximum employment and price stability,\" Williams added.\nPeterson: The financial system&#x27;s biggest cyber risk is the Fed&#x27;s $5-trillion-a-day Venmo on steroids\nFed&#x27;s Williams says AI-driven inflation likely will require higher rates\nHigher gift prices loom over holiday shopping, CNBC survey finds\nWilliams recalled that Bernanke once sought to develop a consensus economic forecast for the committee, an effort that ultimately failed to attract sufficient agreement among policymakers.\nIn its current form , the SEP provides a look at the current year, the three subsequent years and then a longer-run outlook. Those forecasts are on tap to be updated again in March \"unless otherwise decided by the Committee,\" a notice on the Fed website said.\nThere&#x27;s an assortment of related material that comes with the projections, a buffet of breakdowns for anyone looking to geek out over statistics: medians and central tendencies for participants, distribution of projections for the various metrics, uncertainty risks, and diffusion of risk weightings.\nThe kicker, buried at the back of the packet, is a collection of error ranges for projections that show just how seriously investors should take the projections. Based on historical forecasting errors, the Fed puts the range of uncertainty around next year&#x27;s interest rate outlook at plus or minus 1.3 percentage points. By 2029, that balloons to 2.3 percentage points in either direction — such a wide band as to make them practically meaningless in the present.\nWhat could emerge from the current discussion is a new approach that lines up what&#x27;s in the packet in a way that&#x27;s more easily digestible.\n\"We could connect participants&#x27; forecasts of the economy with their policy forecast that would provide the public with more information as to what scenarios different folks around the committee are thinking about,\" St. Louis Fed President Alberto Musalem said in a recent CNBC interview. \"It&#x27;s a valuable communications and policy tool. There are ways to improve it, and I&#x27;d be in favor of that.\"\nMester, the former Cleveland Fed president, also sees merit in tying the forecasts together both graphically and perhaps in some kind of narrative that further explains the projections.\nFor instance, investors currently have no way of knowing whether an official projecting three rate hikes next year also expects particularly strong economic growth, stubborn inflation or some combination of the two.\nUnder one approach floated by Mester, the Fed could publish an anonymous table matching each participant&#x27;s economic forecasts with his or her preferred path for interest rates.\n\"There&#x27;s no way to associate a particular forecast with a particular path of monetary policy. So you&#x27;re not really getting what you think of as a reaction function,\" she said. \"You don&#x27;t want to be locked into a particular path, but you do want to have a standard way of looking at the economy and a standard way of thinking about how policy should move if the economy moves in a particular way, and I think that&#x27;s what they&#x27;re all striving to do.\"\nBeyond their usefulness to investors, the projections serve another purpose, Mester said. They force policymakers to think through the implications of their economic forecasts.\n\"There&#x27;s value in having committee members actually sit down and put down their numbers,\" she said. \"It&#x27;s a disciplining device on the committee, and I think that&#x27;s important.\"\nFed officials are &#x27;horrendous forecasters,&#x27; says InfraCap&#x27;s Jay Hatfield\nChoose CNBC as your preferred source on Google and never miss a moment from the most trusted name in business news.",
+      "published": "2026-12-18T15:02:49+00:00",
+      "source": "GN Fed",
+      "sources": [
+        "GN Fed",
+        "CNBC Top"
+      ],
+      "source_count": 2,
+      "category": "finance",
+      "category_zh": "全球金融",
+      "stars": 3,
+      "score": 13.1,
+      "is_hypothetical": true,
+      "why_important": "含假设 / 演习 / 推测成分，实际落地前影响力有限，已降权。",
+      "possible_impact": "可能影响：美债 / 美元 / 美股 及相关产业链。",
+      "assets": [
+        "美债",
+        "美元",
+        "美股"
+      ]
+    },
+    {
+      "title": "Gas bills to rise by £237 a year from January",
+      "link": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
+      "summary": "Image caption, The cost of gas has remained unchanged in 2026 for domestic customers\nGas prices on the Isle of Man will rise by 26.5% from 1 January, the island&#x27;s monopoly provider has confirmed.\nThe changes are expected to increase average annual household gas bills by Â£237, from about Â£954 to Â£1,191.\nIsle of Man Energy said the new tariff would apply to all domestic and commercial custom",
+      "content": "Image caption, The cost of gas has remained unchanged in 2026 for domestic customers\nGas prices on the Isle of Man will rise by 26.5% from 1 January, the island&#x27;s monopoly provider has confirmed.\nThe changes are expected to increase average annual household gas bills by Â£237, from about Â£954 to Â£1,191.\nIsle of Man Energy said the new tariff would apply to all domestic and commercial customers regardless of how it was supplied, meaning commercial customers would move to regulated pricing alongside domestic customers.\nThe island&#x27;s regulator said the need for the rise was due to wholesale prices rising significantly since the start of the Iran war and lower gas consumption by customers in 2026.\nThe Communications and Utilities Regulatory Authority carries out tariff reviews twice a year before agreeing any change with the gas provider.\nIsle of Man Energy said buying gas in advance at lower prices had allowed tariffs to remain unchanged in 2026, but those agreements were ending and it could not absorb rising wholesale costs.\nGraeme Millar, chief executive of Islands Energy Group, said: \"We know a higher gas bill is the last thing people want when money is already tight.\"\nHe said the tariff increase would not generate additional profits for the company.\nBusinesses previously on individually negotiated tariffs would move to regulated pricing, with the timing dependent on notice periods in their existing contracts, the firm said.\nTell us which stories we should cover on the Isle of Man\nFree TV licences for Isle of Man over-75s to continue",
+      "published": "2026-12-18T21:26:25+00:00",
+      "source": "BBC Business",
+      "sources": [
+        "BBC Business"
+      ],
+      "source_count": 1,
+      "category": "energy",
+      "category_zh": "能源",
+      "stars": 3,
+      "score": 13.0,
+      "is_hypothetical": false,
+      "why_important": "能源相关事件通常直接影响油价、航运与通胀预期。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Nasdaq, S&P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound — BB, MU, NKE, MRNA In Focus - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMnVSMU4yRFJoZzgxSFdBU1R6RjFHc1psV0pwN2N2M0FjeWxQZjMtZEZoT3BucGxvZ0M4Mi1UNkNxQmItTV9XeThZZWFibDFiWWhMNC11Q25YNFpId2RKcElVSUlzcERsMHpiejF1U1BudmpuREI5N3ltcGhMb1I0V1otUXppWUJrY2l0cll1aHA5ck0?oc=5",
+      "summary": "Nasdaq, S&amp;P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound — BB, MU, NKE, MRNA In Focus&nbsp;&nbsp;Yahoo Finance",
+      "content": "Nasdaq, S&P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound — BB, MU, NKE, MRNA In Focus\nThe Kobeissi Letter said in a post on X that U.S. markets added nearly $2 trillion in value.\nU.S. Commerce Secretary Howard Lutnick testified before the Senate Banking Committee on Nvidia, defending CEO Jensen Huang and saying there was no evidence of wrongdoing by the chief.\nMicron Technology reported its first-quarter results after market hours on Thursday, posting a disappointing sales outlook for the next quarter.\nU.S. stock futures declined overnight late on Thursday as Micron's lackluster sales forecast dampened spirits after markets closed high.\nAs of 11:18 p.m. EST, Dow futures were down 0.06%, while S&P 500 futures also fell 0.36% and Nasdaq-100 futures fell 0.79%.\nSee what 10M+ investors are talking about. Get the Stocktwits Daily Rip for what retail is watching right now, free to your inbox\nOn Thursday, the three U.S. benchmark indexes closed higher on a sustained rally in technology stocks. The Nasdaq Composite led the climb, adding more than 970 points to close 4.14% higher.\nMeanwhile, the Dow Jones Industrial Average climbed 2.21% at close, and the S&P 500 added 3.19%.\nThe Kobeissi Letter said in a post on X that U.S. markets added nearly $2 trillion in value.\nThe tech-led rally pushed the benchmark indexes into positive territory for the year, with the S&P 500 and Nasdaq Composite up more than 5% year-to-date each, and the Dow up nearly 2%.\nThe technology sector staged a sharp rebound on Thursday, with chipmakers leading the way higher. Shares of Nvidia Corp. (NVDA) jumped nearly 12% at close on Thursday after U.S. Commerce Secretary Howard Lutnick testified before the Senate Banking Committee about the company's ongoing scandal.\nLutnick defended CEO Jensen Huang and said there was no evidence of wrongdoing by the Nvidia chief, but indicated that he could be investigated.\nThe Commerce Secretary added that he expects Megaspeed's Alice Huang, with whom Jensen Huang had an affair, to be indicted \"very soon.\"\nThe broader semiconductor sector also rallied, with Broadcom Inc. (AVGO) rising nearly 8% and Intel Corp. (INTC) surging more than 9% at close.\nCNBC 'Fast Money' trader Guy Adami said the rally could be linked to a kind of \"panic buying\" following the recent oversold conditions in the technology trade due to a pullback in AI stocks.\n\"The market has this sort of magnet to levels,\" Adami said, adding that \"We tested the downside. Now it's sort of guns blazing to the upside.\"\nMeanwhile, the VanEck Semiconductor ETF (SMH) gained more than 8% on Thursday, while the iShares Semiconductor ETF (SOXX) jumped nearly 9%. The Roundhill Magnificent Seven ETF (MAGS) jumped more than 4% at close.\nAfter the market close, Micron Technology Inc. (MU) reported its first-quarter results , disappointing investors with its sales outlook for the next quarter.\nThe company forecast second-quarter revenue of about $68 billion, beating market expectations by less than 1%. Its projected earnings per share of $43.50 also failed to impress investors.\n\"Micron's could snap the short-buster rally... It needed to do a much bigger number and give you a much bigger buyback,\" CNBC's Jim Cramer said in an X post.\nHowever, CFO Mark Murphy said the company will maintain its 87% adjusted gross margin next quarter, adding that margins would stay at the same levels more broadly through the year.\nThe company's high capital expenditures also weighed on market sentiment. Micron forecast fiscal first-half 2027 spending of $24 billion, almost the same as its full-year fiscal 2026 figure of $27.37 billion.\nFor Q1, the company's revenue jumped 366% to $63.6 billion and EPS soared to $39.93 a share, widely beating market expectations.\nMicron said it had begun buybacks on its current $35 billion authorization on Dec. 9 and has repurchased about $19 billion of shares so far this quarter. The firm's board also approved an additional $36 billion authorization on Thursday.\nInstitutional TMT research's Nicholas Mugalli said in a post on X, \"A company at the top of its cycle doesn't guide up and hand $36B back to shareholders. That's the whole peak memory story falling apart folks…\"\n\"As we mentioned in our preview below, the real question was how much of this business gets locked into long term contracts. That's what we're listening for on the call…In our view, memory isn't peaking. It's still sold out,\" he added.\nMicron's results dragged down other technology stocks in the overnight session, reversing a day of gains.\nMorgan Stanley Investment Management's Jim Caron said in a Bloomberg interview on Thursday said that he believes the current trend points to a secular bull market for equities, but the upside and downside risks are symmetrical , so markets should be prepared for dips.\nHe also said that the momentum trade for artificial intelligence is over and that the fixed income market could emerge as a potential rival to equity market returns on a risk-adjusted basis in 2027.\nMeanwhile, the 10-year U.S. Treasury yield once again neared the 5% threshold, trading at 4.983% at the time of writing. The 30-year yield climbed to 5.371%.\nBrent crude, the global oil benchmark, and West Texas Intermediate crude edged lower and were trading at $89.56 and $89.56 a barrel, respectively.\nSpot gold prices edged 0.55% lower, trading at $3,674.71 an ounce at the time of writing.\nBlackBerry Ltd. (BB): The company was in focus after it reported its third-quarter earnings on Thursday. Shares slumped 3.5% in overnight trading despite the company posting higher-than-expected revenue and profit and raising full-year guidance.\nMicron Technology Inc. (MU): The chipmaker was in focus amid its first-quarter earnings results.\nNike Inc. (NKE): The athletic footwear and apparel maker's shares slumped nearly 2% overnight after revenue declines and a second-quarter earnings mis s .\nModerna Inc. (MRNA): Shares closed more than 9% higher on Thursday after the company announced plans to expand clinical development of its experimental cancer vaccine in partnership with Merck (MRK), following encouraging results in bladder cancer.\nAmong ETFs tracking benchmark indexes, the SPDR S&P 500 ETF (SPY) was down 0.74% in the overnight session at the time of writing, while the Invesco QQQ Trust (QQQ) fell nearly 1%. The SPDR Dow Jones Industrial Average ETF Trust (DIA) edged 0.39% lower.\nThe iShares 20+ Year Treasury Bond ETF (TLT) was down 0.30% amid 'neutral' sentiment.\nAsian markets opened higher on Friday. South Korea's KOSPI, Japan's Nikkei 225, China's SSE Composite Index and Australian stocks were all trading in the green at the time of writing.\nFor updates and corrections, email newsroom[at]stocktwits[dot]com.\nAashika Suresh has no position in any of the stocks mentioned in this article. StockTwits' news team content is for informational purposes only and is not intended as investment advice. For more, see our editorial policy . This article was originally published on StockTwits .\nCiti Slashes Strategy Price Target By More Than Half As AI Quantum Fears Weigh On Bitcoin's 2027 Outlook\nTrump Says Fed's Lisa Cook 'Shouldn't Be In That Position' As White House Renews Bid To Fire Her: Report\nElon Musk's SpaceX Offers To Connect Hundreds Of Thousands Of US Homes To Internet Through Starlink Without Federal Subsidies",
+      "published": "2026-12-18T05:05:00+00:00",
+      "source": "GN Markets",
+      "sources": [
+        "GN Markets"
+      ],
+      "source_count": 1,
+      "category": "markets",
+      "category_zh": "市场",
+      "stars": 3,
+      "score": 13.0,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Pentagon task force called for war colleges to study Trump’s political foes - The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRmY3T21PRTBQd3hzTUo3SHVRWGE2bEdHcHRYLTBEc1h4eFUwZDFTTlNZNktRQ203VjJTallmRjNORUZkZEVZZTh5OUYwZzRGSmNZcThnWThGUHJOWHBnbEg1U2hkcmxNclg5dXlHN0RyYm1wMTN6Q1EyTG9PS195WllBTEg0cnV0WEhrZ1E0NUItaXF1V0xGc0NXTlZQUVhFYlJiUzlaQ2syd0d2VjdJQVBIdFNJSEoxSkdPN2ZMTEEyOFBVdkQw?oc=5",
+      "summary": "Pentagon task force called for war colleges to study Trump’s political foes&nbsp;&nbsp;The Washington Post",
+      "content": "",
+      "published": "2026-12-19T03:45:10+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics"
+      ],
+      "source_count": 1,
+      "category": "us",
+      "category_zh": "美国",
+      "stars": 3,
+      "score": 12.9,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS2QwMU5nMVM3SWVwZVNHamkxcUFYdHR4QTNEcGh5dWxRaUVMQVI0LWxFc25pY3RMRU9JVWNmOGxubnNhSU1Id0Z3WkZVanZZX0Npcld1eVRpdVQ0N3prSEpCOU56bzJMVktZTjc3ZGRaSXdEVkJucEFqZG1jbnlHaVpXZEUtdlY5UHE3ZHdOZjZBSUYtdnR2dFU1aFpqQTFGV2d6SnFWUGFfc0FhdE1WcUVnVdIBuAFBVV95cUxPZzNocjNNV1JXOEJ3RHJIRGhhb002U21uMTBFcHBsRG9ZUXRkOGRPR1lObUhENTZxV21maXJUUXdSVDZQY1F1cm5iRExfRUJSOXQ1eG82TjFwV3JGbEphVmZDTDNHNVlaR1I0dlRveXZFTlZtaHRwVDlVN1RscHNJb0k0OG9vRTVwZ0lsQ0xJWEd0YW9HZFpZb29MR05zN1drV3JNN0JoUXhsUWJPY2NRcUxOeE1LTFV6?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOS2QwMU5nMVM3SWVwZVNHamkxcUFYdHR4QTNEcGh5dWxRaUVMQVI0LWxFc25pY3RMRU9JVWNmOGxubnNhSU1Id0Z3WkZVanZZX0Npcld1eVRpdVQ0N3prSEpCOU56bzJMVktZTjc3ZGRaSXdEVkJucEFqZG1jbnlHaVpXZEUtdlY5UHE3ZHdOZjZBSUYtdnR2dFU1aFpqQTFGV2d6SnFWUGFfc0FhdE1WcUVnVdIBuAFBVV95cUxPZzNocjNNV1JXOEJ3RHJIRGhhb002U21uMTBFcHBsRG9ZUXRkOGRPR1lObUhENTZxV21maXJUUXdSVDZQY1F1cm5iRExfRUJSOXQ1eG82TjFwV3JGbEphVmZDTDNHNVlaR1I0dlRveXZFTlZtaHRwVDlVN1RscHNJb0k0OG9vRTVwZ0lsQ0xJWEd0YW9HZFpZb2",
+      "content": "Share Putin defends war. Days later, Ukraine hits his prized Crimea bridge on social media\nLocals at the site of a Russian strike on a residential area in Zaporizhzhia, Ukraine, December 17, 2026 [Daryna Naumova/EPA]\nAs he declared himself open to peace and conducted two large prisoner-of-war exchanges this week, Russian President Vladimir Putin defended his invasion of Ukraine as legal, launched attacks that killed dozens of civilians, and announced that Russia’s most powerful nuclear missile to date had been put into service.\n“I would like to note that this is not a matter of Russian troops invading Ukraine, but of the need to respect the legitimate rights of people who are entitled to self-determination under international law,” Putin said of the Russian-speaking minority in the eastern Donbas region of Ukraine.\nlist of 4 items list 1 of 4 Russia hits Ukraine with deadly attacks as biggest prisoner swap continues\nlist 2 of 4 Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?\nlist 3 of 4 Russian strikes kill 8 in Ukraine as EU responds with new sanctions\nlist 4 of 4 Romania says it foiled multiple Russian-linked sabotage attempts\nHe made the remarks at the G20 summit of the world’s largest economies in Miami on Monday after the host, United States President Donald Trump, controversially allowed him to attend via videolink.\n“It is clear to everyone that Russia is the only cause of this war and that Putin is only looking for more excuses to drag the war into next year,” said Ukrainian President Volodymyr Zelenskyy, who was not invited to the meeting.\nDays after the Russian leader’s speech, Ukraine once again struck the Kerch bridge, which connects Russia with Crimea and is often described as a prized possession of Putin.\nEuropean leaders who were there pushed back against the notion that Russia’s war was anything other than a war of aggression.\nBritish Prime Minister Andy Burnham told the G20 that Putin was “the one person who could end the killing now”. Italy’s Prime Minister, Giorgia Meloni, struck back at the Russian leader’s rejection of sanctions, saying his war on Ukraine was “the hardest blow to global growth and peace in recent years”.\n“I believe that Putin wants to make a deal. I don’t believe that Zelenskyy wants to make a deal now,” he told reporters on December 16.\nAsked by Politico, “Do you think this administration wants Ukraine to win the war?”, Zelenskyy answered, “They don’t want , because they understand that if we will win, Russia will lose … I think that the American administration thinks that this is escalation.”\nYet Zelenskyy was not ready to discard the US as an ally, either.\n“It is very difficult to preserve Ukrainian independence, our state, and stop Putin without America,” he told the Chatham House think tank on December 12, highlighting the US’s indispensable role in keeping up economic pressure on Russia through sanctions.\nTrump did manage to push Russia and Ukraine into one of their largest wartime prisoner exchanges of 1,002 soldiers from each side, carried out in two phases on December 15 and 17.\nThe US president also persuaded Putin to agree to three short ceasefires: on December 24–25 to observe Western Christmas, on December 31–January 2 over the New Year, and on January 6–8 during Orthodox Christmas.\n“I hope we can build on this momentum in the New Year, and usher in a new Era of Peace, Stability, and Prosperity for Russia, Ukraine, Europe, and the entire World,” Trump wrote on social media.\n“These nine days could give people a real opportunity to feel that diplomacy and leadership are working,” Zelenskyy said, and invited Trump to Kyiv “so that he can see for himself and hear for himself what Ukrainians really think”.\nThis is where the encouraging news ended, because Putin’s other signals to Ukraine were anything but conciliatory.\nA car bomb in Kyiv on December 11 killed brigadier general Serhiy Sirchenko, who was deputy commander of Ukraine’s northern forces, in the first assassination of a Ukrainian general since Russia’s full-scale invasion began in 2022. Three other officers were killed with him.\nUkraine’s Security Service (SBU) called the killing “a terrorist act”, and Zelenskyy said the suspected mastermind, a retired officer, had “numerous ties to Russia” and owned property in occupied Ukraine.\nThe SBU said it was observing a “significant increase” in assassination attempts against military officers and public figures by luring them to fictitious events.\nRussian missiles and drones rained down upon Ukraine’s cities throughout the week, targeting energy infrastructure and bridges across the Dnipro river, and threatening to sever the country between east and west.\nOn December 11, these attacks killed at least six commuters when their minibus was struck in the city of Zaporizhzhia. Three hours later they killed 21 people and injured 33 in the same city, when a drone struck a bus.\nRussia has heavily targeted Zaporizhzhia, which, like Kyiv, straddles the Dnipro river, but lies only 20km (12 miles) from the front line. A Ukrainian brigade reported that Russia had more than doubled its use of glide bombs there during the second week of December, dropping 294 on the city.\nUkraine’s Air Force said that Russia launched 1,738 drones against Ukraine during the week ending December 11, and that it had downed 83 percent of them.\nRussian drones killed another five civilians on December 15 and 11 the following day.\nRussian Foreign Minister Sergey Lavrov told reporters that Putin “has never changed” his objectives in Ukraine.\nPutin toughened his rhetoric in an interview on December 13, when he casually mentioned that Russia’s latest and most powerful intercontinental ballistic missile, the Sarmat – designed to deliver nuclear warheads – had been placed “on combat duty” two months earlier.\nRussian officials have frequently mentioned the country’s strategic nuclear deterrent as a counterweight to their faltering conventional forces in Ukraine.\nMeanwhile, Russian assaults have been thinning out in recent weeks, as Russian casualties have reportedly mounted.\nThe most active eastern front this week was around the city of Pokrovsk.\nRussia mounted dozens of attacks each day without making gains – even though Putin has ordered the seizure of the Donbas region this year. Elsewhere in the east, there were few Russian assaults.\nIn the south, there was intense fighting around the town of Mala Tokmachka, which sits on the T-0803 highway leading from Russian-occupied territory to the city of Zaporizhzhia.\nRussian forces have been frustrated in their attempts to move up the highway, and in recent weeks have fallen back from Orikhiv, the next town along the route, which they were trying to seize simultaneously.\nRussian forces have been trying to outflank the T-0803 to the west, along the shores of the Dnipro river. Here, too, Ukrainian forces have recently pushed them back from forward positions.\nA third Russian effort has been to try to advance in the middle ground, between Orikhiv and the Dnipro, but in the past two months they have gained only 1.8km (1.1 miles), said Konstantyn Mashovets, a retired Ukrainian colonel.\nRussian forces advanced further east, along the western bank of the Yanchur river, where they have recaptured two villages from which they had been cleared. But according to Mashovets, Ukrainian forces had advanced 5.5km (3.4 miles) along the opposite bank of the Yanchur, seizing a section of a key road for Russian logistics.\nUkrainian rescuers work at the site of a Russian strike on a residential building in Kharkiv, northeastern Ukraine, December 16, 2026 [Sergey Kozlov/EPA] Both sides have been in a race to innovate new military technology.\nDuring the past week, Ukraine announced it had used the Klin swarm software in combat, which allowed one pilot to control several drones at once.\nThe software, under development for months, “opens up a new capability for the Ukrainian Armed Forces – increasing the density of fire”, Ukraine’s military said.\nUkraine’s Defence Ministry also said ground robotics were undertaking successful operations at an operational depth of 20km (12 miles), lasting 17 hours.\nRussia, too, was innovating, sharing video of a modified Geran-5 drone punching a hole through the thick concrete deck of the destroyed Antonivskyi Bridge across the Dnipro. Ukraine’s presidential adviser on technology, Serhiy Beskrestnov, interpreted it as a sign of a large warhead.\nUkraine has tried to target the source of such weapons, and during the past week struck several arms manufacturing facilities.\nOn December 11–12 it attacked the Bolkhov and Planeta plants, which make microchips and circuit boards for Iskander and Khinzal missiles and Sukhoi fighter jets and provide these to enterprises down the supply chain.\nOn December 14 and 16 Ukraine struck Voronezhsintezkauchuk, Atlant-Aero and the Perm Gunpowder Plant, which make solid rocket fuel for missiles and explosives for munitions.\nUkraine also kept up its strikes against Russia’s fossil fuel industry, attacking the Ust-Luga, Perm, Nikolskoye and Ryazan refineries during the week.",
+      "published": "2026-12-18T12:34:38+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 12.9,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Why Iran is demanding compensation from five Arab countries over Iran war - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1czVC1fZ0VwSzZ0akFpb3o2Sno4ek16UWk2ZkVUVEVSd0V0VjV3V0dHZV9Xa1A2YXpGWTF4bEJlTUg0SV9SQ05PSTJ6c0FGMmNWdzA1VFpSX1o1SW1JNmlLdkJJM1AyZC1UbnBqaG9SY1dEZVZPcnRMZmFaTmRZNTFOckRFYXVXcHozZHVva0hDUWpaWFNrTFE2SnpHeFJiMnp4dEJ6NGt2SzhYaFRMYVJzYWFmZ9IBuwFBVV95cUxPQUU2WnNPcEh5UURVMDJDSlI4bjAwZWFYQldwOU9lenI2a0pRM1VHS3hYazZjdXltYnNBVDBpaHZtMDlsSjBFVTFPQk9kdHpBTE1DWmhRRF9CWDY0cEJWZlk4aEVpbm1hNnIxSUtUVE5KMERMWGhYZllXaE1aMEM4WVRVMUNhc3M5Z2FkY2pFOE9DNHg0WUN4c2ZLNlBNeGVJamZBYVhYTmJ6SFBGYlhkZV9JM0VMbWhCaVN3?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1czVC1fZ0VwSzZ0akFpb3o2Sno4ek16UWk2ZkVUVEVSd0V0VjV3V0dHZV9Xa1A2YXpGWTF4bEJlTUg0SV9SQ05PSTJ6c0FGMmNWdzA1VFpSX1o1SW1JNmlLdkJJM1AyZC1UbnBqaG9SY1dEZVZPcnRMZmFaTmRZNTFOckRFYXVXcHozZHVva0hDUWpaWFNrTFE2SnpHeFJiMnp4dEJ6NGt2SzhYaFRMYVJzYWFmZ9IBuwFBVV95cUxPQUU2WnNPcEh5UURVMDJDSlI4bjAwZWFYQldwOU9lenI2a0pRM1VHS3hYazZjdXltYnNBVDBpaHZtMDlsSjBFVTFPQk9kdHpBTE1DWmhRRF9CWDY0cEJWZlk4aEVpbm1hNnIxSUtUVE5KMERMWGhYZllXaE1aMEM4WVRVMUNhc3M5Z2FkY2pFOE9DNHg0WU",
+      "content": "Share Why Iran is demanding compensation from five Arab countries over Iran war on social media\nPeople pass near an anti-US and Israel billboard in Tehran, Iran, on December 7, 2026, amid the ongoing conflict between Iran and the US [Abedin Taherkenareh/EPA]\nIran has demanded compensation from five Arab countries it says have been involved in US-Israeli attacks on its territory. It has also warned that it will take action against any nation that participates in the United States’s naval blockade.\n“The Americans have said at least 14 times that five Arab countries participated in attacks against Iran. We will not let this matter go, and they must pay compensation,” Foreign Ministry spokesperson Esmaeil Baghaei said on Wednesday in remarks aired on Iranian state television.\nlist of 3 items list 1 of 3 Iran attacks most tankers in single day since start of war\nlist 2 of 3 Canada suggests Iran link to Toronto shootings, offers few details\nlist 3 of 3 How long can US hold out in Hormuz as Iran pushes back against blockade?\n“We will certainly take action against any country that participates in the US blockade against Iran,” he said.\nThe US and Israel launched their war on Iran on February 28 with strikes which killed then Supreme Leader Ayatollah Ali Khamenei and other officials in Tehran. Iran has retaliated with attacks on US military assets hosted in bases across the region and closed the Strait of Hormuz, disrupting shipping and global energy supplies.\nIn June, Washington and Tehran signed a 14-point memorandum of understanding under Pakistani mediation. It was aimed at ending hostilities, easing sanctions and restoring maritime navigation. But the US naval blockade, first imposed in April, was reinstated in July amid disagreements over how to implement the deal.\nOn Wednesday, Baghaei rejected descriptions of the current situation, which is essentially a deadlock as neither side is willing to ease its blockade in the Gulf, as “neither war nor peace”, saying Iran remains in a state of war.\n“Under customary international law and international law, a naval blockade constitutes military aggression and an act of war,” he said. Any action Iran takes to defend itself and counter the US naval blockade is therefore legitimate self-defence, he argued.\nThe warning repeats one Iran made earlier this month. On December 2, the Foreign Ministry told regional countries they would be held responsible for the consequences of helping or taking part in the US naval blockade or in supporting economic sanctions against Tehran.\nBaghaei did not name the five countries, referring only to the US mention of five Gulf nations which have assisted it.\nIn April, however, Iran’s UN ambassador, Amir-Saeid Iravani, wrote to the UN secretary-general naming Bahrain, Saudi Arabia, Qatar, the United Arab Emirates and Jordan as those which had allowed their infrastructure to be used for US attacks. The letter also demanded full compensation for material and moral damages.\nIravani also argued that the five named countries could not invoke the right to self-defence under Article 51 of the UN Charter against Iran, which he described as the victim of aggression.\nGulf states see the war very differently. Iran has fired missiles and drones at several Arab countries since the war began, targeting US military assets and other infrastructure including power facilities.\nThe governments of those countries also say some strikes have hit civilian areas or landed close to nonmilitary sites, including airports, hotels and energy facilities, and condemned the attacks as violations of their sovereignty. The UAE, Saudi Arabia, Kuwait and Bahrain struck Iran in July in response to the attacks on their territory.\nMuhanad Seloom, a senior non-resident fellow at the Middle East Council on Global Affairs, told Al Jazeera that this demand for compensation is not new. What has changed, he said, is that Tehran is now pairing it with a threat against anyone assisting the US naval blockade.\n“Tehran is building a legal file that does three jobs: it cancels out the Gulf’s own claims, prepares the ground for retaliating against anyone who helps the blockade, and puts a price on Gulf participation in any settlement,” he said.\nTallha Abdulrazaq, an independent security and defence consultant, told Al Jazeera that Iran expects the US to fail and eventually withdraw, and is positioning itself for the regional order that follows the war.\nIts real aim, he said, is to strengthen its leverage and compete with Israel for regional dominance. The demand “plays well at home while projecting defiance abroad”.\nThe blockade has hit Iran’s economy hard. The US Department of Defense estimates that it cost Iran $4.8bn in lost oil revenue in its first weeks alone, from April to May 1.\nAccording to Abdulrazaq, the blockade has taken Iranian oil off global markets and “turned the Iranian currency into a bad joke”. It has also stalled reconstruction and development after the US and Israeli bombing campaigns that began in February, he said.\nIran has tried to make its neighbours share that pain. It has threatened to stop other countries in the region from exporting their oil if its own exports are blocked and is doing this by striking ships in the Strait of Hormuz.\nJoey Hood, a former US diplomat, said those efforts have largely failed. “They said they would end the naval blockade, and that they would stop every other country from exporting its oil. Still, they haven’t managed to do that,” he said.\n“They claim they have attacked 120 ships over the past six months. That’s true,” Hood said. But about 40 percent of those vessels were repaired and returned to service, he added.\n“The region is now exporting crude at levels similar to before, by different routes, but it is exporting crude. We have seen that reflected in oil prices,” he said.\nHow will the Gulf states respond to demands for compensation?\nSeloom said the Gulf states would reject the demand together and keep building their own case against Iran. Their compensation claim against Tehran reached the UN Security Council in November, he said, and Trump has also tabled a counter-bill.\n“None of this will be settled in a courtroom. These claims are bargaining chips, to be traded off against each other in a final deal,” he said.\nAbdulrazaq said he expect reactions to follow regional alignments. Jordan, the UAE and Bahrain sit closer to Israel’s sphere of influence, he said. They can take some comfort that Israel cannot afford to see its regional partners weakened, whether by domestic unrest or by Iranian pressure.\nOther Gulf states are more likely to hedge and seek an accommodation with Tehran if Washington fails to curb Iranian power. Abdulrazaq noted Qatar’s long role as a regional mediator and Oman’s role as Iran’s partner in the Strait of Hormuz are its main diplomatic channels to capitals it has no formal ties with.\nIf Iran pushes formal claims, he said, the Gulf states would respond with “far larger claims of their own”, citing the billions of dollars in damage Iranian attacks have caused them.\nHow seriously should Iran’s threats of retaliation be taken?\nSeloom said the threat should be taken very seriously because Iran is already acting on it . At least eight tankers were hit in the Strait of Hormuz in just 24 hours this week, he said, the highest daily toll of the war.\n“Iran cannot break the blockade by force, so it is raising the cost for its neighbours and betting they will press Washington to lift it,” he said. He added that Tehran defines taking part broadly: passing equipment, data or intelligence to the US is enough.\nAbdulrazaq said regional states are already paying the price for “underestimating Iran”. Tehran remains heavily entrenched in Iraq and Lebanon through allied armed groups such as Hezbollah, he said. Its partnership with Yemen’s Houthis poses an ongoing threat to Saudi Arabia and to global trade, particularly in the Red Sea. And, although Iran lost Syria when the government of Bashar al-Assad fell in December 2024, it is still trying to destabilise the country, he said.\nIran has also shown it will strike civilian and economic targets as well as US bases in the region, Abdulrazaq said, including Qatar’s Ras Laffan energy complex – the largest liquefied natural gas (LNG) export facility in the world. Retaliation against countries joining or supporting the US blockade could include more missile and drone strikes on energy and commercial assets, and “asymmetric warfare through Shia Islamist militant networks”, he said.\nSeloom ruled out the United Nations and the courts as channels for this. Washington can veto any UN Security Council action, he said, and the International Court of Justice (ICJ) cannot hear the case without US consent.\n“The realistic route is a negotiated one, and it will not be called ‘compensation’,” he said. He pointed to the Islamabad memorandum, which set set out provision for a fund of $300bn for reconstruction, to be drawn up with regional partners. Tehran could present that money as “compensation” at home, however.\nAbdulrazaq said even a negotiated deal is “unrealistic right now”, however. Gulf states could counter Iran with their own losses, he said. Qatar is the clearest case: its state revenues have fallen by 42 percent since the war began, after strikes destroyed about 17 percent of its LNG export capacity.\nAt present, he said, Washington has no interest in negotiating anything beyond keeping the blockade in place.\nCan third countries be held responsible for another state’s attacks?\nIn principle, yes, Seloom said. International law attaches responsibility to a state that knowingly helps another commit an unlawful act. Iran relies on the UN definition of aggression, which covers allowing your territory to be used to launch an attack on a third country.\nBut he said the bar is high. Iran would have to prove that the original strikes were unlawful and that each host country knowingly contributed to specific operations. “Hosting a base under a decades-old agreement is not enough by itself,” he said.\nA proven claim would also only bring reparations, not a right to strike neighbouring states, Seloom said, because self-defence remains the only lawful ground for using force under the UN Charter.\n“Iran has no legal grounds to hold any country in the region responsible. Equally, there is no legal justification whatsoever for Iran to attack neighbouring countries,” he said.\nAbdulrazaq cited Article 3(f) of UN General Assembly Resolution 3314, which counts as aggression a state allowing its territory to be used by another state to attack a third. Under that, a host country that goes further and actively joins the fighting faces broader legal exposure, he said.\nBut to make such a claim stick, Iran would have to prove both knowing facilitation and that the strikes were unlawful rather than self-defence. With the US and Israel as key aggressors, he said, that bar is “virtually impossible to enforce without political leverage and buy-in from powerful states”.\nNeither side appears ready or willing to back down.\nHood said both Washington and Tehran have spent months insisting that the other must surrender. He said he does not expect Congress to place major restrictions on Trump after the Democratic party takes control of it in January.\nA deal being negotiated between the White House and Congress would give Trump the $1.5 trillion Pentagon budget he has requested, Hood said. In return, Trump would likely agree not to launch new offensive strikes on Iran.\n“What he wants to continue is the naval blockade, and he can keep that going for years,” Hood said.\nIn Tehran, President Masoud Pezeshkian has said some factions inside Iran also do not want to end the current standoff.\nHossein Royvaran, a Tehran-based analyst, told Al Jazeera Iranians are divided between those who see nothing but war with the US and those who want to resolve the conflict through talks. He said the majority believe dialogue is “the only way to resolve this crisis”, however.",
+      "published": "2026-12-18T13:42:04+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 12.9,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Watch Howard Lutnick faces intense questioning on Capitol Hill over China policy - Fox & Friends First - FOX One",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSEM0cm8wbDJySnFvWUNwMV9DRENobF83QlQ0QkZNdnpfTDJ0REZCNWtvMmJQQ25JckY5OU5FOVhScVJ1MTdxTmhVb3hYUkVsOG81TzVzMTlkS2djOVAza050dU9VNG5URTNWUFJmWHFEMTk1SWZadG1kMUVIUVVnWGxxUS1tWmhOaFN5SlMycFU5eEdOZWNnTEZSUmRGME5EV2w5RjlMTk5OOUhrZWdmVlRuZmM1VGl0eVA5Q0JGa3J4d0xJ?oc=5",
+      "summary": "Watch Howard Lutnick faces intense questioning on Capitol Hill over China policy - Fox & Friends First&nbsp;&nbsp;FOX One",
+      "content": "Howard Lutnick faces intense questioning on Capitol Hill over China policy\nFormer senior White House official Dean Schnider joins to discuss Commerce Secretary Howard Lutnick defending his record on restricted chip exports to China during a tense Senate hearing.\nHoward Lutnick faces intense questioning on Capitol Hill over China policy\nFormer senior White House official Dean Schnider joins to discuss Commerce Secretary Howard Lutnick defending his record on restricted chip exports to China during a tense Senate hearing.",
+      "published": "2026-12-18T11:33:32+00:00",
+      "source": "GN China",
+      "sources": [
+        "GN China"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 12.9,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响：A股 / 港股 / 人民币 及相关产业链。",
+      "assets": [
+        "A股",
+        "港股",
+        "人民币"
+      ]
+    },
+    {
+      "title": "Wall Street brokerages shift BoE rate hike bets to February - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQektmZk1sX2ljZzAtT1ZSajRZMWE3NGMtVW5IUXVMdDM5UFpISGt6dmhnRVNUY1ZsRk5UaDdDMktvQVpkRmhXdUNmcnhWVnN3STlsLTdFb1BsZlA1cm9yb1pXZWExNUZnWlQ5NGpSTFhrVUpIN3dHT3FrRUs0ZzJhUVMwamdoU3dQbTh2Tml4TWdITDQ1RjdHUTNxci1STGNtVC0xcnVCelZfcVY0U3hmNkpldjFlSTVoQUF0eDl3?oc=5",
+      "summary": "Wall Street brokerages shift BoE rate hike bets to February&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-18T12:26:52+00:00",
+      "source": "Reuters Markets",
+      "sources": [
+        "Reuters Markets"
+      ],
+      "source_count": 1,
+      "category": "finance",
+      "category_zh": "全球金融",
+      "stars": 3,
+      "score": 12.8,
+      "is_hypothetical": false,
+      "why_important": "央行与利率相关信息会快速传导到全球资产定价。",
+      "possible_impact": "可能影响：美债 / 美元 / 美股 及相关产业链。",
+      "assets": [
+        "美债",
+        "美元",
+        "美股"
+      ]
+    },
+    {
+      "title": "Japan yields retreat from highs, yen pares gains on BOJ's measured tone - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQU9BLWg5akctcnM2SmwwVURGTkZpWGNVZkJWOUVPZ2JxSmtGY0tyOGVvNFc5WDRKS2hvR0U1T3V5WHh6aElFUzJ0NGJZVDRhNHd5X2dMQUZoT2p0YmZzRU1Za3Y4NmNfdkZDUGFsV2hMSXE2Y212SmxQaU50OXZiTnpGM1FmT0cxT2RWeHJnM0VzdVJBOUIwcVJPMlFwOWJzQWJSQUxLaTZia3o5eVVta0ttZFJHNk5kNEd0blAxcjU?oc=5",
+      "summary": "Japan yields retreat from highs, yen pares gains on BOJ's measured tone&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-18T08:46:01+00:00",
+      "source": "Reuters Markets",
+      "sources": [
+        "Reuters Markets"
+      ],
+      "source_count": 1,
+      "category": "asia",
+      "category_zh": "亚洲",
+      "stars": 3,
+      "score": 12.7,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Consumers Energy files request for $216 million natural gas rate hike - WILX",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRE9VY09qT3NRNXlsLXZYUGdjaURVWEZhd1kyeXU3WWozTzlORmE4Qm5UM2VfTmZGLXZpRDdQR3l6QXlNWmZQbUg5bjBEa0tVNXR6dHUwVDdZSkNxem5Wa3c4TTFrXzlvRXpjcHk5dHM4NVV2MDFqbWdfQWVpMWtXQm9DWDlHUktKa19kRmExM0F1WjVPX1pFaF9ac01yUQ?oc=5",
+      "summary": "Consumers Energy files request for $216 million natural gas rate hike&nbsp;&nbsp;WILX",
+      "content": "Add Us On Google Add as a preferred source on Google\nLANSING, Mich. (News 10) - Michigan Attorney General is again speaking out as Consumers Energy has filed another natural gas rate hike.\nThe AG’s office on Friday announced Consumers Energy field an application with the Michigan Public Service Commission seeking to hike natural gas rates by $216 million for natural gas customers.\nIf approved, according to the AG’s office, residential natural gas rates would increase by 8.5%.\nNessel’s office says the latest rate hike request comes just two months after Consumers received approval for a natural gas rate hike of $139 million - more than 42% lower than the $240 million request the utility had initially made.\nConsumers also has an open case before the MPSC seeking to increase electric rates.\n“Throughout the last eight years, my office has left no stone unturned, intervening in each and every rate case before the Commission to protect Michigan consumers from the incessant demands of regulated monopolies like Consumers Energy and DTE, and in turn, saved ratepayers billions of dollars in the process,” Nessel said in a Friday press release.\n“I am incredibly proud of that record and the dedicated attorneys at the Department who fought tirelessly for Michigan families and businesses,” the AG said. While we did everything within our power to push back, we know it isn’t nearly enough when the MPSC falls into the predictable pattern of splitting the difference between consumer advocates and mega-corporations. While my time as Attorney General is coming to a close, I will never stop advocating for a more just system that is truly in the best interest of the public it is meant to serve.”\nStream News 10 Lansing on your favorite devices! Here’s how to download the News 10+ app on Roku, Fire TV or Apple TV.\nBe the first to see the Mid-Michigan headlines you care about – download the News 10+ app and subscribe to our News 10 newsletter and YouTube page to receive the latest local news and weather.\nStream News 10 Lansing on your favorite devices! Here’s how to download the News 10+ app on Roku, Fire TV or Apple TV.\nBe the first to see the Mid-Michigan headlines you care about – download the News 10+ app and subscribe to our News 10 newsletter and YouTube page to receive the latest local news and weather.",
+      "published": "2026-12-18T21:30:00+00:00",
+      "source": "GN Energy",
+      "sources": [
+        "GN Energy"
+      ],
+      "source_count": 1,
+      "category": "energy",
+      "category_zh": "能源",
+      "stars": 3,
+      "score": 12.7,
+      "is_hypothetical": false,
+      "why_important": "能源相关事件通常直接影响油价、航运与通胀预期。",
+      "possible_impact": "可能影响：美债 / 美元 / 美股 及相关产业链。",
+      "assets": [
+        "美债",
+        "美元",
+        "美股"
+      ]
+    },
+    {
+      "title": "From Evergrande to Agile, PAG digs deep for gold in distressed property sector - South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX2pLbUwzaHMySTJRS1BZZm9HOEtfby16VWxqVDBVYmFiWXBvTzZ1aGRHeVltT19oU0hwc0dxNnIxaTE0cHJoUmltU0hGMTZLanV2alRTM1FNdlpxYmhGTGlJOUVDSDhrdGVCN0l5ZWxOSXVmQ2VBdGxWcURid3NNempTd0ZhejA3NmViNXNVYkxaclI4bWR5NjJaMWFOLVdhb0pNaEg2U21YVnFn0gGsAUFVX3lxTE1KbVZVRWR2c3I0aGJTbVBaVE05N0hLZzNaU1FkcGZCMC01ek9rWFFUWEloc3MxSXVQRjJ6NjFBNjN0QmxJWk96aGFWN3dPTmtOeElQcjktcTBsSHkzZFU5bEJrZTF6MkVNNFJIN2xaM2pVTjVfS1JFWXc0MjZ1U0Y1amdxVDJFemZtM0tmT3ZMdDNPWmNYb05nUEtUTk5xVzB3SVZWS0hWQ1YyOFQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQX2pLbUwzaHMySTJRS1BZZm9HOEtfby16VWxqVDBVYmFiWXBvTzZ1aGRHeVltT19oU0hwc0dxNnIxaTE0cHJoUmltU0hGMTZLanV2alRTM1FNdlpxYmhGTGlJOUVDSDhrdGVCN0l5ZWxOSXVmQ2VBdGxWcURid3NNempTd0ZhejA3NmViNXNVYkxaclI4bWR5NjJaMWFOLVdhb0pNaEg2U21YVnFn0gGsAUFVX3lxTE1KbVZVRWR2c3I0aGJTbVBaVE05N0hLZzNaU1FkcGZCMC01ek9rWFFUWEloc3MxSXVQRjJ6NjFBNjN0QmxJWk96aGFWN3dPTmtOeElQcjktcTBsSHkzZFU5bEJrZTF6MkVNNFJIN2xaM2pVTjVfS1JFWXc0MjZ1U0Y1amdxVDJFemZtM0tmT3ZMdDNPWmNYb05nUEtUTk5xVz",
+      "content": "From Evergrande to Agile, PAG digs deep for gold in distressed property sector\nThe Hong Kong investment firm’s Agile bid would extend up to US$119 million in financing to the embattled Chinese property developer\nHong Kong-based investment firm PAG has emerged as one of the most active buyers in mainland China’s distressed property sector, snapping up income-generating businesses from cash-strapped developers.\nOver the past three years, the alternative asset manager has struck control deals tied to two of the mainland’s best-known property empires: Dalian Wanda Group and China Evergrande Group. Agile Group is its latest target.\nIn filings on Wednesday, Agile and its property management arm, A-Living Smart City Services, said a PAG vehicle would offer HK$3 per share in cash to take the unit private, valuing the buyout at up to HK$2.88 billion.",
+      "published": "2026-12-19T03:00:13+00:00",
+      "source": "GN China",
+      "sources": [
+        "GN China"
+      ],
+      "source_count": 1,
+      "category": "china",
+      "category_zh": "中国",
+      "stars": 3,
+      "score": 12.6,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响：黄金 / A股 / 港股 / 人民币 及相关产业链。",
+      "assets": [
+        "黄金",
+        "A股",
+        "港股",
+        "人民币"
+      ]
+    },
+    {
+      "title": "Should You Buy AMD Stock After China Said the U.S. Is Willing to Export More Chips? - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWTRPdGJETDd0MENPNmwwVnFQN0ZtQXNleTJhX1JUNkJnLTR4SkZwWTN2eTdFeVRjYVZvSm5RNXpKOUlvbzBjSmxmNDR1aGQ2UUxwQVVYTzBTT05PdGROZ1M4YlR5YUpIcVJmUGJxcDZUbjd2ckg2bzY3QTd1eWFjX2RXU1p5UHgtMkM4aWtsOVcxWUVGaEZXMm1ZWWstUUR5aHFaQw?oc=5",
+      "summary": "Should You Buy AMD Stock After China Said the U.S. Is Willing to Export More Chips?&nbsp;&nbsp;Nasdaq",
+      "content": "",
+      "published": "2026-12-18T14:53:00+00:00",
+      "source": "GN China",
+      "sources": [
+        "GN China",
+        "GN AI"
+      ],
+      "source_count": 2,
+      "category": "china",
+      "category_zh": "中国",
+      "stars": 3,
+      "score": 12.6,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响：A股 / 港股 / 人民币 / 科技股 / 半导体 及相关产业链。",
+      "assets": [
+        "A股",
+        "港股",
+        "人民币",
+        "科技股",
+        "半导体"
+      ]
+    },
+    {
+      "title": "Stocks close higher for third day but Micron weighs on chip rally - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5",
+      "summary": "Stocks close higher for third day but Micron weighs on chip rally&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-19T00:26:16+00:00",
+      "source": "GN AI",
+      "sources": [
+        "GN AI",
+        "GN Markets"
+      ],
+      "source_count": 2,
+      "category": "markets",
+      "category_zh": "市场",
+      "stars": 3,
+      "score": 12.6,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响：科技股 / 半导体 及相关产业链。",
+      "assets": [
+        "科技股",
+        "半导体"
+      ]
+    },
+    {
+      "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDlLeE5pcXFvZ0NlbzB6NFBVVXhLRGlhTWs4Nl9VS0xKSHktdzgyS0pNRkNCb01ZVjJnT3Y3NTBDejdZemF2MERicy0tRXlUb1RwV1c1MmE2a1RsdXRNNGxBdXppenUwbjlhUWNVLXVpMS1ZaWpkMDJPaVFBekk3ZWF2UGZGNlBZazFhQVJYVlItZw?oc=5",
+      "summary": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown&nbsp;&nbsp;The Guardian<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S",
+      "content": "",
+      "published": "2026-12-18T21:42:00+00:00",
+      "source": "GN Top",
+      "sources": [
+        "GN Top"
+      ],
+      "source_count": 1,
+      "category": "ai_tech",
+      "category_zh": "AI/科技",
+      "stars": 3,
+      "score": 12.6,
+      "is_hypothetical": false,
+      "why_important": "科技与半导体龙头动向常带动整个板块情绪。",
+      "possible_impact": "可能影响：科技股 / 半导体 及相关产业链。",
+      "assets": [
+        "科技股",
+        "半导体"
+      ]
+    },
+    {
+      "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
+      "link": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
+      "summary": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced peopleA big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among the hardest hit.The National Weather Service issued 10 severe thunderstorm warnings and 11 tornado warnings across Florida on Monday, mainly affecting central and northern parts of the state, although three warnings were also i",
+      "content": "",
+      "published": "2026-12-18T11:17:06+00:00",
+      "source": "Guardian World",
+      "sources": [
+        "Guardian World"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 12.6,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响：A股 / 港股 / 人民币 及相关产业链。",
+      "assets": [
+        "A股",
+        "港股",
+        "人民币"
+      ]
+    },
+    {
+      "title": "EXCLUSIVE: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUjltc0VjNDBEQmpXdWJjMTFqTjNNci1OTGRROWJ4UDV1cGJmWjRkSmg2UHFaRGNiaDdPR01KVV91TFZZWEpQeW1TX3dTRWNYLVF5bC1tdE5tTS1ranN6UHNKc3Q0Z05FX3Q4RnFDbmx4eVc1dEpjaWFhTWxnbDhwNXM2X1lpSEJTelZxTFJZOGFlUFc1dE9sbDc0bXRiUFgxTm0tMWZXWkpzSVJPczE5R0N6MV9icGxKRXZ3QmJWd04?oc=5",
+      "summary": "EXCLUSIVE: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-19T00:21:18+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World"
+      ],
+      "source_count": 1,
+      "category": "ai_tech",
+      "category_zh": "AI/科技",
+      "stars": 3,
+      "score": 12.4,
+      "is_hypothetical": false,
+      "why_important": "科技与半导体龙头动向常带动整个板块情绪。",
+      "possible_impact": "可能影响：科技股 / 半导体 及相关产业链。",
+      "assets": [
+        "科技股",
+        "半导体"
+      ]
+    },
+    {
+      "title": "Facebook-owner Meta's legal challenge against UK media regulator fails - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSUtsX0djN09DRHV3UHNuX2ZJRXFhYkZOOFUxUjZySDRuQnl1eDBDY2cxWG04RC1pNnh6TFJ5bExlaHgzTmtucl9PSUtsbVBaREtqeVc2d0N4VVRrYWhQaTU3eDZwU2VtT21nSzR2WG9GdTRUV2pfNjhEcDVyWTNaSnZBUDFKX29YU3VRSHR1NVR2SHNmNS1NMTluRQ?oc=5",
+      "summary": "Facebook-owner Meta's legal challenge against UK media regulator fails&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-18T18:21:48+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World"
+      ],
+      "source_count": 1,
+      "category": "europe",
+      "category_zh": "欧洲",
+      "stars": 3,
+      "score": 12.4,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "UK PM Burnham wants consensus on new Senate after rare intervention by King - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV3l6ekwwQ3dfaXByd3g0R2NWOVdzQnhwYVR2aFJRak1RcE5HUmRYSmdmU0NwOEo4QjlJY2J4ZmFaLUY0bTFYVzZqZm5YUmE1ak5lWFVFcTFUdDR2SHNnRnhLU2czZjdhNGltQzJJZVpDWWJNdnc0WGMyTlpvbFUtdDBsRzQ3MzA4c0RWWmRHZExnbklJR182NDFkSk9yWlRHVmkwag?oc=5",
+      "summary": "UK PM Burnham wants consensus on new Senate after rare intervention by King&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-18T08:30:08+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World"
+      ],
+      "source_count": 1,
+      "category": "europe",
+      "category_zh": "欧洲",
+      "stars": 3,
+      "score": 12.4,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Ukraine's Zelenskiy says he'll keep pressing US for more support - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYjhDaEhuMkc5UjY0UXE3WGRJcEpid0VsaWZCTWpBRVhZTTBPeXJlWlRpM3FCeFRINGNtdVk0cmN1cFhnQnllbS1UT01GVlduWENtMkh6RnZLTDhUV1lRSDdLM0NYQ1gzYTdidEM2YS1sOTN2RWpISkJyblB0bnpSU3B1RnVDZW5PMWhBLWZYcGlLaEZvb0prcGZVSml0NWtoOXBr?oc=5",
+      "summary": "Ukraine's Zelenskiy says he'll keep pressing US for more support&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-18T17:08:04+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World"
+      ],
+      "source_count": 1,
+      "category": "europe",
+      "category_zh": "欧洲",
+      "stars": 3,
+      "score": 12.4,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Japan’s central bank raises its benchmark interest rate to around 1.5% - AP News",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbFVFUzh1aUJKaElVLTBPZkhVTTY2VjlqeGtlSmFuMTNvOTZqMGVXdUdiQjJtMm12c3dpSjdMR2Y4dnJ1bkpQUVp0TnpSM3owRFRFcENheVB6VWxsYlExblF1Z0NJYmt2ZDRVN2lkX2NPbXN2TldQbnl1LUdhZzlvVHE4a0VVT3pERzY0UWlHaw?oc=5",
+      "summary": "Japan’s central bank raises its benchmark interest rate to around 1.5%&nbsp;&nbsp;AP News",
+      "content": "",
+      "published": "2026-12-18T07:43:00+00:00",
+      "source": "AP World",
+      "sources": [
+        "AP World"
+      ],
+      "source_count": 1,
+      "category": "finance",
+      "category_zh": "全球金融",
+      "stars": 3,
+      "score": 12.4,
+      "is_hypothetical": false,
+      "why_important": "央行与利率相关信息会快速传导到全球资产定价。",
+      "possible_impact": "可能影响：美债 / 美元 / 美股 及相关产业链。",
+      "assets": [
+        "美债",
+        "美元",
+        "美股"
+      ]
+    },
+    {
+      "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+      "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+      "summary": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
+      "content": "Microsoft pushes up post-quantum cryptography deadline to 2027\nMicrosoft now wants its products and services to be protected against attacks on encryption algorithms from quantum computers by the end of 2027, rather than by 2029.\nThe National Security Agency said earlier this month that it was advising vendors to accelerate their timelines to adopt post-quantum cryptography after artificial intelligence labs disclosed discoveries that could threaten existing systems.\nMicrosoft is developing quantum computers, and it&#x27;s among the companies that backed the NSA&#x27;s guidance.\nFrom left, Andrew Ross Sorkin and Microsoft CEO Satya Nadella speak at the New York Times DealBook Summit in New York on Nov. 18, 2026.\nMicrosoft is pushing up its goal to secure products and services against encryption attacks to the end of 2027, as the rapid advancement of artificial intelligence models puts the foundations of online security at risk.\n\"As we advance the AI frontier, we must advance safety and security with equal urgency,\" Microsoft CEO Satya Nadella said in a Friday X post .\nIn 2025, Microsoft said it aimed to ensure Windows, Office and other products were quantum-safe enabled by 2033 . In June of this year, the company said it was accelerating the deadline to 2029.\nAnthropic and OpenAI have disclosed AI-enabled mathematics breakthroughs this year, and cyberattacks have become more frequent as attackers embrace AI to rapidly exploit new vulnerabilities.\nThe next frontier could be breaking foundational cryptographic systems.\n\"Our view is at least enough to know what&#x27;s possible and to know how we can defend against these and how we can switch to more secure codes,\" Anthropic CEO Dario Amodei told \"60 Minutes\" in an episode that aired on Sunday.\nHe said the lab reached out to the National Security Agency, which earlier this month urged vendors to speed up the transition to post-quantum cryptography. Amazon , Anthropic, Apple , Cloudflare , Google , Microsoft, OpenAI and Oracle issued a joint statement saying they supported the government guidance. Cryptocurrencies sold off as investors panicked.\nNYC Council passes delivery bill that targets Amazon&#x27;s package network\nMicron offers year-end reassurance on AI buildout. But skepticism remains\nNvidia is making AI cloud providers police their customers’ customers, documents show\nElon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide\nAnthropic announces new voice features, days after OpenAI’s buzzy Skydive launch\nIn a blog post on Friday, Mark Russinovich, technology chief for Microsoft&#x27;s Azure cloud, recommended that companies migrate workloads from on-premises data centers, quickly install software patches, make an inventory of protocols and algorithms in place and isolate vulnerable systems.\n\"The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced,\" Russinovich wrote. \"The process to accelerate our timeline is underway, and we will provide additional details on our plan and roadmap in late January 2027.\"\nThe world&#x27;s largest software maker has been working on post-quantum cryptography since 2014, and is among the companies developing quantum computers, which might be able to defeat encryption algorithms that underlie legacy identity and authentication systems.\nWhile classical computers work with bits in values of one or zero, quantum computers deal in qubits that can have values of one, zero or a combination of both. Scientists believe machines that adhere to quantum mechanics might carry out certain tasks much more quickly than today&#x27;s computers.\nWATCH: Google tells Android app developers to upgrade encryption\nGoogle tells Android app developers to upgrade encryption\nChoose CNBC as your preferred source on Google and never miss a moment from the most trusted name in business news.",
+      "published": "2026-12-18T19:58:58+00:00",
+      "source": "CNBC Top",
+      "sources": [
+        "CNBC Top"
+      ],
+      "source_count": 1,
+      "category": "ai_tech",
+      "category_zh": "AI/科技",
+      "stars": 3,
+      "score": 12.4,
+      "is_hypothetical": false,
+      "why_important": "科技与半导体龙头动向常带动整个板块情绪。",
+      "possible_impact": "可能影响：科技股 / 半导体 及相关产业链。",
+      "assets": [
+        "科技股",
+        "半导体"
+      ]
+    },
+    {
+      "title": "Libya faces import-financing squeeze after US suspends central bank transfers - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQjg5Z3dGWW5rVFhRRFB2SUtWU2dSb2tiNllWNms0bTZHbGVlYjQzXy1YWm5UUE0tT3A5UDJiNkEtMDlOclJZYUtxQUtWdzNpWHZaRWpWRmM1TUVFbm1hSjNSOVB5YmQ5ak0zVElBQXFzcGpKYlBfMWdXc0o4bzVFVldVWW1BRjNyRFpwdHRIYlEzTW9ZY2VSSjd0elV5b200STU1bzN6UURGaDJJTEdVaDdMMWdrc3pIbnJFcWhndEtuTGpQ?oc=5",
+      "summary": "Libya faces import-financing squeeze after US suspends central bank transfers&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-18T15:06:36+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World",
+        "Al Jazeera"
+      ],
+      "source_count": 2,
+      "category": "finance",
+      "category_zh": "全球金融",
+      "stars": 3,
+      "score": 12.4,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    }
+  ]
+}
