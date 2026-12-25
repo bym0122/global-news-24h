@@ -1,20 +1,111 @@
 {
-  "generated_at": "2026-12-25T13:12:08.768035+00:00",
+  "generated_at": "2026-12-25T19:35:56.912509+00:00",
   "window_hours": 24,
   "count": 60,
-  "window_start": "2026-12-24T13:11:41.560239+00:00",
-  "window_end": "2026-12-25T13:16:41.560239+00:00",
+  "window_start": "2026-12-24T19:35:32.546885+00:00",
+  "window_end": "2026-12-25T19:40:32.546885+00:00",
   "publication_time_rule": "published only; updated is never used; missing published is discarded",
   "items": [
     {
-      "title": "Russia and Ukraine swap accusations over Christmas ceasefire - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5",
-      "summary": "Russia and Ukraine swap accusations over Christmas ceasefire&nbsp;&nbsp;Reuters",
+      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
+      "summary": "Ukraine and Russia trade blame over violations as Christmas truce begins&nbsp;&nbsp;Reuters",
       "content": "",
-      "published": "2026-12-25T11:16:01+00:00",
+      "published": "2026-12-25T08:39:43+00:00",
       "source": "Reuters World",
       "sources": [
         "Reuters World",
+        "AP World",
+        "BBC World",
+        "GN Geopolitics",
+        "Guardian World",
+        "Al Jazeera"
+      ],
+      "source_count": 6,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 4,
+      "score": 16.4,
+      "is_hypothetical": false,
+      "why_important": "被 6 家主流媒体同时报道，且命中高影响关键词，属当日核心事件。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Israel says soldier was likely killed by its strikes early in Gaza war, and other Mideast news - AP News",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y?oc=5",
+      "summary": "Israel says soldier was likely killed by its strikes early in Gaza war, and other Mideast news&nbsp;&nbsp;AP News",
+      "content": "",
+      "published": "2026-12-25T16:30:00+00:00",
+      "source": "AP World",
+      "sources": [
+        "AP World",
+        "Al Jazeera"
+      ],
+      "source_count": 2,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 4,
+      "score": 16.3,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Finnish president says downed object was likely a Russian cruise missile - AP News",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnUtVWFuX0NueGllZlluVmNpZ1VoZ19uQkVYVXBSMnRYSnNRTVVEajJOU3dqV2NTVUw3SVVfUWFOQWNtbk9RVHBTTUJkSXNIMG5CR3lKNzE0THltaFpSdElyQVU2d24xUjFBYVFMaTlLckY0Zk15UWxaUTVJaG4wbzFFbFhVaWdDRG9BYzNfOWxVMFI1TmVzUVVmNA?oc=5",
+      "summary": "Finnish president says downed object was likely a Russian cruise missile&nbsp;&nbsp;AP News",
+      "content": "",
+      "published": "2026-12-25T15:15:00+00:00",
+      "source": "AP World",
+      "sources": [
+        "AP World",
+        "GN Geopolitics",
+        "GN Top",
+        "Al Jazeera"
+      ],
+      "source_count": 4,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 4,
+      "score": 16.1,
+      "is_hypothetical": false,
+      "why_important": "被 4 家主流媒体同时报道，且命中高影响关键词，属当日核心事件。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTGJqcFpuQnhPa2dTS0VlZ0ZrZDNYU21RZTZaaXRKQVNIN0h5Ulpnbmw0MEtuWEdoZnpSd3NJczI5dnRmU2VsN0xzVTk0WV8xRDVpS09GWXhjTnZ4elZoclJpYmJiS2RIVnZsbFl2WWdXVE5QVkRzejZfSWotWkV0R0J3dms1Z1ZCQUYyQWRKQ2MzbXJCankxc0dOY0RzSjdMZXJqNkg4VQ?oc=5",
+      "summary": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-25T17:35:44+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World",
+        "BBC World",
+        "GN Geopolitics",
+        "GN Top"
+      ],
+      "source_count": 4,
+      "category": "europe",
+      "category_zh": "欧洲",
+      "stars": 4,
+      "score": 16.0,
+      "is_hypothetical": false,
+      "why_important": "被 4 家主流媒体同时报道，且命中高影响关键词，属当日核心事件。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message - AP News",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdk5VX2hHM2l0dGU0Qmk0RVdvZ29IczFlVUJUNTFuajJzdzdZOXNBak1uemJ2MDB3bzVvX0xtN0p0SU9peDV6UUV6dDNaQkxtTzE1akZwdW1UR253N3dFOWVJc2NzanVvU0ZCc2gtSks2b2tBZ2FOdVRwOFVmUktidFNzZ01uck5Wd0NjWExCLXRsMWc?oc=5",
+      "summary": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message&nbsp;&nbsp;AP News",
+      "content": "",
+      "published": "2026-12-25T14:40:00+00:00",
+      "source": "AP World",
+      "sources": [
         "AP World",
         "BBC World",
         "GN Geopolitics",
@@ -23,65 +114,39 @@
         "NPR World",
         "Al Jazeera"
       ],
-      "source_count": 8,
+      "source_count": 7,
       "category": "geopolitics",
       "category_zh": "地缘政治",
-      "stars": 4,
-      "score": 17.9,
+      "stars": 3,
+      "score": 15.9,
       "is_hypothetical": false,
-      "why_important": "被 8 家主流媒体同时报道，且命中高影响关键词，属当日核心事件。",
+      "why_important": "多源确认（7 家），可信度较高，值得纳入观察。",
       "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
       "assets": []
     },
     {
-      "title": "Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdS1xZm43bE5VMHpsRzRkSmFvc21faHBOdjFCdDJPUzFUUXlwY2RsTU5Va0hWcm4wTE1lY3Vqck9xMXFZUmlRZGw4d2RYZlFkeEtpWUN2TnAxNTNmT1U0bm0yNGRVeDdGY01WNDkwMlpVOW5pX3VRLWl5XzBNd1lIbFN5d3RpazU1aFBlYV9kc201UVp3VVA0WENSUDlrN3d3cWpuRFlTVzNBYllJRlFXRjUzWkJvd3RYMFFleGFrTGNzRlhB?oc=5",
-      "summary": "Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite&nbsp;&nbsp;Reuters",
-      "content": "",
-      "published": "2026-12-25T08:41:43+00:00",
-      "source": "Reuters World",
+      "title": "How is Iran exporting oil despite the US naval blockade? - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSkdBOTA4UldqeUxpQUJYWDNpeFFld1pySlFIeTVTcUVhdF9HZWpVc0UwNTFxcThGZFFfc3hoMHp1YkFjeV9nODhTY3NRLV8tN3BTQUJpZE9NSkJwS0RPWjVYaGFOeXhQbkJ1UDNmcEZnR0Z5VDdDanVMdEdzTkpVSXlGNl91Rm9aVmFKTFp4MThRc2NmS3ZVdlk1ejZqd9IBowFBVV95cUxOVHBoOWdLNU11ODlQNW1Oc3lfZjFKOEd0c2dfQnBBdlVpbTY2aUFUai15Y0NEUkE4S3RBQ1U5Y3FrTXdpUC1KSW84VXpRLUtiUnBwbHBCTVM3V2hpanNUcVdjYllqUkkyblIzZ1NOUjRFd0tzYThpdGZpU0xVbEFJS2xfc0U1XzB4cU5Kc2Z4cDBhSV82dTlJVnVXTmpudmEzSlFN?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPSkdBOTA4UldqeUxpQUJYWDNpeFFld1pySlFIeTVTcUVhdF9HZWpVc0UwNTFxcThGZFFfc3hoMHp1YkFjeV9nODhTY3NRLV8tN3BTQUJpZE9NSkJwS0RPWjVYaGFOeXhQbkJ1UDNmcEZnR0Z5VDdDanVMdEdzTkpVSXlGNl91Rm9aVmFKTFp4MThRc2NmS3ZVdlk1ejZqd9IBowFBVV95cUxOVHBoOWdLNU11ODlQNW1Oc3lfZjFKOEd0c2dfQnBBdlVpbTY2aUFUai15Y0NEUkE4S3RBQ1U5Y3FrTXdpUC1KSW84VXpRLUtiUnBwbHBCTVM3V2hpanNUcVdjYllqUkkyblIzZ1NOUjRFd0tzYThpdGZpU0xVbEFJS2xfc0U1XzB4cU5Kc2Z4cDBhSV82dTlJVnVXTmpudmEzSlFN?oc=5\" target=",
+      "content": "Share How is Iran exporting oil despite the US naval blockade? on social media\nAn oil products tanker is anchored in the Strait of Hormuz off the coast of Bandar Abbas, Iran, on August 10, 2026 [File: Ali Saeedi/Getty Images]\nData from international organisations that monitor energy markets back up the United States’ claim that Iran has effectively halted exports of crude oil by sea.\nWashington says its naval blockade of Iran is working and that economic pressure will eventually force the Iranian government to agree to US demands after almost 10 months of war.\nlist of 3 items list 1 of 3 Iraq’s prime minister says army to be deployed across country\nlist 2 of 3 Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel\nlist 3 of 3 In call with Macron, Iranian president rejects cyberattack accusations\nBut Iranian officials and experts say that oil exports are continuing as the country’s government works to develop alternative routes and expand domestic refining capacity.\nSpeaking at a parliamentary session on December 20, Iranian President Masoud Pezeshkian said his country was developing alternative routes to keep exporting oil even if the blockade remained in place.\nBut the gap between international tracking estimates and Iranian statements raises questions about what Tehran can still sell, which routes it is using and how much of its lost crude oil revenue it can recover.\nOn December 10, the International Monetary Fund said Iran’s seaborne crude exports fell from between 1.7 million and 1.8 million barrels per day (bpd) before the war to between 200,000 and 300,000bpd from May to August, before effectively coming to a halt.\nThat is in line with a report published on December 11 by energy data firm Kpler, which said there was no evidence that Iranian seaborne crude exports had resumed and that Iran was expected to receive payment for its last shipments in December.\nBut Iranian experts say that the country continues to export oil, gas and petrochemical products, likely using routes that bypass the Strait of Hormuz .\nIranian economist Mohammad Eslami did not provide current export volumes to Al Jazeera, but said he expects Iranian oil sales to reach one million bpd in the medium term if current sales methods remain in use.\nErfaneh Tajiki, an oil and gas expert, told Al Jazeera that Iranian exports were continuing through unofficial channels. She declined to provide exact figures, saying the priority was to meet domestic demand and secure strategic reserves before exporting any surplus.\nRecent Kpler data show that some Iranian petroleum shipments are still moving despite the blockade, but do not establish that large-scale crude exports have resumed.\nIn a December 22 interview with Rudaw, Homayoun Falakshahi, Kpler’s head of crude oil analysis, said the company had tracked about 37 ship-to-ship transfers of petroleum products in the Gulf of Oman since mid-July, involving roughly 11 million barrels.\nHe said the shipments consisted mainly of fuel oil, liquefied petroleum gas and naphtha, but that it was difficult to determine how much Iran had actually managed to export and sell.\nIn November, Kpler tracked ship-to-ship transfers of crude oil and fuel oil in the Gulf, but did not verify that the crude cargoes crossed the US blockade and reached buyers.\nAsked about the alternative routes mentioned by Pezeshkian, Eslami said the infrastructure was already in use and that Iran was developing new ways to deal with the blockade, without giving details.\nIran has other export options outside the Gulf. Energy expert Hamidreza Shokouhi said Iran could use the Caspian Sea for oil trade with Russia and could also export across its land borders.\nBut Shokouhi told Al Jazeera that replacing traditional maritime crude export routes with those alternatives would be economically and logistically unworkable, particularly because most Iranian oilfields are in the south of the country, far from these alternative routes.\nThat is in line with Kpler’s estimates, which indicate that oil exports by truck consist mainly of refined products and that logistical constraints and high transport costs limit how much crude can be exported by land.\nCan refined products make up for the decline in crude exports?\nOil can be exported in its unprocessed crude form, which typically happens via large tankers or through cross-border pipelines. But it can also be refined into different products, such as petrol or diesel, which can still make economic sense to export in smaller cargoes.\nThe Iranian government is therefore moving to expand domestic refining capacity and turn a larger share of its crude production into petroleum products it can sell.\nAccording to Mohammad Sadegh Azimifar, managing director of the National Iranian Oil Refining and Distribution Company, Iran had 10 major refineries as of August 2025, with a combined capacity to process about 2.4 million bpd of crude oil and gas condensates.\nThat placed Iran second in the Middle East, behind Saudi Arabia, for refining capacity at the end of 2025.\nOn December 20, Iranian Oil Minister Hamid Bovard said capacity at existing refineries had increased by 200,000bpd. The government aims to bring that increase to 500,000bpd within six months. It also has a plan to add one million bpd of oil-processing capacity within 18 months.\nEslami, the Iranian economist, said the war and blockade had accelerated existing plans to reduce the government’s reliance on crude oil sales for revenue.\nBut Shokouhi stressed that the strategy’s success would depend on securing investment to upgrade refineries and finding safe routes to export their products. Expanding refining capacity alone, he said, would leave the export problem unresolved.\nIran faces challenges both in getting its oil shipments to foreign markets and in collecting payment in foreign currencies under financial and banking sanctions.\nEslami explained that Iran sells oil, gas and petrochemical products for cash and uses the foreign currency it receives to pay for imports. But Tajiki said sanctions increase the cost of transferring the proceeds of those sales.\nShokouhi explained that while sanctions had always led to some difficulties in collecting payment, Iran was still able to export. Now, with the war and the naval blockade, that has become more difficult.\nHe warned that a prolonged blockade would make it harder for Iran to fund repairs and upgrades to its oil industry, weakening its economy.",
+      "published": "2026-12-25T18:24:49+00:00",
+      "source": "GN Geopolitics",
       "sources": [
-        "Reuters World",
-        "BBC World",
-        "GN Geopolitics"
+        "GN Geopolitics",
+        "GN Energy",
+        "Al Jazeera"
       ],
       "source_count": 3,
       "category": "europe",
       "category_zh": "欧洲",
-      "stars": 4,
-      "score": 16.3,
-      "is_hypothetical": false,
-      "why_important": "被 3 家主流媒体同时报道，且命中高影响关键词，属当日核心事件。",
-      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
-      "assets": []
-    },
-    {
-      "title": "US, China extend trade truce but Trump says he'll let controls on computer chip exports become law - AP News",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
-      "summary": "US, China extend trade truce but Trump says he'll let controls on computer chip exports become law&nbsp;&nbsp;AP News",
-      "content": "",
-      "published": "2026-12-24T19:02:00+00:00",
-      "source": "AP World",
-      "sources": [
-        "AP World",
-        "BBC World",
-        "BBC Business",
-        "GN AI"
-      ],
-      "source_count": 4,
-      "category": "china",
-      "category_zh": "中国",
       "stars": 3,
-      "score": 15.5,
+      "score": 15.7,
       "is_hypothetical": false,
-      "why_important": "多源确认（4 家），可信度较高，值得纳入观察。",
-      "possible_impact": "可能影响：A股 / 港股 / 人民币 / 科技股 / 半导体 及相关产业链。",
+      "why_important": "多源确认（3 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响：原油 / 能源股 及相关产业链。",
       "assets": [
-        "A股",
-        "港股",
-        "人民币",
-        "科技股",
-        "半导体"
+        "原油",
+        "能源股"
       ]
     },
     {
@@ -101,6 +166,55 @@
       "score": 15.5,
       "is_hypothetical": false,
       "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Trump to sign sweeping AI chip and tool export bill despite economic warnings — calls it unnecessary as China threatens ‘resolute countermeasures’ - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPbTRlaURtdlJKQTR1bkVHWWphT1pyYlhGckctb2lVVG1wWGdPZkN6MHRhSFlNU0VUdnRTSWp2cDBiN1VOVVhVMzNOSGp6dWlHM1gzdTc4bGZJRlJQYU5QT1d1NG5TekJIV0dyZjlQTE5CZW9TbzR5am5GbHhtb3VsQ0ltaW9yd3laTDNlNmgwcUxqWXgtcFRlaUVmQUdXLTRXVWc5Q3JSRVlqUmFrUk1pOVo5dm5kQnRtSTNjblRHbUFvOGNUM0JlWUtqdnZJaVl0SlNDb3E5dEV5QU9kLWhES29uWVFtcWEtcG92bFdQNC1aN1JfOGh6Ql9tZkpfamRJemtJUGJieVRYVnlGOTUwQy1leE9vdFNIWU1RQw?oc=5",
+      "summary": "{alert('Link copied')}).catch(err => {console.error('Failed to copy: ', err)})\" data-platform=\"copy_link\" data-action=\"\" class=\"font-ui-heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transition-colors no-underline block cursor-pointer border-0 bg-transparent w-full text-left normal-case\" aria-label=\"Copy link\" role=\"menuitem\" data-analytics-id=\"article-social\" analytics-label=\"utility-",
+      "content": "{alert('Link copied')}).catch(err => {console.error('Failed to copy: ', err)})\" data-platform=\"copy_link\" data-action=\"\" class=\"font-ui-heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transition-colors no-underline block cursor-pointer border-0 bg-transparent w-full text-left normal-case\" aria-label=\"Copy link\" role=\"menuitem\" data-analytics-id=\"article-social\" analytics-label=\"utility-bar-social-share-copy-link\" analytics-name=\"utility-bar-secondary\" data-mrf-recirculation=\"article-social\">\nCongress just passed a sweeping bill that would impose tighter export controls on AI chips , chipmaking tools, AI technology, and more. According to NBC News , President Donald Trump criticized the bill, saying that it would hurt the economy, especially as the administration has been pushing hard to bring advanced chip manufacturing back to U.S. shores. Nevertheless, the president said that he would still sign the bill into law, despite China’s warning .\n“We want to sell all over the world, the chips,” Trump said in a Christmas Eve interview. “But these are chips that are more standard, also very good, very high quality, but more standard. And those we sell, and that’s what the bill says.” He added, “I’ll be reading it shortly before Christmas,” and that “a lot of the details are up to the president.”\nChipmaking tool manufacturer ASML and the Dutch government raised concerns about the bill a couple of weeks before Congress passed it, warning of “unintended consequences” and vowing to do “whatever it takes” to kill the bill. The EU also condemned the bill shortly after it passed, saying that it’s concerned about the extraterritorial application of U.S. export controls. Still, the European Commission said that it hopes that the U.S. and EU could work together before parts of the legislation enter into force, with its president, Ursula von der Leyen, saying that both sides are interested in protecting sensitive technologies and maintaining fair competition.\nHowever, it appears that Trump is more concerned about Washington’s relationship with Beijing than Brussels. “We’re doing very well with China,” the president told NBC News . “Our relationship with President Xi is great; and I don’t think it’s necessary, but I won’t veto it. We can live with it.”\nChina, meanwhile, warned that it would retaliate if Trump signs the bill into law, posting on social media, “The chip legislation passed by the U.S. lawmakers is a serious departure from the common understanding between the two Presidents and the arrangement agreed at the China-U.S. economic and trade consultations.” It also added, “The legislation is detrimental to bilateral ties,” and that it will “respond with resolute countermeasures.” Despite that, the president emphasized his relationship with Xi and was quoted as saying that “the Chinese understand what is happening.”\nDownload the Tom's Hardware app for up-to-the-minute updates on iOS and Android . Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.\nStay On the Cutting Edge: Get the Tom's Hardware Newsletter\nGet Tom's Hardware's best news and in-depth reviews, straight to your inbox.\nContact me with news and offers from other Future brands\nReceive email from us on behalf of our trusted partners or sponsors\nJowi Morales is a tech enthusiast with years of experience working in the industry. He’s been writing with several tech publications since 2021, where he’s been interested in tech hardware and consumer electronics.\nthese companies are just goign to need to learn: \"if they want to restrict us too much we'll restrict from you\"\nChips are in demand world wide. move business form US to other places.\nSee how long it takes before corpo turns on gov and forces the restrictions to be removed.",
+      "published": "2026-12-25T12:37:27+00:00",
+      "source": "GN China",
+      "sources": [
+        "GN China",
+        "GN AI",
+        "Al Jazeera"
+      ],
+      "source_count": 3,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 15.3,
+      "is_hypothetical": false,
+      "why_important": "多源确认（3 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响：A股 / 港股 / 人民币 / 科技股 / 半导体 及相关产业链。",
+      "assets": [
+        "A股",
+        "港股",
+        "人民币",
+        "科技股",
+        "半导体"
+      ]
+    },
+    {
+      "title": "US military says no major long-range attacks reported during Ukraine ceasefire - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5",
+      "summary": "US military says no major long-range attacks reported during Ukraine ceasefire&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-25T17:15:02+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World",
+        "GN Geopolitics"
+      ],
+      "source_count": 2,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 15.1,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
       "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
       "assets": []
     },
@@ -133,6 +247,47 @@
       ]
     },
     {
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+      "content": "Figure caption, Why talk of US military action against Cuba is growing\nBy Brandon Drenon, Daniel Bush, BBC Verify and BBC Monitoring\nUS President Donald Trump has repeatedly suggested the possibility of military action to topple the communist government of Cuba, a country that his administration portrays as a national security threat to the United States.\nWashington&#x27;s \"maximum pressure\" campaign against its Caribbean neighbour, including an oil blockade imposed in January, has plunged the island nation&#x27;s economy further into crisis.\nOn 22 December, Trump told Politico there was no \"immediate situation\" that would require military action in the country but suggested plans could change.\nTwo days later, he told NBC News that he would review whether there was a need for action and decide \"over the next couple of weeks\".\nSpeculation over what other steps the US might take has intensified, particularly following reports in late December that the US military was conducting a series of training exercises near Cuban waters.\nTrump&#x27;s repeated threats have drawn renewed attention, particularly after his administration seized Venezuelan President NicolÃ¡s Maduro from inside his compound in Caracas in January.\nHere&#x27;s a look at what is driving the escalating tensions between the two neighbours.\nFigure caption, &#x27;Everybody recognizes it&#x27;s time for a change&#x27; - Top Pentagon official on Cuba\nThe Trump administration accuses Cuba of posing a national security threat to the US.\nIn an executive order in January, Trump alleged that Havana was supporting hostile governments, including Russia and Iran, and sharing defence and intelligence capabilities with China.\nSince then, Trump has repeatedly threatened the island nation, leaving open the possibility of military action.\n\"They have no money,\" Trump said in February. \"They have no anything right now, but they&#x27;re talking with us, and maybe we&#x27;ll have a friendly takeover of Cuba.\"\nA month later, the president suggested \"it may not be a friendly takeover\".\nThe rhetoric has since hardened, alongside the imposition of further US sanctions.\nOn 18 December, he said \"something very dramatic and positive\" could happen in Cuba within the next two years.\n\"I don&#x27;t want to be talking about toppling a regime or anybody else right now, but there are some that are going to topple. They&#x27;re not going to have a choice but to topple,\" he said.\nIn his remarks to Politico , external , Trump said that for now, US engagement with Cuba is solely \"diplomatic\".\n\"We have to see whether or not they have weapons,\" he said. \"Some people are saying they do, some people are saying they don&#x27;t. If they have weapons of any kind, we&#x27;d probably do something, but we&#x27;ll have to see that. We don&#x27;t know that for a fact yet ... but we&#x27;ll figure it out.\"\nSecretary of State Marco Rubio, who is of Cuban descent, has also pushed for political change, accusing Havana of corruption.\n\"It&#x27;s a failed state, and it has to change,\" Rubio told Fox News. \"Our hope is that they&#x27;ll do it now. We&#x27;re going to do everything we can to accelerate that.\"\nWhether the US could pursue an operation targeting Cuba&#x27;s leadership, as it did in Venezuela, where it seized President Maduro and his wife, remains to be seen.\n\"Cuba is next,\" Trump teased during a speech in Miami in March, after touting the US&#x27;s military action in Venezuela and Iran.\nTop Democrat says a US invasion of Cuba would be an &#x27;invitation to disaster&#x27;\nFigure caption, Senator Jack Reed: US attack on Cuba would be \"invitation to disaster\"\nWashington has enforced an oil blockade against Cuba since January, threatening tariffs on countries that supply the island with fuel.\nIt has also imposed additional sanctions on Cuban officials and businesses linked to the government.\nBeyond economic pressure, there are growing concerns about possible US military action.\nBBC Verify has found no obvious build-up of US ships or aircraft on publicly available tracking sites.\nBut a US Southern Command spokesperson told the BBC in late December that US forces were conducting training exercises near Cuban waters.\nThe training included exercises to strengthen the military&#x27;s ability to \"operate across a range of maritime and amphibious operations\", the spokesperson said.\nThe scale and duration of these exercises was not immediately clear.\nThe New York Times , external and CNN both reported, citing sources, that military planning was under way for a potential US operation, with CNN reporting the use of special operations forces , external being considered.\nUS media are also reporting that US Marines were being sent to the country&#x27;s base at Guantanamo Bay for training exercises.\nIn recent months, several US Navy and Coast Guard vessels have rotated through the region. Washington has also maintained a permanent military base at Cuba&#x27;s Guantanamo Bay since 1903.\nAlso, in May the Department of Justice charged RaÃºl Castro, Cuba&#x27;s former president and brother of longtime leader Fidel Castro, with murder for his alleged role in a 1996 attack on two humanitarian planes.\nThe indictment was widely viewed as potentially laying the groundwork for a law enforcement operation to arrest Castro. The US took a similar approach ahead of the raid in which Maduro was seized in January.\nImage caption, Cuba&#x27;s President Miguel DÃ­az-Canel says US is trying to suffocate its economy\nCuba&#x27;s government and state media have accused the US of waging a \"psychological war\" against the island, pointing to persistent US media reports announcing Washington&#x27;s plans for some kind of military action.\nPresident Miguel DÃ­az-Canel has promised to meet any potential attack with fierce resistance, saying that any invader would face \"hell on earth\".\nCuba&#x27;s Revolutionary Armed Forces Ministry (Minfar) also struck a defiant note, posting on X a quote attributed to DÃ­az-Canel , external in which he said that \"if what they are seeking is to intimidate us as a people or to make the leadership of the Revolution weaken in their resolve, then they should accept that they have not achieved this, nor will they\". The post was illustrated with a photo of Cuban militia troops firing AK automatic rifles.\nCuban leaders have also been emphasising their own military defence plans and preparations, based on the Cuban Revolution&#x27;s war-of-all-the-people concept, which foresees a guerrilla-war response to an external invasion.\nA 13 December analysis published by website Razones de Cuba, which is believed to be closely affiliated to the Cuban security services, acknowledged that the US armed forces had \"indisputable\" military superiority over their Cuban counterparts. But the outlet argued that the \"material superiority\" of the US would not necessarily be equivalent to \"victory\" and it predicted a \"military, political and global cost\" if Washington decided to attack Cuba.\n\"The US air and naval superiority would destroy the Cuban navy and air force in hours. This is not in discussion. The problem is not winning the initial battle, but winning the following peace,\" Razones de Cuba said. It added that, faced with Cuban war-of-all-the-people guerrilla resistance, \"the US army would have to confront a massive and diffuse insurgency in every city and every field\".\nRazones de Cuba argued that the Trump administration would have \"more to lose than to gain\" in launching an attack on Cuba.\nCuba&#x27;s ambassador to the UN, Ernesto SoberÃ³n GuzmÃ¡n, told CBS News on 24 December that he did not believe the US would intervene in Cuba soon.\n\"I really doubt it seems so,\" he said. \"We are here, and we are planning to be here for a long, long time.\"\nHe added that the US government should understand that \"Cuba is an independent country and sovereign country, and they don&#x27;t have the right to tell us what we have to do\".\nGuzmÃ¡n told Fox News on 20 December that Cubans are \"ready, all of us, to defend our sovereignty, our independence and the territorial integrity of our homeland\".\nCubans&#x27; mental health at breaking point as US blockade bites\nAny US military action in Cuba carries significant political risks for Trump as he enters the final two years of his presidency.\nTrump began his second term promising no new wars. Yet in 2026 alone, he launched a raid to seize Venezuela&#x27;s NicolÃ¡s Maduro and started a war with Iran that has no end in sight - costing Republicans dearly in the midterm elections.\nAn intervention in Cuba, even a limited one, could deepen division within Trump&#x27;s Maga base. It could also spark an outcry from Democrats if the president intervenes in Cuba without seeking congressional authorisation.\nThe backlash could grow if a regime change operation in Cuba leads to a prolonged conflict. Experts warn that a swift, Venezuela-style raid would be far harder to execute in Cuba, and could trigger a humanitarian crisis.\nThe island is already grappling with crippling US sanctions, economic collapse and widespread power outages.\nWashington could also face challenges in replacing Cuba&#x27;s existing regime with new, democratic leadership after nearly 70 years of Communist rule. There is no clear successor who could step in and deliver the political and economic reforms the US is seeking.\nTop Democrat says a US invasion of Cuba would be an &#x27;invitation to disaster&#x27;",
+      "published": "2026-12-25T14:55:53+00:00",
+      "source": "BBC World",
+      "sources": [
+        "BBC World",
+        "CNBC Top"
+      ],
+      "source_count": 2,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 14.7,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Displaced Ukrainian war widow brings Christmas tree to Kyiv memorial for her husband - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUy1VTHh5eXRfOEpxVHRDTXYtYkVadXhrSFVPRnF5Vy00c0FKSlpfeXQ4VThWZnI4VHJIdmZnNzdzNk8wQUNHUVp6MVc3Tm1NeFNzTzQwRFg4SlJ1ZE91UnU0WG44cl81QU5BZUJES0xYS2xRNjV1X3FvRnhkWnRCVjBXZmt5RGdldDZheHlvMTViTWptZXhSdHc4M3g4a0p6dTBRd0ROXzIyNmdOR09ONU5manFvcUVha0JZ?oc=5",
+      "summary": "Displaced Ukrainian war widow brings Christmas tree to Kyiv memorial for her husband&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-24T21:20:04+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World"
+      ],
+      "source_count": 1,
+      "category": "europe",
+      "category_zh": "欧洲",
+      "stars": 3,
+      "score": 14.4,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
       "title": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight - AP News",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV1BLM09sNGI0NHVQaktWMGFlMXpjM1FWQnNZeDZud0tkZFZEWnh2WGlMR1piY0tEcVAwN0tpcUk5X0JjbjZJbHkzdUhPSHJsTmNNdTVSNndTOHlyYVpfajJ2VUJHODIyZmpsQk9jTUFPRkI1dF9nRWd5Y0xQbllsdkhqUkhhMHo4RWJ5RGNYQ19CdThWT2lLamdPMFE?oc=5",
       "summary": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight&nbsp;&nbsp;AP News",
@@ -163,7 +318,7 @@
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWWhQMXdMV2pZTC16SWFhODAyY3dGeXQ3bEVIM0tlR1JGSF8zNmt5NU5vYUxmZ2ZNS0J2SV9CWmJUaVcyeEZEVHVucFpFZVV1TTRsQzM1eWljVUljT084YlpJU1hBaDJsUXNyNF9yRmsydWZSY2d1bDFfcXpwdGVsT3JTak9RZzRpWGdLdnpWdDVlcW9zQmlsR2JHTWNrY01FR2lCdURhQjVPdU1qV1JuMA?oc=5",
       "summary": "Iran says 2 oil tankers exploded after hitting naval mines near Hormuz&nbsp;&nbsp;Anadolu Ajansı",
       "content": "",
-      "published": "2026-12-25T08:43:11+00:00",
+      "published": "2026-12-25T08:42:21+00:00",
       "source": "GN Energy",
       "sources": [
         "GN Energy"
@@ -183,74 +338,85 @@
       ]
     },
     {
-      "title": "Trump says he will sign a bill curbing China’s access to advanced US computing chips - AP News",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPek9vODFCTnNNb2FWZndmMFdiVGVpUm53R084UmxVenREaXNLZlQ3TDF4ODlIOVVhck5UNU95c2dRWUdNcmNNYTZLclU2aGxKSEtCVmhwczJoSDVjUENpekRwLXY3SWtRenRmbUcxSVpOWDRoSnFhQjJiYTFzVEFhdlY3ZnkzVzNnUVpXMUxKdWxOUnVyRUtTVnhQVHVIZw?oc=5",
-      "summary": "Trump says he will sign a bill curbing China’s access to advanced US computing chips&nbsp;&nbsp;AP News",
+      "title": "Cubans find little to celebrate this holiday season as hardships mount with sanctions and blockade - AP News",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSDdJRV93VUh6NExzNzJwYUppTUVSbEEyak1KYWM0OXRIQUJxWnVJUmxub2hRT0V5WHA1OFc4dU0zdWNoSnpzUzhMSDViQ214MVhTUDhONkY2YXhnOHlRS0FXaXdGQ2lULUF2dFZPeWticDRNa2VMS1NhLXhXQU1oNXpocWJrVC0xSUt3N3dTZDQ1ZVdZeDg4dw?oc=5",
+      "summary": "Cubans find little to celebrate this holiday season as hardships mount with sanctions and blockade&nbsp;&nbsp;AP News",
       "content": "",
-      "published": "2026-12-25T08:08:00+00:00",
+      "published": "2026-12-24T21:36:00+00:00",
       "source": "AP World",
       "sources": [
-        "AP World",
-        "GN China",
-        "GN AI",
-        "NPR World"
+        "AP World"
       ],
-      "source_count": 4,
+      "source_count": 1,
       "category": "geopolitics",
       "category_zh": "地缘政治",
       "stars": 3,
-      "score": 14.3,
+      "score": 14.2,
       "is_hypothetical": false,
-      "why_important": "多源确认（4 家），可信度较高，值得纳入观察。",
-      "possible_impact": "可能影响：A股 / 港股 / 人民币 / 科技股 / 半导体 及相关产业链。",
-      "assets": [
-        "A股",
-        "港股",
-        "人民币",
-        "科技股",
-        "半导体"
-      ]
-    },
-    {
-      "title": "Trump faces latest deadline in Canada trade war - Politico",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcGF3Q25lclB1aE1FYy1pcTZDMVJnaGQ0ckpZMFBnNUdzd0xRZ0c4UTFBVGhZanFtU2k0ei1MaEp2VnZWcTR1VURwYlNKQTR6RjZDWWlKWWU2VVM5OVo5bVdfY2RhTlRaUHpGNzRwdHZ4LWRHOE9EOHNKOW5mTk8tVlZnblRad2xjR25XUUstSENxZ2YzbnhfUEc4TTlkdw?oc=5",
-      "summary": "Trump faces latest deadline in Canada trade war&nbsp;&nbsp;Politico",
-      "content": "",
-      "published": "2026-12-25T12:00:00+00:00",
-      "source": "GN Geopolitics",
-      "sources": [
-        "GN Geopolitics",
-        "GN AI",
-        "GN Top"
-      ],
-      "source_count": 3,
-      "category": "geopolitics",
-      "category_zh": "地缘政治",
-      "stars": 3,
-      "score": 14.1,
-      "is_hypothetical": false,
-      "why_important": "多源确认（3 家），可信度较高，值得纳入观察。",
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
       "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
       "assets": []
     },
     {
-      "title": "Trump to sign sweeping AI chip and tool export bill despite economic warnings — calls it unnecessary as China threatens ‘resolute countermeasures’ - Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPbTRlaURtdlJKQTR1bkVHWWphT1pyYlhGckctb2lVVG1wWGdPZkN6MHRhSFlNU0VUdnRTSWp2cDBiN1VOVVhVMzNOSGp6dWlHM1gzdTc4bGZJRlJQYU5QT1d1NG5TekJIV0dyZjlQTE5CZW9TbzR5am5GbHhtb3VsQ0ltaW9yd3laTDNlNmgwcUxqWXgtcFRlaUVmQUdXLTRXVWc5Q3JSRVlqUmFrUk1pOVo5dm5kQnRtSTNjblRHbUFvOGNUM0JlWUtqdnZJaVl0SlNDb3E5dEV5QU9kLWhES29uWVFtcWEtcG92bFdQNC1aN1JfOGh6Ql9tZkpfamRJemtJUGJieVRYVnlGOTUwQy1leE9vdFNIWU1RQw?oc=5",
-      "summary": "{alert('Link copied')}).catch(err => {console.error('Failed to copy: ', err)})\" data-platform=\"copy_link\" data-action=\"\" class=\"font-ui-heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transition-colors no-underline block cursor-pointer border-0 bg-transparent w-full text-left normal-case\" aria-label=\"Copy link\" role=\"menuitem\" data-analytics-id=\"article-social\" analytics-label=\"utility-",
-      "content": "{alert('Link copied')}).catch(err => {console.error('Failed to copy: ', err)})\" data-platform=\"copy_link\" data-action=\"\" class=\"font-ui-heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transition-colors no-underline block cursor-pointer border-0 bg-transparent w-full text-left normal-case\" aria-label=\"Copy link\" role=\"menuitem\" data-analytics-id=\"article-social\" analytics-label=\"utility-bar-social-share-copy-link\" analytics-name=\"utility-bar-secondary\" data-mrf-recirculation=\"article-social\">\nCongress just passed a sweeping bill that would impose tighter export controls on AI chips , chipmaking tools, AI technology, and more. According to NBC News , President Donald Trump criticized the bill, saying that it would hurt the economy, especially as the administration has been pushing hard to bring advanced chip manufacturing back to U.S. shores. Nevertheless, the president said that he would still sign the bill into law, despite China’s warning .\n“We want to sell all over the world, the chips,” Trump said in a Christmas Eve interview. “But these are chips that are more standard, also very good, very high quality, but more standard. And those we sell, and that’s what the bill says.” He added, “I’ll be reading it shortly before Christmas,” and that “a lot of the details are up to the president.”\nChipmaking tool manufacturer ASML and the Dutch government raised concerns about the bill a couple of weeks before Congress passed it, warning of “unintended consequences” and vowing to do “whatever it takes” to kill the bill. The EU also condemned the bill shortly after it passed, saying that it’s concerned about the extraterritorial application of U.S. export controls. Still, the European Commission said that it hopes that the U.S. and EU could work together before parts of the legislation enter into force, with its president, Ursula von der Leyen, saying that both sides are interested in protecting sensitive technologies and maintaining fair competition.\nHowever, it appears that Trump is more concerned about Washington’s relationship with Beijing than Brussels. “We’re doing very well with China,” the president told NBC News . “Our relationship with President Xi is great; and I don’t think it’s necessary, but I won’t veto it. We can live with it.” China, meanwhile, warned that it would retaliate if Trump signs the bill into law, posting on social media, “The chip legislation passed by the U.S. lawmakers is a serious departure from the common understanding between the two Presidents and the arrangement agreed at the China-U.S. economic and trade consultations.” It also added, “The legislation is detrimental to bilateral ties,” and that it will “respond with resolute countermeasures.” Despite that, the president emphasized his relationship with Xi and was quoted as saying that “the Chinese understand what is happening.”\nDownload the Tom's Hardware app for up-to-the-minute updates on iOS and Android . Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.\nStay On the Cutting Edge: Get the Tom's Hardware Newsletter\nGet Tom's Hardware's best news and in-depth reviews, straight to your inbox.\nContact me with news and offers from other Future brands\nReceive email from us on behalf of our trusted partners or sponsors\nJowi Morales is a tech enthusiast with years of experience working in the industry. He’s been writing with several tech publications since 2021, where he’s been interested in tech hardware and consumer electronics.",
-      "published": "2026-12-25T12:37:27+00:00",
-      "source": "GN AI",
+      "title": "Russian Oligarchs Expect Two More Years of War in Ukraine After Closed-Door Meeting With Putin - UNITED24 Media",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX0h3T1lKeGc5R1dTbTAwSXBPTFF3S05JR2ttQl9SWlNHa0YydUhSenZLRDYwNzZxQmtETkRnNElkbTFvLTk4M2Y2NktFc0xDX1c5N0I0M3cxQWVkNkp3V2lRbkdqalFXaWZJS2RHcWtRNkFsbnY3enJQWC1ONE4waWRKc2dOaXlEQ0lkaGtTaS1PUHVRUUJlWURBZHd3bGh1d1liN1hQZzFQckh0WmRqeUhNM3huelBqd2tQTUxXN0pCdTlSVGpQZ1d6X3pPc2RBVUxfR01PcHo?oc=5",
+      "summary": "Russian Oligarchs Expect Two More Years of War in Ukraine After Closed-Door Meeting With Putin&nbsp;&nbsp;UNIT",
+      "content": "Russian business leaders expect Russia’s war against Ukraine to continue for another two years following a closed-door meeting with Russian leader Vladimir Putin at the Kremlin, The Bell reported on December 24.\nOwners of Russia’s largest private companies and executives of state-owned corporations attended the annual meeting with Putin earlier in the week.\nWe bring you stories from the ground. Your support keeps our team in the field.\nAccording to participants who spoke to The Bell, business leaders privately agreed that the war, which is approaching its fifth anniversary, could continue for another two years. Putin himself did not offer any timeline for ending the invasion.\nDuring the meeting, executives raised concerns over sluggish economic growth, expensive borrowing, rising taxes, and the risk of criminal prosecution. No concrete decisions addressing their concerns have been reported, The Bell wrote.\nRussian billionaire Oleg Deripaska warned Putin that Russia’s technological development would become impossible under existing international sanctions and the government’s current economic policies.\nDeripaska described annual economic growth of around 1% as “humiliating.” According to a meeting participant who spoke to Faridaily, Putin reacted negatively to the billionaire’s remarks.\nCategory War in Ukraine Putin Now Wants More Ukrainian Territory Beyond Donbas, FT Reports\nEconomic pressure has extended well beyond Russia’s largest corporations. A December survey found that 43% of Russian small, medium-sized, and microbusinesses were considering shutting down within six months amid higher taxes, expensive credit, and declining demand.\nDuring the same meeting, Putin expressed confidence that Russia’s victory in its war against Ukraine was a foregone conclusion, urging participants to view the war in a “broader historical context.” He offered no specific details regarding peace negotiations or an end to hostilities.\nDespite mounting economic difficulties, Putin’s strategic objectives in Ukraine remain unchanged, according to a December 17 assessment by the Institute for the Study of War (ISW).\nThese objectives include replacing Ukraine’s government with a pro-Russian administration, preventing Ukraine from joining NATO, and rolling back NATO’s military presence to its 1997 boundaries. ISW analysts characterized these demands as equivalent to the complete capitulation of Ukraine and NATO.\nMoscow’s spending plans also extend well beyond 2027. In November, Russia’s State Duma approved a federal budget bill allocating approximately $609 billion to defense through 2029, including $208.8 billion for 2027 alone.\nWe report from the front lines to show the reality of war. Your support helps us stay there and tell the stories that matter.\nRussia’s Full-Scale War Has Damaged Nearly 5,000 Kyiv Residential Buildings Since 2022\nUkrainian Drone Flies Christmas Tree Into Frontline Druzhkivka, Video\nRussia to Draft 286,000 Men Aged 18 to 30 Under Putin’s New Presidential Decree\nTrump Pledges More Patriot Missiles for Ukraine Via NATO After Heavy Russian Pre-Christmas Attacks",
+      "published": "2026-12-25T15:30:56+00:00",
+      "source": "GN Geopolitics",
       "sources": [
-        "GN AI",
-        "Al Jazeera"
+        "GN Geopolitics"
       ],
-      "source_count": 2,
+      "source_count": 1,
       "category": "geopolitics",
       "category_zh": "地缘政治",
       "stars": 3,
       "score": 14.1,
       "is_hypothetical": false,
-      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "World’s largest chip is wearing out far faster than Cerebras told investors, lawsuit alleges — short-seller pegs real lifespan at 1.5 to 2.5 years, wafer-scale system measured idling at 80% of its rated power, versus 20% for Nvidia GPUs - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNSlM4ODdORWhrWjN0X3lBcFNLVkJNQl9DNHpySDM2UEFRS1NKRHZsSGpDOWt4Q1dWUzNfTnViMmJ6VnlyclFDcXdWYVV5UGhJX1RTdWJzVVdhdUo4ODJkMmtkUUJJQ2M2bjdwblNsa1JVYTJyakNMa3FzclhENUtWeGNCODFWdGFtcnE2RDBzQ0l1NF8xQnVwRjBjeENidlpfaUpiNTJ5RmhHRXpwNGRiamkxcTF0UkZ6d0R4VzR6RktxR2ZqYjFrdUZ3bDBfbmRGUkZWR19uWDVxQnMwTC1rcjBnWEMxdDZid2t2RE42T3llZEk4U1lkSnJ5bGFReXB1cUdRVG9SMFV1OGhaTVA1bW10ampIajVORGZvTk1rUzB3UUZHRHNGYUluSHdTekptUVJrSkNmUUJNb3hkbDhmWUxnOEU5UUdyUGg4YlpoWVdaMUVfVnJlelFoaVVWdy1KaXhrMEFfRERmVWtzLTBDN0lDXy1WbDZ3eHdYSVUyMkhqQ1Y0ZHVhd2cyQUktWVlDcEE1eFMyQWdZWGs3d3haODVxSVNEYlB5NGlPNVR2c1Yyb3ppUzZqQlR2QQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwNBVV95cUxNSlM4ODdORWhrWjN0X3lBcFNLVkJNQl9DNHpySDM2UEFRS1NKRHZsSGpDOWt4Q1dWUzNfTnViMmJ6VnlyclFDcXdWYVV5UGhJX1RTdWJzVVdhdUo4ODJkMmtkUUJJQ2M2bjdwblNsa1JVYTJyakNMa3FzclhENUtWeGNCODFWdGFtcnE2RDBzQ0l1NF8xQnVwRjBjeENidlpfaUpiNTJ5RmhHRXpwNGRiamkxcTF0UkZ6d0R4VzR6RktxR2ZqYjFrdUZ3bDBfbmRGUkZWR19uWDVxQnMwTC1rcjBnWEMxdDZid2t2RE42T3llZEk4U1lkSnJ5bGFReXB1cUdRVG9SMFV1OGhaTVA1bW10ampIajVORGZvTk1rUzB3UUZHRHNGYUluSHdTekptUVJrSkNmUUJNb3hkbDhmWUxnOEU5UUdyUGg4YlpoWV",
+      "content": "{alert('Link copied')}).catch(err => {console.error('Failed to copy: ', err)})\" data-platform=\"copy_link\" data-action=\"\" class=\"font-ui-heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transition-colors no-underline block cursor-pointer border-0 bg-transparent w-full text-left normal-case\" aria-label=\"Copy link\" role=\"menuitem\" data-analytics-id=\"article-social\" analytics-label=\"utility-bar-social-share-copy-link\" analytics-name=\"utility-bar-secondary\" data-mrf-recirculation=\"article-social\">\nA Cerebras investor has sued the company , alleging its wafer-scale AI chip, which the company calls “the world’s largest and fastest commercialized AI processor,” wears out much faster than it told people buying into its May IPO. The proposed class action was filed in federal court, in Northern California, saying that the chips’ real working life does not match up with the three to five years over which the company spreads the cost of its data center equipment, inflating reported profit margins. The suit names Cerebras’ CS-3 system, which a Harvard and Meta study independently says draws 80% of its rated power while idle, against a more typical 20% with Nvidia GPUs.\nThe reason the chip is so big is that, while in most cases multiple chips are cut from a single silicon wafer, Cerebras keeps the whole thing as one processor, which is now up to 900,000 cores . The silicon and the circuit board underneath will expand by different amounts as things heat up and, on a chip this size, this mismatch can bend or even crack the chip as the two pull against each other. Additionally, if one distinct part of the chip is busy and the opposite cold, the difference in expansion can strain the silicon itself.\nThe suit claims Cerebras never fully solved these issues and that the chips run continuous “dummy operations,” or busywork, to prevent them from cooling down and cracking. That would keep power consumption near its peak even when things are idle, which the complaint says accelerates wear. This accusation leans heavily on an October report by Culper Research, a short-seller investment firm, which could profit if Cerebras’ stock price falls.\nOne Cerebras solutions architect explained a related mechanism at a developer meetup in Berlin in June. If only one corner of the chip is working, he said, the chip will curve, which “can break your chip.” The fix is “to run some dummy computations on the rest of the chip,” in order to keep things expanding evenly.\nBuilding Beyond GPU Limits – Cerebras Café Compute Berlin - YouTube\nChief architect and co-founder Michael James gives a second reason in a video interview from November 2025. Here, he says that if the cores switch off too quickly, the chip runs “some dummy operations” to ease power down more gently. Neither says that this is engaged constantly or that it runs when the system is idle. Cerebras says dummy operations are one tool that can help smooth power as systems spin up or down, and keeping the wafer at a steady temperature — which does not equate to hot — is deliberate.\nThe researchers at Harvard and Meta, who reported their idle power measurements back in April, showed that the CS-3 idles at 80% of its rated power, the highest of all systems compared. Nvidia’s A100 and H100, as well as AMD’s MI300, idle at 20%, though those figures cover only the GPUs, while the CS-3’s covers the whole system. However, the study does not clarify what is actually using that power, and it draws no conclusions about wear.\n(Image credit: Tom’s Hardware) Aside from how the chips run, supplying the right interface between the silicon and circuit board is important, as the connector needs to flex as the two expand. Cerebras, in its IPO filing , said that it developed “unique materials” to handle that. The suit claims the material is actually off the shelf and bought from another company. It isn’t named there, but Culper’s research says it is PariPoser, a thin silicone sheet with metal columns running through it, sold by Paricon Technologies.\nStay On the Cutting Edge: Get the Tom's Hardware Newsletter\nGet Tom's Hardware's best news and in-depth reviews, straight to your inbox.\nContact me with news and offers from other Future brands\nReceive email from us on behalf of our trusted partners or sponsors\nA 2019 Paricon document does, in fact, say its PariPoser wafer connector “is used by Cerebras for their mammoth ICs” and “in their delivered product.” Cerebras, however, denies this. CEO Andrew Feldman wrote last month that the company has “never shipped a single system that uses it.” The document dates from the company’s first-generation chip, and therefore says nothing about what is used in today’s systems .\nCulper’s report also put the real lifespan of the hardware at just 1.5 to 2.5 years, estimated from its own modeling and unnamed customers. While this is short of Cerebras’ own IPO paperwork’s 3 to 5, an earlier draft filing gave its computer equipment only 1.5 to 3 years. A longer life expectation spreads the cost over more years, which the suit says overstated the company’s financial performance. Cerebras has since put the change down to adding production systems for its cloud business .\nThe company says Culper’s estimate is wrong and that fewer than 0.5% of its CS-3 chips have been taken out of service since launching in 2024, although it hasn’t specified how many are running and at what ages. Investors have until Feb. 22, 2027, to ask to lead the case, and no class has been certified yet. As of now, no comment from the company on the case is on record.\nFollow Tom’s Hardware on Google News , or add us as a preferred source , to get our latest news, analysis, & reviews in your feeds.\nShane Downing is a Contributing Writer for Tom’s Hardware, covering consumer storage, PC hardware, and AI.",
+      "published": "2026-12-25T12:30:00+00:00",
+      "source": "GN AI",
+      "sources": [
+        "GN AI"
+      ],
+      "source_count": 1,
+      "category": "ai_tech",
+      "category_zh": "AI/科技",
+      "stars": 3,
+      "score": 14.1,
+      "is_hypothetical": false,
+      "why_important": "科技与半导体龙头动向常带动整个板块情绪。",
+      "possible_impact": "可能影响：科技股 / 半导体 及相关产业链。",
+      "assets": [
+        "科技股",
+        "半导体"
+      ]
+    },
+    {
+      "title": "China warns of global economic chaos over US chip law",
+      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "content": "Image caption, Donald Trump speaks at Mar-a-Lago in Palm Beach, Florida on 24 December\nChina has warned that new US controls on chip exports will lead to \"massive disruption and chaos in international supply chains\" if they become law.\nLate on Thursday, President Trump said \"I&#x27;ll sign it\" after Congress passed the legislation earlier in the week.\nIt means chip exports face tighter licensing conditions, requirements to keep track of their locations and more controls on chipmaking equipment.\nThe most advanced technology is crucial to the AI race, and scrutiny over it has increased because of the Nvidia scandal .\nIn an unusually strong and direct statement on its website, the Chinese Commerce Ministry said the legislation \"seriously interferes with the sovereignty of other countries\" and \"severely undermines the international economic and trade order\".\nIt added that \"China will definitely take resolute countermeasures\" to protect its own interests.\n\"If the US legislation is implemented, it will inevitably trigger massive disruption and chaos in international supply chains, and the US should bear full responsibility for this,\" the statement said.\nTrump acknowledged the potentially serious impact on the global economy Wednesday when he told the Wall Street Journal the new laws would \"likely cause a large-scale trade war, and worse\".\nThe strength of the language used in the Chinese statement calls into question the extension to the trade war truce that the world&#x27;s two biggest economies announced earlier this week.\nIt was intended to remove uncertainty about tariffs and the flow of rare earths from China to the US. The raw materials are crucial to much technology manufacturing, including computer chips.\nBeijing controls global supplies with around 90% of refining capacity and has used them as leverage in trade talks in the past.\nThe US government has been working to reduce that dependence and the six-month extension gave it more time to boost domestic production and find alternative sources.\nIn a hint that he may try to limit the damage caused by the new chip controls, Trump emphasised that \"a lot of the details are up to the president\", before adding that \"we want to guard our elite chips, but other chips, we want to sell\".\nThe details of how any US laws are applied are likely to draw close scrutiny from Congress given that issue was at the heart of the combative testimony Commerce Secretary Howard Lutnick gave last week.\nHe rejected accusations that he hadn&#x27;t been strong enough in enforcing the rules but acknowledged that chip \"smuggling happens\".\nImage caption, Commerce Secretary Howard Lutnick testifies to Congress on 17 December\nSince 2022, the US has banned the most advanced chips from being sent to China over fears they could aid Beijing&#x27;s military and technological capabilities.\nThe chips have become crucial to the development of AI technology and related tools that both of the world&#x27;s biggest economies want to dominate .\nWhen it comes to the chips that make AI possible \"the US plus its partners in Taiwan and Korea have a commanding lead\" over China, according to Chris Miller of Tufts University, author of Chip War.\nTrade in computer chips and other goods that enable AI reached nearly $4.2tn (Â£3.3tn) last year and is on course to grow again as the world uses more AI services.\nThat growth has offset negative global economic effects from the war in the Middle East, but could now be in jeopardy.\nUS allies the European Union (EU) and Japan have criticised the new controls given they have companies that stand to lose out on sales to China.\nAmongst those is Netherlands-based ASML, which is Europe&#x27;s most valuable company and makes the most advanced chipmaking machines in the world.\nThose are already banned from China, but lower-level machines and maintenance services could be affected by the new laws which the company warned \"could further disrupt global semiconductor supply chains, exacerbating existing shortages\".\nThe EU Chamber of Commerce in China said the legislation could leave its members facing US penalties for failing to comply, and Chinese retaliation for complying.\nUS firms have also warned that their sales will be hurt and that could dent the country&#x27;s economic growth.\nNvidia is regarded as the world&#x27;s key producer of AI chips, and according to the tech analyst Dan Ives \"in a worst case scenario\" 15%-20% of its chip sales could be affected.\nPresident Trump may feel he has little choice but to sign the new laws into force given the strong support in Washington from both Republicans and Democrats.\nHowever, he may have to deal with even more retaliation from Beijing in the new year given that Democrats are already talking about trying to impose more export controls when they take control of Congress.\nUS and China agree to extend trade truce by six months\nLutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "published": "2026-12-25T14:01:20+00:00",
+      "source": "BBC World",
+      "sources": [
+        "BBC World"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 13.9,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
       "possible_impact": "可能影响：A股 / 港股 / 人民币 / 科技股 / 半导体 及相关产业链。",
       "assets": [
         "A股",
@@ -259,6 +425,26 @@
         "科技股",
         "半导体"
       ]
+    },
+    {
+      "title": "Trump Pledges More Patriot Missiles for Ukraine Via NATO After Heavy Russian Pre-Christmas Attacks - UNITED24 Media",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVlhQWFdzR3p4ekgteFlMalNvVVhLRDNIN0wzbnNrTEtNaHlVWVpVV0E1WGoxSDlTdVdCUDBfUldDSWJGS3hsQm1KMl9GcVp1UE1NblBBV3NfbWk4RVQ4bUFFakxWVTBWcC04V0ZCWktxZWJ4UzVZNURVbmhDMU5qbzNYNDdGMk4wS2xLTEJXMDJVNDZiVkhOd1FVRVNCRXFHM0tSVkRaZnhsSHJ6RDkxWXY4TG5SVmNiY0M2TENqdjZlYnJncVNqNWVjeEZia2VjMnloYjhuNWhEX0pDaFE?oc=5",
+      "summary": "Trump Pledges More Patriot Missiles for Ukraine Via NATO After Heavy Russian Pre-Christmas Attacks&nbsp;&nbsp;<font color=\"#",
+      "content": "US President Donald Trump has pledged to provide Ukraine with additional Patriot air defense interceptors through NATO allies, which will cover the cost of the missiles, Bloomberg reported on December 25.\nSpeaking to reporters at his Mar-a-Lago estate in Florida, Trump confirmed that Washington would help Ukraine obtain additional missiles following Kyiv’s requests for air defense supplies.\nWe bring you stories from the ground. Your support keeps our team in the field.\n“We’re going to help get them some Patriot missiles, and you know they were asking if they could do that. We’re going to provide them with some,” Trump stated .\n“We’re sending them to Europe. We’re sending them to NATO. NATO pays for them, but we’re going to get them some Patriots. Yes, they need them desperately.”\nTrump’s remarks follow an intensification of Russian aerial attacks against Ukraine ahead of the Christmas ceasefire.\nOn December 23, Ukrainian Foreign Minister Andrii Sybiha reported that Russia had launched large-scale attacks across several Ukrainian regions, including attempts to damage the dam of the Kyiv Hydroelectric Power Plant, posing serious humanitarian risks to civilians.\nTrump did not specify the number of interceptors Ukraine would receive or provide a timeline for their delivery.\nCategory War in Ukraine Ahead of Christmas Ceasefires, Russia Intensifies Its Attacks, Targeting Kyiv’s Hydroelectric Dam\nThe announcement comes amid a critical shortage of Patriot interceptors in Ukraine. On December 23, Ukrainian Air Force spokesperson Yurii Ihnat confirmed that available PAC-3 missiles were insufficient to repel large-scale Russian aerial attacks.\nUS-made Patriot systems remain Ukraine’s most effective means of intercepting Russian ballistic missiles, Bloomberg noted.\nEarlier in December, Ukrainian President Volodymyr Zelenskyy revealed that Ukraine had not received any PAC-2 or PAC-3 interceptor missiles from the United States since September.\nFollowing a telephone conversation with Trump on December 22, Zelenskyy announced that Ukraine expected additional air defense interceptors to arrive soon.\nTrump’s latest pledge comes as Ukraine and Russia observe a two-day Christmas ceasefire brokered by Washington. Ukrainian authorities have already documented Russian violations across several regions, while Moscow has pushed back against Kyiv’s proposal to extend the truce.\nRussia’s Full-Scale War Has Damaged Nearly 5,000 Kyiv Residential Buildings Since 2022\nUkrainian Drone Flies Christmas Tree Into Frontline Druzhkivka, Video\nRussian Oligarchs Expect Two More Years of War in Ukraine After Closed-Door Meeting With Putin\nRussia to Draft 286,000 Men Aged 18 to 30 Under Putin’s New Presidential Decree",
+      "published": "2026-12-25T13:57:29+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 13.9,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
     },
     {
       "title": "Oil Wavers as Hormuz Flows Hold Steady - Rigzone",
@@ -285,32 +471,31 @@
       ]
     },
     {
-      "title": "Demand for cash jumps in Canada after cyber-attack warning",
-      "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-      "content": "Some Canadians have reported trouble withdrawing funds this week after Ottawa told people to keep a \"modest\" amount of cash on hand in case a cyber-attack disrupted online banking.\nCanada&#x27;s central bank has confirmed an increase in cash demand, while several banks are reassuring customers they can manage any demand fluctuations.\nA series of cyber-attacks and outages have raised concerns in recent weeks over the security of Canadians&#x27; financial assets.\nCanadian media outlets have reported that some people have been unable to withdraw the exact amounts they want from their banks, or were told there was not enough cash on hand.\nSome said they were turned away or told that there were not enough small notes available.\nThe Bank of Canada said in a statement to media that demand to withdraw cash has surged \"over and above regular holiday demand\", leading some branches to run short on physical cash.\nIt said it is working to meet the increased demand.\nThe Desjardins Group, a Canadian financial services cooperative, also told the BBC it has seen higher cash demand at certain locations.\nIn its statement, Desjardins likened keeping cash on hand to maintaining a food and water supply in case of a power outage, but said people should \"exercise caution\".\n\"We welcome the federal government&#x27;s efforts to better prepare Canadians for emergencies, including potential cyber threats,\" Desjardins said, adding it is important to be cautious, as keeping large amounts of cash at home also carries risks, including theft.\nThe Canadian Bankers Association, speaking on behalf of the industry, said that banks routinely forecast customer demand for cash and work to ensure branches and cash machines are adequately stocked, including during periods of higher demand.\n\"This is part of normal banking operations,\" a spokesperson said in a statement to the BBC.\n\"Canadians can be confident that banks have well-established processes in place to manage fluctuations in cash demand and are working to ensure customers continue to have access to cash,\" the spokesperson said.\nFour of Canada&#x27;s six major banks - Scotiabank, Bank of Montreal, Royal Bank of Canada and Canadian Imperial Bank of Commerce (CIBC) - referred to the industry association&#x27;s statement when contacted by the BBC.\nCash machine operators have also reported an increase in withdrawals.\nBill Eaton, president of RapidCash, a company that operates around 2,000 cash machines across Canada, told the BBC there has been \"a clear increase\".\n\"This is not a bank run and it is not a solvency issue,\" he said. \"It is a logistics issue.\n\"When millions of people decide at the same time to hold a few days of essential expenses in small bills, branches and ATMs that are stocked for normal demand run short of particular denominations first, especially $5, $10 and $20 bills, and deliveries take time to catch up, particularly in Christmas week.\"\nTinned food and long-life milk boost retail sales after &#x27;Be Ready&#x27; campaign launch\nWe have never seen this many cyber-attacks. This is why they&#x27;re happening\nEconomist Don Drummond told the BBC on Thursday that bank branches and cash machines typically hold a set amount of cash and can sometimes run short.\n\"A small number of people at precise times found cash wasn&#x27;t there,\" he said.\nLast week, the Canada Deposit Insurance Corporation (CDIC), a government Crown corporation that protects savings up to a set limit if a bank fails, warned that its insurance does not cover losses resulting from fraud, theft or a cyber-attack.\nThe uptick in cash withdrawals came after the statement, which also brought fresh attention to a checklist released this month by Ottawa to help households prepare for a natural disaster or an Artificial Intelligence-enabled digital outage.\nThat list included guidance on digital security and advice to keep some cash, food and water on hand for such events.\nThe CDIC statement heightened concerns among Canadians already worried about possible cyber-attacks. It later issued an apology for \"any confusion it caused\".\n\"Canadians&#x27; deposits are safe and CDIC is an important part of that protection. We protect eligible deposits should a member institution become unable to meet its financial obligations, including as a result of a cyberattack,\" it clarified.\nThe first CDIC statement was \"absolutely incompetent on their part\", Drummond said.\n\"They stated something that was true but gave absolutely no context for it.\"\nDrummond expects any cash shortages to be short-lived.\n\"And I suspect the government will clarify things and try to calm people,\" he said.\n[Cash machines] \"will be stuffed with a lot of cash they don&#x27;t need for a little while\".",
-      "published": "2026-12-24T19:16:27+00:00",
-      "source": "BBC World",
-      "sources": [
-        "BBC World",
-        "BBC Business"
-      ],
-      "source_count": 2,
-      "category": "geopolitics",
-      "category_zh": "地缘政治",
-      "stars": 3,
-      "score": 13.9,
-      "is_hypothetical": false,
-      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
-      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
-      "assets": []
-    },
-    {
       "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
       "link": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
       "summary": "Sweep of cool Antarctic air turns rain to snow in higher ground of New South Wales after heatwaveWhile north-west Europe experiences one of its warmest Christmases on record, one part of Australia, in the midst of summer, has seen rare Christmas snow. High pressure moving east to the south of Australia drew a pool of cool Antarctic air into southern parts of the continent earlier this week, sweeping away heatwave conditions. Over two days, maximum temperatures across much of low-lying",
       "content": "",
       "published": "2026-12-25T08:50:57+00:00",
+      "source": "Guardian World",
+      "sources": [
+        "Guardian World"
+      ],
+      "source_count": 1,
+      "category": "europe",
+      "category_zh": "欧洲",
+      "stars": 3,
+      "score": 13.8,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Italian town votes on granting rights to bees as sentient beings in European first",
+      "link": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
+      "summary": "Campaign launched in Peru to change ‘way humanity understands relationship’ with the insects goes globalAn Italian town is on the brink of becoming the first municipality in Europe to assign rights to bees, marking a significant step forward in a project that started in the Amazon and is spreading around the world.Sant’Angelo Limosano is a small commune in southern Italy, with just a few hundred people. But its radical ordinance will make it the first place on the continent to r",
+      "content": "",
+      "published": "2026-12-25T14:00:56+00:00",
       "source": "Guardian World",
       "sources": [
         "Guardian World"
@@ -335,7 +520,7 @@
       "sources": [
         "Reuters World",
         "GN Geopolitics",
-        "GN Top"
+        "Al Jazeera"
       ],
       "source_count": 3,
       "category": "geopolitics",
@@ -379,81 +564,14 @@
       ]
     },
     {
-      "title": "European shares scale five-week peak in Christmas Eve rally - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbXdIS3BPSHJ3dzlfMWNyUmE0eS0tcmVqTHlSczY2UUdpUVowNzY4ZUtZandqejVjOUJPVGhtTUgtNklFTGd6Y1BKT2dQVENCbDVGRHBrcWlUMVVHRDR3aEVUUnQwaENKemtoMjNSNF9rNjAxSWwyV2JhbzdsakhtdnhXV1kxMER1UDlNMUdIMVZvLXRTRk9tenVoOEx0YVViM1J3Q3dmWFNzYjhJ?oc=5",
-      "summary": "European shares scale five-week peak in Christmas Eve rally&nbsp;&nbsp;Reuters",
+      "title": "Iran says facilitated Chinese ships’ passage through Hormuz - Arab News",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNODB1RVJ1aVZSb2hELWdSczBjOWdSX2ZvLXRZdE50NEJhREhMa19oVVZmYzRzMi1yS1BobllBZnlFc1RaeWJFRlpXRmU0NmZIaVphVUpCMUMtaHdZSDdITDRVTloyZjhnM21IY3ZCY0RjYVYyZ1lVZVNPNFJmMzlyMUFJZGF0Y0w3T1MzNk9ZMHhhQ0FUVi03NVBPd0Q5T0VfdlRTRGNB?oc=5",
+      "summary": "Iran says facilitated Chinese ships’ passage through Hormuz&nbsp;&nbsp;Arab News",
       "content": "",
-      "published": "2026-12-24T13:34:16+00:00",
-      "source": "Reuters World",
+      "published": "2026-12-25T11:56:29+00:00",
+      "source": "GN Geopolitics",
       "sources": [
-        "Reuters World"
-      ],
-      "source_count": 1,
-      "category": "europe",
-      "category_zh": "欧洲",
-      "stars": 3,
-      "score": 13.6,
-      "is_hypothetical": false,
-      "why_important": "具备一定市场关注度，纳入观察清单。",
-      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
-      "assets": []
-    },
-    {
-      "title": "LME further cuts aluminium backwardation cap in response to squeeze - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX0Jta0VCcVpEV203V1Jsd2t0djBJV2JhbVJZMlNUM0Q3QUtYRF82VUNWWnctb3RqWHl6cXZnN2RFZWJ0TUJrWjJjWVdNb0xibWd3d2tVdExMZ1dDMVM3bTNwZmxkTWlGTmU5Zy1MOFJUVF8tc2o0N0ZSR1VVLTFGclp0Y01JZ29RbTRsemVJcDVFM2Q0U213aGE5djN4a1gydTFrVlF2ZzhKQUduUlBVYmpDVUN6anQz?oc=5",
-      "summary": "LME further cuts aluminium backwardation cap in response to squeeze&nbsp;&nbsp;Reuters",
-      "content": "",
-      "published": "2026-12-24T16:11:44+00:00",
-      "source": "Reuters Markets",
-      "sources": [
-        "Reuters Markets"
-      ],
-      "source_count": 1,
-      "category": "geopolitics",
-      "category_zh": "地缘政治",
-      "stars": 3,
-      "score": 13.5,
-      "is_hypothetical": false,
-      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
-      "possible_impact": "可能影响：铝 / 有色金属 及相关产业链。",
-      "assets": [
-        "铝",
-        "有色金属"
-      ]
-    },
-    {
-      "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
-      "summary": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains&nbsp;&nbsp;Reuters",
-      "content": "",
-      "published": "2026-12-24T18:56:25+00:00",
-      "source": "Reuters World",
-      "sources": [
-        "Reuters World"
-      ],
-      "source_count": 1,
-      "category": "finance",
-      "category_zh": "全球金融",
-      "stars": 3,
-      "score": 13.4,
-      "is_hypothetical": false,
-      "why_important": "央行与利率相关信息会快速传导到全球资产定价。",
-      "possible_impact": "可能影响：美债 / 美元 / 美股 及相关产业链。",
-      "assets": [
-        "美债",
-        "美元",
-        "美股"
-      ]
-    },
-    {
-      "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZUs4S05YcHdOSUdNSzFLUVczN3VLOGIyWXpZcW9WRFB6aVVxOWV3Y0VydXBvZlQ1VzUxZ2hjcTBIeXdBbUdneHRoaUMtTXIxSGhfSTZKYVpIUmRRNFhadXV6N0ljTW9RWVNnbmFGT3hGaTVBX2RFeW9NdTNhRmk0SkFQRmhHNFV1azgyNjl0V1E5MF9iM2lTUzg3Nm5CVVE?oc=5",
-      "summary": "Western oil firms’ profits likely to top $200bn this year amid Iran war&nbsp;&nbsp;The Guardian",
-      "content": "",
-      "published": "2026-12-24T17:14:00+00:00",
-      "source": "GN Energy",
-      "sources": [
-        "GN Energy"
+        "GN Geopolitics"
       ],
       "source_count": 1,
       "category": "geopolitics",
@@ -462,10 +580,14 @@
       "score": 13.4,
       "is_hypothetical": false,
       "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
-      "possible_impact": "可能影响：原油 / 能源股 及相关产业链。",
+      "possible_impact": "可能影响：原油 / 能源股 / 油运 / A股 / 港股 / 人民币 及相关产业链。",
       "assets": [
         "原油",
-        "能源股"
+        "能源股",
+        "油运",
+        "A股",
+        "港股",
+        "人民币"
       ]
     },
     {
@@ -489,11 +611,11 @@
       "assets": []
     },
     {
-      "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5",
-      "summary": "Pope Leo issues Christmas 'wake-up' call over AI and global wars&nbsp;&nbsp;Reuters",
+      "title": "King Charles warns AI must not eclipse humanity in Christmas message - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5",
+      "summary": "King Charles warns AI must not eclipse humanity in Christmas message&nbsp;&nbsp;Reuters",
       "content": "",
-      "published": "2026-12-25T11:21:43+00:00",
+      "published": "2026-12-25T15:42:49+00:00",
       "source": "Reuters World",
       "sources": [
         "Reuters World"
@@ -512,16 +634,39 @@
       ]
     },
     {
-      "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations - AP News",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGtFbkhqOXFFN0J2eUxYZnlRaUxwY1hseDZmNVlnOTVGVlprSUpJb1VEbDJ5WmRLakNxTjBPejhaYURVbnltaXRBeng1Y2t5c0ExN1NobGY0Z01pQVJsQ2ZqY0dPNjJmZEFpQmtVRFUwWUx1XzF5MlZ1ejN5UUVqdzJUNHU3MGdkVmRkWlB1Rnc1aWcxU081ZGJxRkxtRGc?oc=5",
-      "summary": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations&nbsp;&nbsp;AP News",
+      "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5",
+      "summary": "Pope Leo issues Christmas 'wake-up' call over AI and global wars&nbsp;&nbsp;Reuters",
       "content": "",
-      "published": "2026-12-25T10:10:00+00:00",
+      "published": "2026-12-25T14:13:51+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 13.2,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响：科技股 / 半导体 及相关产业链。",
+      "assets": [
+        "科技股",
+        "半导体"
+      ]
+    },
+    {
+      "title": "Trump says he will sign a bill curbing China’s access to advanced US computing chips - AP News",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPek9vODFCTnNNb2FWZndmMFdiVGVpUm53R084UmxVenREaXNLZlQ3TDF4ODlIOVVhck5UNU95c2dRWUdNcmNNYTZLclU2aGxKSEtCVmhwczJoSDVjUENpekRwLXY3SWtRenRmbUcxSVpOWDRoSnFhQjJiYTFzVEFhdlY3ZnkzVzNnUVpXMUxKdWxOUnVyRUtTVnhQVHVIZw?oc=5",
+      "summary": "Trump says he will sign a bill curbing China’s access to advanced US computing chips&nbsp;&nbsp;AP News",
+      "content": "",
+      "published": "2026-12-24T21:17:20+00:00",
       "source": "AP World",
       "sources": [
         "AP World",
-        "GN Geopolitics",
-        "Guardian World"
+        "GN China",
+        "NPR World"
       ],
       "source_count": 3,
       "category": "geopolitics",
@@ -530,29 +675,14 @@
       "score": 13.1,
       "is_hypothetical": false,
       "why_important": "多源确认（3 家），可信度较高，值得纳入观察。",
-      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
-      "assets": []
-    },
-    {
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-      "content": "Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.\nThe tech giant was \"responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others,\" Amsterdam District Court said.\nThe AI-powered glasses, which have a camera in them, have been at the centre of privacy concerns from consumer groups around the world, but this is one of the toughest restrictions imposed on the product yet.\nMeta said it would appeal against the interim decision, which it said was \"based on an incorrect assessment of how our products and privacy protections work\".\nThe ruling also bans Meta from using videos of people who live in the Netherlands to train AI.\nIn a statement, Meta added: \"Our glasses were built with privacy safeguards that go way beyond what any smartphone offers and comply with applicable regulations, including GDPR.\"\nGDPR is the privacy law which governs how companies can use people&#x27;s data in the EU.\nThe case was brought to the court by consumer association Consumentenbond and rights groups Offlimits and The Firewall.\nConsumentenbond spokeswoman Mirjam de Witte called the ruling \"fantastic news\" for the Netherlands.\n\"It tells us that the camera glasses are a threat to society, to the privacy of everybody,\" she told Reuters.\nReuters reported that from 18 January, Meta could face fines of â¬100,000 (Â£83,653) per day for non-compliance, up to a cap of â¬10m.\nWhile the sale of the glasses has been stopped, it is not thought that usage of previously purchased pairs has been made illegal.\nThe ruling \"represents an upswell in public sentiment against smart glasses from a privacy standpoint,\" said Tom Ffiske, editor of The Immersive Wire, a newsletter on smart glasses and other wearables.\n\"That feeling has grown all year, and in the second half of 2026 we saw more glasses arrive with privacy features, which is quick going for hardware,\" he added.\n\"By banning sales, the court has clearly put a high value on privacy, and I am curious to see how this affects places beyond the Netherlands.\"\nIn November, the Dutch privacy watchdog told people not to buy smart glasses , but did not specifically name Meta and did not call for a ban.\nIt said in its tests of six glasses available on the Dutch market, the devices advised a user on how to date a child, misread medicine instructions, and claimed to have called an ambulance when they had not.\nMeta&#x27;s smart glasses, made with the Ray-Ban and Oakley brands , have been advertised by the likes of Kris and Kendall Jenner, Chris Pratt and Chris Hemsworth.\nBut they have been at the centre of privacy concerns - in particular the misuse of the tech to film women without consent , or to record in places where filming is usually prohibited such as healthcare settings, have been highlighted.\nMeta recently released a version without a camera , with some commentators suggesting this was a response to the privacy backlash.\nBut some people, especially those with visual impairment, say they find the glasses to be useful as its camera and AI can describe things in the wearer&#x27;s environment or to read text.\nSnap and Google also released their own smart glasses this year, while Apple is rumoured to be working on a product to be released in 2027.\nDutch watchdog tells people not to buy AI smart glasses\nThey were labelled &#x27;pervert glasses&#x27;. Will a camera-free version transform their image?\n&#x27;I was secretly filmed with smart glasses and then trolled online&#x27;\nSign up for our Tech Decoded newsletter to follow the world&#x27;s top tech stories and trends. Outside the UK? Sign up here .",
-      "published": "2026-12-24T16:40:54+00:00",
-      "source": "BBC World",
-      "sources": [
-        "BBC World",
-        "BBC Business"
-      ],
-      "source_count": 2,
-      "category": "ai_tech",
-      "category_zh": "AI/科技",
-      "stars": 3,
-      "score": 13.1,
-      "is_hypothetical": false,
-      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
-      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
-      "assets": []
+      "possible_impact": "可能影响：A股 / 港股 / 人民币 / 科技股 / 半导体 及相关产业链。",
+      "assets": [
+        "A股",
+        "港股",
+        "人民币",
+        "科技股",
+        "半导体"
+      ]
     },
     {
       "title": "Iran Update, December 24, 2026 - Institute for the Study of War",
@@ -615,26 +745,6 @@
       "assets": []
     },
     {
-      "title": "Tactical Lessons from the Gaza War: 2023–2026 - Modern War Institute -",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QcmVZcTZNaEJRUnlDN3I2aW04X2VxWVhJVFlXUlJRc3hMdmJGNk5lUmlZNS1LOEtsNm1JTXItR1V4d2tiWmt3N05sVFVJd21remZHSFMtWEpZYzlOQVRaT3h1MGZtaGM3YnFxSUtNSzR6cWF2NzhuamlTbw?oc=5",
-      "summary": "Editor's note: This study examines challenges and problems the Israel Defense Forces encountered during operations in Gaza since the terrorist attacks of October 7, 2023, the tactical adaptations Israeli forces made to overcome those problems under combat conditions, and the broader implications for militaries preparing to fight in dense urban environments characterized by constrained maneuver spa",
-      "content": "Editor's note: This study examines challenges and problems the Israel Defense Forces encountered during operations in Gaza since the terrorist attacks of October 7, 2023, the tactical adaptations Israeli forces made to overcome those problems under combat conditions, and the broader implications for militaries preparing to fight in dense urban environments characterized by constrained maneuver space, subterranean infrastructure, civilian presence, and prepared defenders using asymmetric and guerrilla tactics. The study is based on eight research trips conducted in Israel and Gaza between December 2023 and July 2026. The research included direct battlefield observations of Israeli forces during combat operations in Gaza and over one hundred primary-source interviews, many cross-referenced with open-source reporting, official statements, and doctrinal analysis.\nMajor combat operations in Gaza after October 7, 2023, produced one of the most significant modern case studies of dense urban warfare. Conducted in one of the most physically compressed battlespaces in recent conflict, the campaign combined large-scale maneuver, underground warfare, persistent surveillance, information operations, civilian protection challenges, and efforts to recover hostages, all while requiring continuous adaptation. Hamas spent years preparing Gaza’s urban areas for war by building tunnels and fighting positions, planning to hold hostages underground, and developing a defense intended to slow the Israeli advance, preserve combat power, prolong the war, and increase Israel’s military and political costs.\nThis study examines the problem sets encountered by the Israel Defense Forces (IDF) during protracted urban warfare in Gaza and illustrates how Israeli forces adapted to those problems. Furthermore, it assesses what Israeli adaptations can mean for other armed forces preparing for combat in complex urban terrain. It is intended to be neither a comprehensive history of the war nor an assessment of the larger political concerns surrounding it.\nThe lessons described here are taken from direct battlefield observations, commander and troop interviews, and a wider comparative analysis of past urban battles. Most of the research was collected by the author during eight field research trips to Israel and Gaza from December 2023 to July 2026. The report draws heavily on primary research collected from IDF officers and soldiers who were responding to problems while operations were ongoing, and many of the adaptations outlined in this report had to be conducted in conditions of ambiguity and uncertainty, within the context of combat that included civilians on the battlefield, time constraints, and an adaptive enemy.\nGaza resurfaced enduring realities of urban warfare that most modern militaries have not confronted in decades. The density of the urban terrain restricted visibility and disrupted communications while complicating navigation, situational awareness, and command and control. Air strikes and ground operations against Hamas positions generated rubble that altered streets and neighborhoods faster than IDF military maps could be updated. Below ground, Hamas fighters used tunnels to move between positions, emerging behind advancing units, and returning to areas the IDF had cleared on the surface. Civilians who remained in or moved through the battlespace influenced targeting and maneuver decisions, slowing the pace of operations at every level. Small drones gave units new ways to see and fight, while engineers became critical to movement and survival. Intelligence systems collected enormous amounts of information, but staffs often could not process it and deliver what mattered to soldiers fast enough. The IDF entered Gaza as one of the most technologically advanced militaries in the world, yet it still struggled to align the picture presented by its digital systems with the physical reality faced by soldiers moving building to building through damaged and pulverized terrain.\nThe IDF’s operations in Gaza also showed how quickly military organizations can adapt in combat. Even as heavy fighting continued, Israeli units changed tactics, improved force protection and medical procedures, refined air-ground integration, developed new methods for movement and maneuver, and adapted how they found, entered, approached, and destroyed tunnels. Some of these changes depended on advanced technologies, while others drew on practices and principles that armies have relied on for generations. The IDF experience in Gaza repeatedly showed that, regardless of the technologies available, dense urban combat is still shaped by the physical terrain, the presence of civilians, the immense demands of logistics and engineering, and the stress, exhaustion, and limited situational awareness experienced by soldiers fighting an enemy at extremely close range.\nNo two urban battles are the same and not all lessons are perfectly transferable. Because Gaza possesses characteristics that differ from most other theaters, some lessons in this study are situational, including Israel’s proximity to the battlefield, Hamas’s organizational structure, hurdles to civilian evacuation out of the operational environment, the specific geography of Gaza’s urban and subterranean density, and the political conditions surrounding the war. Despite this, many of the lessons remain highly relevant for militaries confronting combat in large cities, dense littoral corridors, fortified urban zones, or heavily built terrain against adaptive irregular defenders.\nThe lessons provided here are not blueprints for future urban conflicts. Urban warfare is shaped by specifics of context and conditions such as the terrain, enemy, political circumstances, technological capabilities, rules of engagement, and military capabilities involved. Some of the adaptations discussed in this analysis are unique to Gaza, while others highlight challenges that have been regularly seen in cities from Manila to Seoul to Mosul. The conflict in Gaza has made abundantly clear that even the most technologically advanced militaries have significant vulnerabilities to the challenges that have historically shaped urban warfare: diminished freedom of movement, pursuit of situational awareness, close-quarters fighting, fatigued soldiers, cognitive overload, saturated communications, the presence of civilians, concealed enemy fighters, and an ever-changing environment that outpaces command systems.\nJohn Spencer is chair of urban warfare studies at the Modern War Institute, codirector of MWI’s Urban Warfare Project, and host of the Urban Warfare Project Podcast . He served twenty-five years as an infantry soldier, which included two combat tours in Iraq. He is the coauthor of The War for Karabakh: Strategy, Technology, and Victory , author of Connected Soldiers: Life, Leadership, and Social Connections in Modern War , and coauthor of Understanding Urban Warfare .\nThe views expressed are those of the author and do not reflect the official position of the United States Military Academy, Department of the Army, or Department of Defense.",
-      "published": "2026-12-24T16:01:16+00:00",
-      "source": "GN Geopolitics",
-      "sources": [
-        "GN Geopolitics"
-      ],
-      "source_count": 1,
-      "category": "geopolitics",
-      "category_zh": "地缘政治",
-      "stars": 3,
-      "score": 12.9,
-      "is_hypothetical": false,
-      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
-      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
-      "assets": []
-    },
-    {
       "title": "Is Trump’s New AI Chip Law About to Trigger Another US-China Trade War? - Modern Diplomacy",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRjZFTlhGQk9RMG5JdXcyaVVIZUJMa1JwTjJ6TFdjRWpQU1lpNGIzWFZoZmx1MUJtcUpDLVVJUVVFTEN6M1MzUHY2WHBIenNPVGhJSnJFTVR3TzlKOWRhcTNvekEzMll4QnNySkpFV21pY2NRRzgwMDFYT1RFdHRyVGdkTFVPRWNQcS1oSGlIZ2I2aFdEZ055NXNJT0Z3QXEtTU11Tlk1VmZhSzkz?oc=5",
       "summary": "Is Trump’s New AI Chip Law About to Trigger Another US-China Trade War?&nbsp;&nbsp;Modern Diplomacy",
@@ -659,176 +769,6 @@
         "科技股",
         "半导体"
       ]
-    },
-    {
-      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-      "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-      "content": "Image caption, Streets flood in the Howard Beach neighbourhood of New York City.\nWinter storms across the US are wreaking havoc on holiday travel as thousands of travellers face delays, cancellations, and ground stops due to inclement weather.\nMore than 1,200 flights within, into, or out of the US were cancelled on Thursday and more than 6,800 were delayed, according to the aviation tracking service FlightAware.\nSome of the busiest airports on the East Coast, including John F Kennedy International Airport in New York and Newark Liberty International in New Jersey, had ground stops due to high winds.\nThe National Weather Service (NWS) also issued flood advisories for parts of the eastern US, and drivers faced flooded streets in parts of Connecticut on Thursday afternoon.\nFigure caption, US storms continue to bring Christmas travel disruption\nThe NWS issued a flash flood warning for southwestern Connecticut, as well as coastal parts of the state.\nAbout 185,000 customers across the US had lost power as of 20:00 EST (01:00 GMT), according to Poweroutage.us. More than 39,000 customers in Connecticut were experiencing outages along with almost 29,000 in Maine and 12,000 in New York state.\nPower companies Con Edison and PSEG said they brought in extra crews to respond to thousands of outages in across New York and New Jersey.\nDozens of \"seasoned pros\" were working through the night at the Emergency Operations Center in Albany, said New York Governor Kathy Hochul. Officials recommended that residents keep their phones charged and flashlights handy in case the power went out.\nZach Taylor, a meteorologist at the NWS, told the BBC that the US was experiencing a two-sided storm system, with a cold side of the system producing snow, high winds and blizzard conditions in parts of the country and a warm side bringing thunderstorms, heavy rain and potential flooding.\n\"There&#x27;s this warm, moist air that&#x27;s surging from the Gulf up through the East Coast, and then the colder air is racing behind the system,\" Taylor said. \"Those competing air masses are causing all this weather.\"\nThe East Coast endured wet and dreary weather through most of Christmas Eve. New York City&#x27;s Howard Beach neighourhood, a waterfront neighbourhood in the borough of Queens, saw flooding.\nHigh winds also downed trees in Queens and the borough of Staten Island.\n\"If you live in a basement apartment, move to a higher floor ahead of heavy rain and flooding,\" the New York City Emergency Management Department wrote on X.\nNew Yorkers â and the tourists who visit the city for what is usually a picturesque Christmas â endured gusty wind and relentlessly grey skies for most of the day.\nBut the weather&#x27;s biggest impact was on travel, as Americans travelled home ahead of Christmas Day on Friday.\nA Delta Air Lines plane carrying 190 passengers slid off an icy taxiway at Minneapolis-St Paul Airport, which has seen snow and blizzard conditions this week. Authorities reported no injuries.\nJohn Welbes, a spokesperson for the airport, told the BBC that police and firefighters responded to the incident and passengers were escorted back to the terminal in buses.\n\"The airport and Delta are assessing the removal of the plane and towing it,\" he said.\n\"We have been open and taking flights through the snowfall,\" he says. \"The airport was operating when this happened, it has continued to operate since the incident took place.\"\nEarlier this month, the American Automobile Association (AAA) forecast 121.46 million Americans would be travelling at least 50 miles (80km) from their home around the festive period.\nImage caption, People don plastic ponchos to brave the wind in New York City.\nWeather warnings also extended north into Canada, which was bracing for heavy snow in parts of the country.\nEnvironment Canada issued an \"orange\" level winter storm warning for multiple locations within the provinces of Ontario, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Nunavut and Quebec.\n\"Orange\" level alerts indicate severe weather that is likely to cause damage or destruction.\nEnvironment Canada forecast \"persistent blizzard conditions\" for Churchill, Manitoba, with the potential for up to 4in (10cm) of snowfall and \"near-zero visibility.\"\nThere were also warnings of coastal flooding along the BC coast, including in Vancouver, and on the east coast in Nova Scotia.\nToronto, Ontario, experienced strong winds, with gusts of up to 90km/h in areas near the Great Lakes.",
-      "published": "2026-12-25T01:21:15+00:00",
-      "source": "BBC World",
-      "sources": [
-        "BBC World"
-      ],
-      "source_count": 1,
-      "category": "geopolitics",
-      "category_zh": "地缘政治",
-      "stars": 3,
-      "score": 12.7,
-      "is_hypothetical": false,
-      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
-      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
-      "assets": []
-    },
-    {
-      "title": "Not Nvidia. Not Broadcom. Here’s My Top AI Chip Stock to Buy Ahead of 2027 - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTVFmamJFUFJYcmxFanFldDQ5MjQ1elpueThBakxwSVh1UmpyRDJ4OHRlSlc2NEwxLW5QZHB4Qm5RZ2ljTXVBTFZWdmV6WV9aUzJjZFNzZno2X2I0TlhJT2VMYnlfSWhEeGpRQlJuRE1xTHgyS0ZaRU1HdUtHeE40NTNjeDNQelZUa2l1b1l3MGJzdndHTkE?oc=5",
-      "summary": "Not Nvidia. Not Broadcom. Here’s My Top AI Chip Stock to Buy Ahead of 2027&nbsp;&nbsp;Yahoo Finance",
-      "content": "Not Nvidia. Not Broadcom. Here’s My Top AI Chip Stock to Buy Ahead of 2027\nProsper Junior Bakiny, The Motley Fool Thu, December 24, 2026 at 11:20 AM EST • 5 min read\nThe semiconductor industry is at the center of the ongoing artificial intelligence (AI) revolution, since its products are critical for training and deploying sophisticated AI models. Many companies have benefited from the soaring demand for AI chips, including Nvidia (NASDAQ:NVDA) and Broadcom (NASDAQ:AVGO). Both have seen their shares soar since the AI boom started, but while I think they are great stocks to buy for investors focused on the long game, neither would be my top AI chip pick for 2027.\nMissed Nvidia in 2009? This Rare Signal Is Flashing Again. In 2009, a \"Double Down\" signal flashed for a little-known chipmaker called Nvidia. For the first time in years, that same \"Total Conviction\" signal is flashing for a company 1/100th the size of Nvidia. Continue »\nFirst, let&#x27;s give credit where credit is due. No company has been more important than Nvidia in the AI revolution. The company&#x27;s GPUs ( graphics processing units ) have been the defining hardware in the industry so far, and Nvidia boasts what appears to be an insurmountable lead in the GPU market, as well as a wide moat from switching costs. Nvidia also continues to post excellent financial results and surprisingly strong guidance for a company of its size.\nHowever, Nvidia has lost significant market value in recent months, dropping about 44% since early October, as of writing. What happened? The company&#x27;s CEO was embroiled in a scandal. Jensen Huang admitted to having extramarital affairs, including one with Alice Huang (they aren&#x27;t related), a businesswoman who is allegedly a Chinese intelligence asset, and another with a subordinate. Huang initially stepped down as CEO, although the board later reinstated him.\nHuang then had to testify before Congress as lawmakers worried that his relationship with Alice Huang threatened national security. Nvidia isn&#x27;t out of trouble, and it will likely continue dealing with legal and regulatory issues over the next few years. Broadcom isn&#x27;t facing headwinds of this magnitude, and its financial results have been excellent. Broadcom&#x27;s guidance for its next fiscal year is also impressive, particularly for its AI semiconductor business.\nBut as this segment accounts for an increasingly large share of revenue, the company&#x27;s margins could decline, potentially slowing earnings growth. That&#x27;s hardly a death sentence for the stock, but it&#x27;s one of the reasons why some investors are a bit skeptical. Again, my view is that both stocks are buys despite their issues, but here&#x27;s the one AI chip company I&#x27;d buy over both.\nThe market is severely undervaluing this corporation\nMicron Technology &#x27;s (NASDAQ:MU) financial results have been outstanding this year. In the first quarter of its fiscal year 2027, which ended on Dec. 3, Micron&#x27;s revenue increased by 366% year over year to $63.61 billion. The company&#x27;s non-GAAP gross margin was 87%, versus 56.8% in the year-ago period. Micron&#x27;s non-GAAP operating income was $53.2 billion with an 83.6% margin, versus an operating income of $6.4 billion on a 47% margin in the year-ago period.\nMicron&#x27;s non-GAAP earnings per share was $39.93, up 737% year over year. Micron is performing that well because there is currently a shortage of memory chips, which are essential components in AI data centers. Micron, a leader in this market, is benefiting from incredible pricing power as a result. However, some investors worry that Micron&#x27;s tailwind won&#x27;t last that much longer. The stock could fall significantly if the shortage doesn&#x27;t persist and the company loses pricing power, leading to much slower revenue and earnings growth -- or so the argument goes.\nIn fact, Micron&#x27;s shares fell significantly after reporting its blowout fiscal 2027 first-quarter results. That said, these concerns seem to me to be fully priced into the stock already. Micron is currently trading at about 4.9x forward earnings, and its price/earnings-to-growth ratio is a measly 0.09, well below the 1 threshold typically associated with potential undervaluation. Further, Micron has made several moves that should help protect it through the next five years.\nFor instance, the company has signed multi-year strategic customer agreements (SCAs) with various customers. As management points out, some of these extend through the calendar year 2030. Micron also said that if it were to sell its products at the lowest negotiated prices for these SCAs, it would still achieve gross margins above those it has recorded in past cycles. In addition to these SCAs, Micron is developing custom memory chips, tailored to customers&#x27; specific AI computing needs, which could help the company differentiate its products and gain greater pricing power.\nMeanwhile, Micron ended its first quarter with $172 billion in remaining performance obligations. And according to some experts, the memory chip shortage could last at least until 2029. Given all that, Micron looks like a steal. The company&#x27;s outstanding opportunities and dirt cheap valuation make it one of the top AI chip stocks to buy heading into the new year.\nShould you buy stock in Micron Technology right now?\nBefore you buy stock in Micron Technology, consider this:\nThe Motley Fool Stock Advisor analyst team just identified what they believe are the 10 best stocks for investors to buy now… and Micron Technology wasn&#x27;t one of them. The 10 stocks that made the cut could produce monster returns in the coming years.\nConsider when Netflix made this list on December 17, 2004... if you invested $1,000 at the time of our recommendation, you&#x27;d have $349,192 !* Or when Nvidia made this list on April 15, 2005... if you invested $1,000 at the time of our recommendation, you&#x27;d have $866,597 !*\nNow, it&#x27;s worth noting Stock Advisor&#x27;s total average return is 798% — a market-crushing outperformance compared to 203% for the S&P 500. Don&#x27;t miss the latest top 10 list, available with Stock Advisor , and join an investing community built by individual investors for individual investors.\nProsper Junior Bakiny has positions in Nvidia. The Motley Fool has positions in and recommends Broadcom, Micron Technology, and Nvidia. The Motley Fool has a disclosure policy .\nNot Nvidia. Not Broadcom. Here&#x27;s My Top AI Chip Stock to Buy Ahead of 2027 was originally published by The Motley Fool",
-      "published": "2026-12-24T16:20:02+00:00",
-      "source": "GN AI",
-      "sources": [
-        "GN AI"
-      ],
-      "source_count": 1,
-      "category": "ai_tech",
-      "category_zh": "AI/科技",
-      "stars": 3,
-      "score": 12.6,
-      "is_hypothetical": false,
-      "why_important": "科技与半导体龙头动向常带动整个板块情绪。",
-      "possible_impact": "可能影响：科技股 / 半导体 及相关产业链。",
-      "assets": [
-        "科技股",
-        "半导体"
-      ]
-    },
-    {
-      "title": "Finnish president says downed object was likely a Russian cruise missile - AP News",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnUtVWFuX0NueGllZlluVmNpZ1VoZ19uQkVYVXBSMnRYSnNRTVVEajJOU3dqV2NTVUw3SVVfUWFOQWNtbk9RVHBTTUJkSXNIMG5CR3lKNzE0THltaFpSdElyQVU2d24xUjFBYVFMaTlLckY0Zk15UWxaUTVJaG4wbzFFbFhVaWdDRG9BYzNfOWxVMFI1TmVzUVVmNA?oc=5",
-      "summary": "Finnish president says downed object was likely a Russian cruise missile&nbsp;&nbsp;AP News",
-      "content": "",
-      "published": "2026-12-25T12:19:00+00:00",
-      "source": "AP World",
-      "sources": [
-        "AP World"
-      ],
-      "source_count": 1,
-      "category": "geopolitics",
-      "category_zh": "地缘政治",
-      "stars": 3,
-      "score": 12.5,
-      "is_hypothetical": false,
-      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
-      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
-      "assets": []
-    },
-    {
-      "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjZaT19aUWotZWlvS2QtUlNGamt5YVJsWkpHUUE2T3RUY3ZuNUVlcXhRSURFNkhqNXBVeVYtUzBSUFc0Uk5HaUticm5jbVpwOTF1bkZXd0FuRFJDTC1kWkFWNTAwa0JRN0JoREQ2eFZ3SGZ4a2ZZMW5hcGFRbHRjX3FXZElmX0NIN1dEZncwUmZrTzAzUFJYV2ZobnM1Qmo3SDVlX0s1eWctX25TcHZrTmR3?oc=5",
-      "summary": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal&nbsp;&nbsp;Reuters",
-      "content": "",
-      "published": "2026-12-24T17:06:54+00:00",
-      "source": "Reuters World",
-      "sources": [
-        "Reuters World"
-      ],
-      "source_count": 1,
-      "category": "ai_tech",
-      "category_zh": "AI/科技",
-      "stars": 3,
-      "score": 12.4,
-      "is_hypothetical": false,
-      "why_important": "科技与半导体龙头动向常带动整个板块情绪。",
-      "possible_impact": "可能影响：科技股 / 半导体 及相关产业链。",
-      "assets": [
-        "科技股",
-        "半导体"
-      ]
-    },
-    {
-      "title": "King Charles leads royal family to Christmas church service without flu-hit Camilla - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5",
-      "summary": "King Charles leads royal family to Christmas church service without flu-hit Camilla&nbsp;&nbsp;Reuters",
-      "content": "",
-      "published": "2026-12-25T11:37:43+00:00",
-      "source": "Reuters World",
-      "sources": [
-        "Reuters World",
-        "GN Top"
-      ],
-      "source_count": 2,
-      "category": "europe",
-      "category_zh": "欧洲",
-      "stars": 3,
-      "score": 12.4,
-      "is_hypothetical": false,
-      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
-      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
-      "assets": []
-    },
-    {
-      "title": "Japan agrees record $10 bln in US troop hosting payment - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFFvcXM4Y1ZrZC1Cc3hENkF2bktLNjl6amN3bTBZNktZODRUS2tkZjN1UVdGM3BCVDBRNGVkZDctcFNCUTZHX2o0Z0l1dENXTkZGa3M4bEhTMmttMUF6LTJtT1NadVhCMzE1RTBNS2g3WDJDOUNGSUxJN2pnRXZudFlpSW5ZbjNjQTUzQWNfcF9yWXdabzJ3dA?oc=5",
-      "summary": "Japan agrees record $10 bln in US troop hosting payment&nbsp;&nbsp;Reuters",
-      "content": "",
-      "published": "2026-12-25T10:00:59+00:00",
-      "source": "Reuters World",
-      "sources": [
-        "Reuters World",
-        "Al Jazeera"
-      ],
-      "source_count": 2,
-      "category": "europe",
-      "category_zh": "欧洲",
-      "stars": 3,
-      "score": 12.4,
-      "is_hypothetical": false,
-      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
-      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
-      "assets": []
-    },
-    {
-      "title": "Cuba on edge as rumors of potential US military action rattle island - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5",
-      "summary": "Cuba on edge as rumors of potential US military action rattle island&nbsp;&nbsp;Reuters",
-      "content": "",
-      "published": "2026-12-25T00:32:37+00:00",
-      "source": "Reuters World",
-      "sources": [
-        "Reuters World",
-        "BBC World"
-      ],
-      "source_count": 2,
-      "category": "geopolitics",
-      "category_zh": "地缘政治",
-      "stars": 3,
-      "score": 12.4,
-      "is_hypothetical": false,
-      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
-      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
-      "assets": []
-    },
-    {
-      "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
-      "summary": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains&nbsp;&nbsp;Reuters",
-      "content": "",
-      "published": "2026-12-24T21:39:47+00:00",
-      "source": "Reuters World",
-      "sources": [
-        "Reuters World",
-        "GN Markets"
-      ],
-      "source_count": 2,
-      "category": "europe",
-      "category_zh": "欧洲",
-      "stars": 3,
-      "score": 12.4,
-      "is_hypothetical": false,
-      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
-      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
-      "assets": []
     },
     {
       "title": "China's central bank vows to maintain financial market stability - Reuters",
@@ -856,22 +796,65 @@
       ]
     },
     {
-      "title": "U.S. Stocks Climb as Santa Rally Window Opens - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV2QyUHlIaTRfdUYzNWFSWXEzRXFHZXdaM0I3eXZVMm9wNTFydVhMdWdKb3dKYU9VQjRfLWhzM2dQb3pWUGs0OC1FTGF2S2NxZTl3dFh0OGZuMlJiUzN3aldsVGtreHd5VU1aYWxMeW1vMWROZlMwQmNTSUtvblg5d0RmMWtOTXNJMVdTXzZhQURPUQ?oc=5",
-      "summary": "U.S. Stocks Climb as Santa Rally Window Opens&nbsp;&nbsp;WSJ<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zN",
+      "title": "Cuba on edge as rumors of potential US military action rattle island - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5",
+      "summary": "Cuba on edge as rumors of potential US military action rattle island&nbsp;&nbsp;Reuters",
       "content": "",
-      "published": "2026-12-24T18:42:00+00:00",
-      "source": "GN Top",
+      "published": "2026-12-25T00:32:37+00:00",
+      "source": "Reuters World",
       "sources": [
+        "Reuters World",
         "GN Top"
       ],
-      "source_count": 1,
-      "category": "markets",
-      "category_zh": "市场",
+      "source_count": 2,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
       "stars": 3,
-      "score": 12.3,
+      "score": 12.4,
       "is_hypothetical": false,
-      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "EXCLUSIVE: White House hopeful Khanna to propose Medicare for All, tax hikes on wealthy, sources say - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNckpVYjJLWnAxZWdDQktXcTNjMlZqc3c3eGVNamphaEtYOFRxODk4MmRRbS0wckFxNXQ1bDdlLTlucW1zNEdwM0dueHlfZjBfZFEyak9lSnlrZDJmOGV5R25zM28tQS1sYVFCM1BFRDFzLXpzVTFGQVpmeVRNN0lldHJkOXotS2xNR2IwWE5FTDlRTUFiLXpCYkRaMVhxZjNSZklDeW91UkhHUFlCVXVTSkFVd0VEWThPRDhLbnNHOA?oc=5",
+      "summary": "EXCLUSIVE: White House hopeful Khanna to propose Medicare for All, tax hikes on wealthy, sources say&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-24T19:36:17+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World",
+        "GN Fed"
+      ],
+      "source_count": 2,
+      "category": "us",
+      "category_zh": "美国",
+      "stars": 3,
+      "score": 12.4,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
+      "summary": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-24T21:39:47+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World",
+        "GN Markets"
+      ],
+      "source_count": 2,
+      "category": "europe",
+      "category_zh": "欧洲",
+      "stars": 3,
+      "score": 12.4,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
       "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
       "assets": []
     },
@@ -921,27 +904,6 @@
       ]
     },
     {
-      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message - NPR",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kanhoU3ZRZ2Ftc1dEZHI0R3JaT0RmYnJNYUgxRXYzUGI1TWlJQjFablVid01FSGJnYm84R1JtNFpkSnVyZFlaVzNwT3VCMDJoMlhYeDBUMWliT1lHN2l5b0pVUFRycjBudGVubE4tRmVFZC0xWUdtMQ?oc=5",
-      "summary": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message&nbsp;&nbsp;NPR",
-      "content": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.\nPope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message\nPope Leo XIV closes his eyes as he delivers the Urbi et Orbi (Latin for 'to the city and to the world' ) Christmas' day blessing from the main balcony of St. Peter's Basilica at the Vatican, Friday, Dec. 25, 2026.\nVATICAN CITY (AP) — Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.\nVatican's top representative travel to Gaza for Christmas Mass\n\"Let us wake up, let us rise and let us recover our awareness of what it means to be human and to act with humanity,\" Leo told some 25,000 faithful gathered in St. Peter's Square for the \"Urbi et Orbi\" address, Latin for \"To the City and to the World.\"\nThe first American pope decried civilian casualties in Ukraine, insufficient humanitarian aid and recent rains that have worsened the plight of Palestinians in Gaza and the \"seemingly endless war\" in Sudan that has left millions without food or medicine.\n\"The age in which we live, marked by extraordinary technological advances but also by so many contradictions, demands an awakening of our consciences,\" the pope said.\nThe traditional message was less a list of geopolitical crises and more a reminder of where humanity is falling short.\nAfter musician's death, National Opera of Ukraine debuts new ballet\nUsing darkness as a metaphor, Leo deplored violations of international law during many global conflict, the suffering of abandoned children and orphans as well as children denied the right to be born. He also remembered people who are lonely, homeless or have lost joy in life, and criticized capitalism for creating societies driven \"more by the thirst for profit and success than by the desire to build their future together.\"\n\"Yet in the darkness of night, a star shines, inviting us to awaken and look beyond the gloom,\" the pope said, saying that the birth of the infant Jesus revealed the presence of God. \"This is the true light that illuminates the world.\"\nLeo continued the practice of offering Christmas greetings in multiple languages, which he renewed during his first Christmas as pope last year.\n\"Happy Christmas. May the peace of Christ reign in your hearts and in your families,\" he said in a greeting repeated in 10 languages, including Latin.\nFaithful wait for Pope Leo XIV to deliver the Urbi et Orbi (Latin for 'to the city and to the world' ) Christmas' day blessing from the main balcony of St. Peter's Basilica at the Vatican, Friday, Dec. 25, 2026.\nDuring his Christmas Day homily inside St. Peter's Basilica, Leo warned against putting economic interests ahead of human life and highlighted \"the increasingly complex and urgent\" challenges posed by artificial intelligence and a contemporary culture that \"exalts efficiency and individual success.\"\n\"The wars being fought in our world, the injustices that the poor continue to endure, and the violence inflicted on the least among us all have their roots in the failure to recognize the human face, in contempt for the person and in the denial of human dignity,\" Leo said.\nLeo spoke from the central altar beneath the towering bronze baldachin of St. Peter's Basilica, adorned with clusters of poinsettias and garlands of coral, orange and red flowers.\nLeo has identified AI as the biggest challenge facing humanity. In his first encyclical, \"Magnifica Humanitas,\" or \"Magnificent Humanity,\" released in May, he called for robust regulation of AI and urged developers to put the common good ahead of profits.\nNPR does not offer or accept money for coverage or interviews.\nAnyone who makes such an offer or request is not an NPR employee and does not represent NPR.",
-      "published": "2026-12-25T12:21:37+00:00",
-      "source": "GN Geopolitics",
-      "sources": [
-        "GN Geopolitics",
-        "NPR World"
-      ],
-      "source_count": 2,
-      "category": "geopolitics",
-      "category_zh": "地缘政治",
-      "stars": 3,
-      "score": 12.1,
-      "is_hypothetical": false,
-      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
-      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
-      "assets": []
-    },
-    {
       "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases? - Al Jazeera",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQjBYVnRFY2FhVDhxbTZBVzVaSHFncjBIN1EtdWdGaDNyS3lQenJRTHZUX2RRS3hFMVlYRUFKWk9DME1YaklyeDg2dmNnT3ZFWEZRdl90amVsY3ZrLTJQZEdTN3pPYmttamNkLWhDZ2tibG9CM1gzd1NOeGNNVW9DNVN0U3lsamExNTBHcGdwQ2tQUnhkbVRsckhVQVFhYUpfUW52dTNUUVZJdl95TFHSAbMBQVVfeXFMUFduUmNKdEFRZW12bU43d21MR3FMVms2QnJTNmI0QTk1TGNfVVFDaV9TckJ3UFlpLThJNC12Zk1lRWNTTjRHREtzUmpBajhFNml6WUdmOVZiWWpUSlJ4aWJvS0ZJYmpTTS14SFg5UC1VZ3BNWXNpbzlDMnFNbXRsMktuV0hUa1lLYzMyR3RVNXJIcGN3bXYweXFtbEdYTkhoeEJXcXM2SklnWTFSWnI2TEFreEk?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPQjBYVnRFY2FhVDhxbTZBVzVaSHFncjBIN1EtdWdGaDNyS3lQenJRTHZUX2RRS3hFMVlYRUFKWk9DME1YaklyeDg2dmNnT3ZFWEZRdl90amVsY3ZrLTJQZEdTN3pPYmttamNkLWhDZ2tibG9CM1gzd1NOeGNNVW9DNVN0U3lsamExNTBHcGdwQ2tQUnhkbVRsckhVQVFhYUpfUW52dTNUUVZJdl95TFHSAbMBQVVfeXFMUFduUmNKdEFRZW12bU43d21MR3FMVms2QnJTNmI0QTk1TGNfVVFDaV9TckJ3UFlpLThJNC12Zk1lRWNTTjRHREtzUmpBajhFNml6WUdmOVZiWWpUSlJ4aWJvS0ZJYmpTTS14SFg5UC1VZ3BNWXNpbzlDMnFNbXRsMktuV0hUa1lLYzMyR3RVNXJIcGN3bXYweXFtbEdYTk",
@@ -965,75 +927,44 @@
       ]
     },
     {
-      "title": "US LNG Export Records Mount as Global Supply Disruptions Drag On - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRjlzYXNzMUc5RGlYSE92dXphQV8yWlJheklPT044Vkh6QUFIS2haNzNfbENrYVdlcjhqdll4eVBobUVlXzNwb0VpTG1NaDE4WlZkMU5tS0RGSWs1XzIySHR2U1IyclV3NnE5Z3VQRk4tQ3d2T3poekFtSTJpZU9acHM5OVJiSEwycFVOZWRpSWxPSG1Qa1I2TTJMUXZhSWM?oc=5",
-      "summary": "US LNG Export Records Mount as Global Supply Disruptions Drag On&nbsp;&nbsp;Natural Gas Intelligence",
+      "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+      "link": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+      "summary": "Moscow and Kyiv accuse each other of breaches but first of three ceasefires over holiday period largely holdingRussian attacks on Ukraine have killed two people and wounded eight more as Moscow and Kyiv continue to accuse each other of violating the first in a series of 48-hour ceasefire agreements planned for the Christmas and new year period.Th",
       "content": "",
-      "published": "2026-12-24T15:04:00+00:00",
-      "source": "GN Energy",
+      "published": "2026-12-25T11:58:39+00:00",
+      "source": "Guardian World",
       "sources": [
-        "GN Energy",
-        "GN AI"
+        "Guardian World"
       ],
-      "source_count": 2,
-      "category": "energy",
-      "category_zh": "能源",
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
       "stars": 3,
       "score": 12.1,
       "is_hypothetical": false,
-      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
       "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
       "assets": []
     },
     {
-      "title": "Trump Secures 6-Month China Trade Truce. Congress May Have Already Ruined It - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWtCYTE4THZZZkNlajFtdkN0UkFhSU1ud0ZwTlQ3dHRfTjFkWFlFX1UwWGJOQWFjN0dPLVZxRjVEZFhfX2tGRTNvTWZ3b2RiM2p3S0lSSUkzSzY0UkNNWEtuVmZUM3V6QVJNSVF6YXd4N1BFN2RGaUQxd2NlcEwwcFUzTmVoNmJTbEpBM2d2M29NeVdxdzln?oc=5",
-      "summary": "Trump Secures 6-Month China Trade Truce. Congress May Have Already Ruined It&nbsp;&nbsp;Yahoo Finance",
-      "content": "Trump Secures 6-Month China Trade Truce. Congress May Have Already Ruined It\nTrump extended the U.S.-China trade truce six months to July 2027, but Congress's unanimous chip export bill threatens to unravel the goodwill.\nBeijing is weighing an outright ban on certain rare earth exports in retaliation, a move that could jeopardize $6.5 trillion in annual economic activity.\nAllies including the Netherlands, the EU, and Japan object to the bill's push for matching export curbs, and Applied Materials stock fell 7%.\nJust released. Our analysts combed the entire stock market and named the ten best stocks to buy right now, and NVIDIA made the cut. See the other nine names and why NVDA earned its spot. The report is free. See the full list.\nPresident Donald Trump just gave global markets an early Christmas present. On Wednesday, Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer announced a six-month extension of the U.S.-China trade truce, pushing back a Jan. 10 deadline to July 10, 2027.\nSushitsky Sergey / Shutterstock.com The agreement gives American businesses more time to diversify their supply chains while Beijing holds off on implementing tighter rare earth export restrictions. Considering tariffs between the world's two largest economies reached triple digits in 2025, that's a welcome development.\nYet Congress may have already undone much of the goodwill Trump generated. And the consequences could extend well beyond semiconductor stocks.\nThe Export Controls Modernization Act of 2026 passed the House on Monday by a 331-0 vote after clearing the Senate without opposition. The bipartisan legislation targets China's ability to acquire advanced artificial intelligence (AI) chips and the equipment needed to manufacture its own.\nThe bill establishes two tiers of semiconductor export restrictions. While sales of Nvidia 's ( NASDAQ:NVDA ) advanced Blackwell chips would be prohibited to companies inside China, exports of its older H200 processors could still be licensed, subject to 15 days' congressional notification. It also strengthens rules against chip smuggling and Chinese companies accessing restricted processors through overseas cloud providers.\nGranted, Nvidia's latest quarterly earnings showed shipments of Hopper data center chips to China accounted for just $2.4 billion of its $115.8 billion in revenue. It also excluded Chinese data center computing sales from its current guidance.\nYet Trump worries the legislation could hammer semiconductor stocks and reignite a full-scale trade war. Even if he vetoes it, Congress appears to have enough bipartisan support to override him.\nWashington may dominate advanced AI processor design, but Beijing controls many of the materials needed to keep the global technology industry running.\nAccording to the International Energy Agency (IEA), China accounted for the following shares of global production in 2024:\nReuters reported Wednesday that Beijing is considering an outright ban on certain rare earth exports in retaliation for the congressional legislation. It could also restrict foreign-made semiconductor manufacturing equipment containing Chinese rare earth materials.\nSuddenly, the threat isn't limited to how many chips Nvidia can sell to China. It's whether manufacturers can secure the materials needed to produce chips elsewhere, too.\nThe IEA estimates that fully implemented Chinese export controls could jeopardize as much as $6.5 trillion in annual economic activity outside China. Automakers, electronics manufacturers, and transportation companies would be among the hardest hit.\nThe legislation's MATCH Act provisions seek to force trading partners to adopt comparable semiconductor equipment export restrictions.\nThe Netherlands and European Union have condemned the measure as an infringement on their sovereignty, while Japan has expressed similar concerns.\nTheir objections are understandable. Dutch equipment manufacturer ASML Holding ( NASDAQ:ASML ) generated 23% of its 8.4 billion euros in third-quarter system sales from shipments to China, according to its earnings presentation. Meanwhile, Applied Materials ( NASDAQ:AMAT ) stock fell 7% following congressional passage.\nBuilding a coordinated international strategy to counter China's technological ambitions becomes considerably harder when Washington is alienating the very countries whose cooperation it needs.\nInvestors shouldn't mistake a six-month tariff reprieve for a resolution of the trade war. Congress is opening another front in the dispute that could prove more disruptive than tariffs themselves.\nDomestic rare earth producer MP Materials ( NYSE:MP ) offers investors a potential hedge. Its third-quarter production of two key magnet rare earths rose 41% to 1,018 metric tons, according to its earnings report.\nIn short, investors don't necessarily need to abandon AI stocks. Diversifying into the businesses helping reduce America's dependence on Chinese critical minerals, however, could provide some protection against a trade truce that proves considerably shorter than advertised.\nStock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell\n'A Damaged Jensen Is Better Than the Alternative,' Says Dan Ives. NVIDIA Just Fell 5%. Here's What It Means for a 65-Year-Old With $200,000 in NVIDIA\nLutnick Swore He Never Knew Trump Was Trading Nvidia Stock as Commerce Cleared Its China Chip Sales\nContact editorial@247wallst.com for any questions or corrections.",
-      "published": "2026-12-24T14:40:00+00:00",
-      "source": "GN China",
+      "title": "Why The Santa Claus Rally Is Make-Or-Break For The 2026 Stock Market - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSDU4bGN5OV9tcXJrTHRYNmtJVmpTNEJhMkRGS0JRTUlKSl9haWpwNWJKbGdFYV9WNVI2TXQ2cjJUSERkRll2NmlWMVYxd2hnbHNaS1c0bmpINnN2NUlsT3Fua084bGo2dTRTNWYtaUR3VmNEeEZEeV8tZVZOYTh6UTBDNFd0MHM1S0VKUmJaY2V5N2Mybm5McTdiN2RQQ3ljdk5NX205QmhldmNjQS1hOVU1YVFsMjlmZ2xkU1lhUzl0dkZjVUJtMjNBWUhpREVlYzJXYVlyVmZmaXQwcS0yQ09yNA?oc=5",
+      "summary": "Why The Santa Claus Rally Is Make-Or-Break For The 2026 Stock Market&nbsp;&nbsp;Forbes",
+      "content": "",
+      "published": "2026-12-25T13:00:00+00:00",
+      "source": "GN Markets",
       "sources": [
-        "GN China",
         "GN Markets"
       ],
-      "source_count": 2,
-      "category": "us",
-      "category_zh": "美国",
-      "stars": 3,
-      "score": 12.1,
-      "is_hypothetical": false,
-      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
-      "possible_impact": "可能影响：A股 / 港股 / 人民币 及相关产业链。",
-      "assets": [
-        "A股",
-        "港股",
-        "人民币"
-      ]
-    },
-    {
-      "title": "Qnity expands Taiwan footprint to meet AI chip demand ... - eeNews Europe",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYy16T29HMnJiWFhaeE90b2hWcXViOEJnUFA2RkFIZFFqOUJCdktmb2tRWDBWMk41Qlk4Mk96bWlvT01yLTcyc2RFaHpRWGh0VlV3X2lzOGRhUkktdS04eFlvaXB6QWd5NEU0bF9XMHhxMkZCTnkxRWNHU3ZGRnZwVTVaZ05mMENxNFlVaFJxMA?oc=5",
-      "summary": "Qnity expands Taiwan footprint to meet AI chip demand ...&nbsp;&nbsp;eeNews Europe",
-      "content": "",
-      "published": "2026-12-25T09:22:15+00:00",
-      "source": "GN AI",
-      "sources": [
-        "GN AI"
-      ],
       "source_count": 1,
-      "category": "europe",
-      "category_zh": "欧洲",
+      "category": "markets",
+      "category_zh": "市场",
       "stars": 3,
       "score": 12.1,
       "is_hypothetical": false,
       "why_important": "具备一定市场关注度，纳入观察清单。",
-      "possible_impact": "可能影响：科技股 / 半导体 / 台积电 / 亚太市场 及相关产业链。",
-      "assets": [
-        "科技股",
-        "半导体",
-        "台积电",
-        "亚太市场"
-      ]
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
     },
     {
       "title": "Fidelity Survey Shows Americans Are Bullish on the Stock Market for 2027 - Nasdaq",
@@ -1041,6 +972,26 @@
       "summary": "Fidelity Survey Shows Americans Are Bullish on the Stock Market for 2027&nbsp;&nbsp;Nasdaq",
       "content": "",
       "published": "2026-12-25T01:05:00+00:00",
+      "source": "GN Markets",
+      "sources": [
+        "GN Markets"
+      ],
+      "source_count": 1,
+      "category": "markets",
+      "category_zh": "市场",
+      "stars": 3,
+      "score": 12.1,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Market Volatility Is Accelerating as the Year Nears a Close. 3 Consumer Stocks That Have What It Takes to Weather the Storm. - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUWgydzRiakxoRjY4NVI0V0g2N3BkbVBHNUtWRm13dFlBdkR6RjF2OGNTa09faUgyR2ozcl9rRFVEby1FZmZPWGpFQlJnTXBFbW1NSERfamZ1dF95TU9tRmR6cmdJbHVQVVFKcDB5b0pScDdJN2JqWWk3Z3liRjZqQ0xIT0R6RUl2ZHEyYXRTZ2lad21uVXlOWllIYmVCbkVMMlZ6S1h2V3JaZjhKZU9mZ01RbU5TeFg1dHc?oc=5",
+      "summary": "Market Volatility Is Accelerating as the Year Nears a Close. 3 Consumer Stocks That Have What It Takes to Weather the Storm.&nbsp;&nbsp;Nasdaq",
+      "content": "",
+      "published": "2026-12-25T16:50:00+00:00",
       "source": "GN Markets",
       "sources": [
         "GN Markets"
@@ -1081,6 +1032,26 @@
       "summary": "Garmin (GRMN) Laps the Stock Market: Here's Why&nbsp;&nbsp;Nasdaq",
       "content": "",
       "published": "2026-12-24T22:15:00+00:00",
+      "source": "GN Markets",
+      "sources": [
+        "GN Markets"
+      ],
+      "source_count": 1,
+      "category": "markets",
+      "category_zh": "市场",
+      "stars": 3,
+      "score": 12.1,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSGlCRlpvbmtBdHhNR2xvYmQyLTVvcnJTQkZyZVBpUkd1ZXJOY0VPVEdKWWJoaXB2aXo1MC02bzBLRy1tZ1haSGxySW81Rm52a041eUtfY3QwcWpZU1MxcG41WVFjV3pEZ3hXQXVfMlowaC1namNBV0VtQTREc2NyWWVCUFAwWHZSZlRjckhKOHN0VmkxZWpKSk9PMFU0RGE2a2NwWEY4R09QQ0h5NjYwVFBmTQ?oc=5",
+      "summary": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus&nbsp;&nbsp;Nasdaq",
+      "content": "",
+      "published": "2026-12-24T22:08:00+00:00",
       "source": "GN Markets",
       "sources": [
         "GN Markets"
@@ -1183,102 +1154,87 @@
       "assets": []
     },
     {
-      "title": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus - Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSGlCRlpvbmtBdHhNR2xvYmQyLTVvcnJTQkZyZVBpUkd1ZXJOY0VPVEdKWWJoaXB2aXo1MC02bzBLRy1tZ1haSGxySW81Rm52a041eUtfY3QwcWpZU1MxcG41WVFjV3pEZ3hXQXVfMlowaC1namNBV0VtQTREc2NyWWVCUFAwWHZSZlRjckhKOHN0VmkxZWpKSk9PMFU0RGE2a2NwWEY4R09QQ0h5NjYwVFBmTQ?oc=5",
-      "summary": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus&nbsp;&nbsp;Nasdaq",
+      "title": "The North Koreans risking all on the perilous journey to reach South Korea - AP News",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ1hGREVfa3dVTnhxZjBVYS1vbHEwTnA5OUVBWm1Ddy1jUHpoenU1c3V5UlZ0eDY1UXlYTmk4OXdReDBBTU9US19xcC05alFyQVlseUcwckdodXY0a01hOW1seHd4NUdLQUhLWlExNWJvSU95d2VUVFVueU0tZWJBbTFHQjdhdEN0bENoWHpORFJkWW5PODFTalMxS0tBd0U?oc=5",
+      "summary": "The North Koreans risking all on the perilous journey to reach South Korea&nbsp;&nbsp;AP News",
       "content": "",
-      "published": "2026-12-24T22:08:00+00:00",
-      "source": "GN Markets",
+      "published": "2026-12-25T09:58:00+00:00",
+      "source": "AP World",
       "sources": [
-        "GN Markets"
+        "AP World"
       ],
       "source_count": 1,
-      "category": "markets",
-      "category_zh": "市场",
-      "stars": 3,
-      "score": 12.1,
-      "is_hypothetical": false,
-      "why_important": "具备一定市场关注度，纳入观察清单。",
-      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
-      "assets": []
-    },
-    {
-      "title": "Will Stocks Start 2027 Strong? Here's What 25 Years of S&P 500 History Suggests - Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLUdBXzdaaVlsYlNFRnJOMl9zb1RpM0lfM29jYjNGeURxLVp6c091OUs1UG1Talg3YnNac01NXzEzNjllTXF3emdPRUhMdW1hTUZNTW1kZlJpby12WlI5SmtnUnRrdm1yYktWRC1vX3pUUkZKQnNGbkxZOFREbGRpTUZJYjJscVMxNnptRlY0aC1Jc3NNS3AxOWdqZG9jejFVOE5BQ1RITm8?oc=5",
-      "summary": "Will Stocks Start 2027 Strong? Here's What 25 Years of S&amp;P 500 History Suggests&nbsp;&nbsp;Nasdaq",
-      "content": "",
-      "published": "2026-12-24T16:09:00+00:00",
-      "source": "GN Markets",
-      "sources": [
-        "GN Markets"
-      ],
-      "source_count": 1,
-      "category": "markets",
-      "category_zh": "市场",
-      "stars": 3,
-      "score": 12.1,
-      "is_hypothetical": false,
-      "why_important": "具备一定市场关注度，纳入观察清单。",
-      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
-      "assets": []
-    },
-    {
-      "title": "S&P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdUlvM3h3YWNiZE5RUUtCRWxySTRPZVV5RmFmeHNxMUZYQ3NWZjYybnNFdnB5MkVueFczVFRfS05FeUlZUGcwRXA5V2lUak9XdVpoc05tdk13ZFplOEVYWDhWLUdOcDhCYzNFYlNWQXNORVFaM1V5cDN0c04tT29WZFgwRFQ5d3FmZ2diejM5QnR0VDBi?oc=5",
-      "summary": "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today&nbsp;&nbsp;Yahoo Finance",
-      "content": "S&P 500 Takes Off on a Christmas Eve Flight: Stock Market Today\nSanta Clause and his reindeer flying into the mountain sunset. · Kiplinger\nWhen you buy through links on our articles, Future and its syndication partners may earn a commission.\nCredit: Getty Images All 30 Dow Jones stocks were higher on Thursday, and all 11 equity market sectors were in the green, too, as investors, traders and speculators finished a holiday-shortened trading week on joyful and triumphant notes.\nNvidia ( NVDA , +0.7%) led the Dow for much of the abbreviated Christmas Eve session and posted another solid gain despite the fact that Tigress Financial Partners research director Ivan Feinseth cut his 12-month target price on the semiconductor stock from a Wall Street high of $425 to $360 due to ongoing investigations, shareholder litigation, export control legislation and tighter compliance rules.\nAnthropic ( ANT , +2.7%), which was up 10.9% on Wednesday, ended the holiday-shortened week on a two-session winning streak, its market cap getting back above $2 trillion after a steep slide Monday and Tuesday following its addition to the Nasdaq 100.\nGenerac Holdings ( GNRC , +6.4%), meanwhile, was tops among S&P 500 stocks and pushed its year-to-date return above 76% amid management's shift from weather-driven residential sales to AI-driven commercial and industrial backup power.\nBy the closing bell, the blue-chip Dow Jones Industrial Average had added 0.9% to 50,539, extending a 1.9% weekly gain. The tech-heavy Nasdaq Composite was up 0.6% for the day and 1.2% for the holiday-shortened week to 25,187. And the broad-based S&P 500 rose 0.7% and 1.8%, respectively, to 7,430.\nAs James Bianco of Bianco Research notes, the S&P 500 has clawed back more than half of what it lost during its decline from an all-time high of 7,846 on October 6 to its near-term low of 6,893 on December 15.\nWells Fargo Investment Institute global fixed income strategist Tony Miano asks and answers a great question for a holiday-shortened trading day and week: What does the yield curve suggest about the economy?\nAs Miano explains, the difference between the 10-year Treasury yield and the 2-year Treasury yield is a widely followed indicator of economic expectations. An inverted yield curve, where the 2-year yield exceeds the 10-year yield, often precedes recessions .\n\"However,\" Miano cautions, \"the relationship is not perfect, and a curve inversion should not be viewed as a standalone economic forecast.\"\nWant timely stock market news? Sign up for Closing Bell , our free newsletter delivered straight to your inbox at the close of each trading day.\nIndeed, the 10s-2s spread is \"modestly positive\" today and is consistent with continued economic growth. \"Similar conditions accompanied periods of resilient growth,\" he adds, citing the late 1990s.\n\"Nevertheless,\" Miano concludes, \"the curve's shape can reflect several influences beyond growth expectations, including anticipated monetary policy actions and inflation uncertainty.\"\nThe \"Santa Claus Rally\" is also an indicator, as opposed to a trading strategy, as Stock Trader's Almanac editor-in-chief Jeff Hirsch reminds us.\nHirsch, whose father Yale identified the Santa Claus Rally in 1972, also noted that the relevant seven-day period starts today: The last five trading days of the old year plus the first two trading days of the new year.\nWe're talking about the S&P 500, which has gained an average of 1.2% over those seven trading days since 1950. Last year, the S&P slipped 0.1%. As Jeff Hirsch notes, that \"failure\" was followed by a first-quarter geopolitical/energy shock, as well as a fourth-quarter AI meltdown.\nThe indicator also failed in 2024-25, with a seven-day decline of 0.5% auguring a near-bear market amid that April's \"tariff tantrum.\" The S&P 500 rallied to post a 16.4% gain for 2025.\nThe failure was even worse in 2023-24, a 0.9% decline. But the S&P 500 posted a 23.3% gain in 2024, powered by what Hirsh describes as the \"AI Super Boom.\"\nThis could very well be the biggest and best present we could wish for right now: U.S. retail diesel prices have dipped below $5 for the first time since July.\nAccording to data compiled by AAA , diesel averaged $4.9881 per gallon as of December 24. Figures from the Energy Information Administration (EIA) show an average price of $4.786 for the week ending December 21.\nDiesel is a big input cost for farmers, truckers and data centers, where it powers the kind of backup generators Generac is installing at pace.\nIn September, when the per-gallon price reached an all-time high above $6.50, GasBuddy head of petroleum analysis Patrick DeHaan told CNBC higher diesel prices would be a \"silent killer\" of the American economy.\nWell, for today at least, all is calm, and all is bright.\n$100,000 to Invest Next Year? Why I'd Still Put 75% to 80% Into an S&P 500 Index Fund, From an Investing Pro",
-      "published": "2026-12-24T18:11:46+00:00",
-      "source": "GN Markets",
-      "sources": [
-        "GN Markets"
-      ],
-      "source_count": 1,
-      "category": "markets",
-      "category_zh": "市场",
-      "stars": 3,
-      "score": 12.1,
-      "is_hypothetical": false,
-      "why_important": "具备一定市场关注度，纳入观察清单。",
-      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
-      "assets": []
-    },
-    {
-      "title": "FUNDVIEW India's top pension fund shifts investment strategy as bond yields turn attractive - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSHUxMU5HV1RYX0loNGpSTHhZS3JLNlpReWNyclFfTmpVVWNIcDU3VkZhSFNmRGJZOVdwcHRvRVlOUl9zSXprbThPODVpelZycmR0VF8tZWFWMDBNQ0ZDV0dUUlAwVnBJZHhFN2dwMEZjamw0bXZvZ2hwbmNBV3ZKdW9IR3I1aHV4bDBJaGVDMkxVME56R2xyZDMxR3Q1M1N0dDg2M2tuNmlBbzJzWXd4NEtmN3h3TXk1aWViZmFlQ0UxV0E?oc=5",
-      "summary": "FUNDVIEW India's top pension fund shifts investment strategy as bond yields turn attractive&nbsp;&nbsp;Reuters",
-      "content": "",
-      "published": "2026-12-24T14:58:21+00:00",
-      "source": "Reuters Markets",
-      "sources": [
-        "Reuters Markets"
-      ],
-      "source_count": 1,
-      "category": "finance",
-      "category_zh": "全球金融",
-      "stars": 3,
-      "score": 12.0,
-      "is_hypothetical": false,
-      "why_important": "央行与利率相关信息会快速传导到全球资产定价。",
-      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
-      "assets": []
-    },
-    {
-      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-      "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-      "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
-      "content": "Image source, Jakub Porzycki/NurPhoto via Getty Images\nImage caption, Imperial owns brands such as Davidoff, Blu Vapes and Rizla\nBy Daniel Thomas Â  and Â  Jonathan Josephs ,Â  BBC News\nThe board of Imperial Brands, one of the UK&#x27;s largest tobacco companies, has said it is \"minded\" to accept a Â£30bn takeover offer from a US and Japanese consortium.\nThe Bristol-based firm, which owns Davidoff cigarettes and Blu vapes, said it was likely to support the Â£40 per share bid from Altria and Japan Tobacco after rejecting four previous offers.\nIf the deal is confirmed, Imperial would be the latest big company to leave the UK stock market following a string of foreign takeovers this year.\nImperial said a final decision would be made by 15 January allowing time for further talks.\nJapan Tobacco owns brands such as Camel and Benson & Hedges, while Altria makes Marlboro cigarettes in the US.\nThe merger is aimed at creating a bigger company that is better able to compete as smoking rates fall in many countries and tobacco firms focus on alternatives like vapes and nicotine pouches.\nJohn Rishton, chair of Imperial Brands, said the board had engaged extensively with its shareholders and was \"minded to recommend\" the deal.\nHowever, he said any offer would have to \"satisfy deliverability and other criteria\", such as what happens to Imperial Brands&#x27; around 25,000 global employees.\n&#x27;Stop throwing shade&#x27; - the woman trying to stop firms leaving the UK\nImperial&#x27;s share price rose by around 5% on Thursday following news of the potential deal.\nHowever, Susannah Streeter, chief investment strategist at Wealth Club, said the potential loss of such a big company from the UK stock market would be \"another blow to London&#x27;s fortunes\".\nA series of large listed firms have either left the UK or been taken over in the last few years, with some experts warning of an exodus.\nTakeovers this year have included the Â£5.7bn buyout of easyJet by a US private equity company and the Â£9.9bn sale of investment giant Schroders to a US rival .\n\"One of the FTSE&#x27;s great strengths has been its ability to deliver income to investors, with its roster of established companies paying relatively generous dividends,\" said Streeter.\n\"Imperial has been a particularly important part of that appeal. Losing it would leave another hole in the market at a time when London desperately needs to attract and retain big, successful businesses.\"\nIt is not clear Imperial&#x27;s shareholders will accept the latest takeover offer, with some analysts saying the company&#x27;s board should continue to hold out.\nBut Jefferies analyst Andrei Andon-Ionita said the investment bank believes shareholders will support it.\nImage caption, Tobacco firms are focusing on alternatives like vapes as tobacco consumption falls\nThe World Health Organisation says that despite the growing global population there are now 1.2bn tobacco users worldwide, which is down from 1.32bn in 2015.\nIt adds that around 80% of them live in low- and middle-income countries.\nThis, alongside tighter restrictions on consumption in many countries, has been challenging for the tobacco industry, prompting firms to hike prices and focus on alternatives such as vapes.\nThis deal would give both Altria and Japan Tobacco access to new markets and profits to fund those alternatives.\nAltria is currently only in the US but would move into more than 100 other countries, including Germany and France.\nThey are two of Imperial&#x27;s most important markets and have seen slower reductions in the number of smokers.\nJapan Tobacco would get Imperial&#x27;s North America business which would reduce the sting of Russia&#x27;s government seizing its sizeable business there last month.",
-      "published": "2026-12-24T15:28:06+00:00",
-      "source": "BBC Business",
-      "sources": [
-        "BBC Business"
-      ],
-      "source_count": 1,
-      "category": "markets",
-      "category_zh": "市场",
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
       "stars": 2,
       "score": 11.9,
       "is_hypothetical": false,
-      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Refining Stocks Emerge as Oil & Gas’s Cheap Cash-Rich Momentum Leaders Ahead of Earnings - ChartMill",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUGJmdVByMWdGMVQtWmZwUGlQYWpzdGdIelAyaGtCSkZGZWZLQTVmX3B5MnZjdVVMbm8yZUNLaXNRYmtVc2wxV2wxN1EycTA4RldJUnRSaWVzUkdReE8teEFWNVZKNW5semp0MFFfMU1JUUFpR2tRR0JuWE9vX2ExeXdPSEJVUlluQnFLSDVhVVR0d2ZIS21mSXBYYXRZRXhKMzBaaElaeFZ0dGNYOV9rcUlyQUZlMlp3NWU3alVIa3VDVF9rZUZjN0w2TVZ0eWpKX3c?oc=5",
+      "summary": "Refining Stocks Emerge as Oil & Gas’s Cheap Cash-Rich Momentum Leaders Ahead of Earnings&nbsp;&nbsp;ChartMill",
+      "content": "",
+      "published": "2026-12-25T13:35:53+00:00",
+      "source": "GN Energy",
+      "sources": [
+        "GN Energy"
+      ],
+      "source_count": 1,
+      "category": "energy",
+      "category_zh": "能源",
+      "stars": 2,
+      "score": 11.9,
+      "is_hypothetical": false,
+      "why_important": "能源相关事件通常直接影响油价、航运与通胀预期。",
+      "possible_impact": "可能影响：原油 / 能源股 及相关产业链。",
+      "assets": [
+        "原油",
+        "能源股"
+      ]
+    },
+    {
+      "title": "Trump says he likes John McEntee but questions potential 2028 GOP hopeful's position on Iran - AP News",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYjFmMVNNckdFSnJSSkNESEE1VVJMTHhINXM2aTljMDRsa3JLLTlDbkpwZkxWcW9qRzVfOFlUZ095R1NuZlJMbFpFT0ZFR2FmZVRSaVRjbWZ2NkpQWHM3ZDBnYlV1RktoLWZFQ1g4dHZocEpMY2x5VkI3UWtkVnBzMG4yT2d0MHRVYXBDWlRWWmN2R1puSTUzMmFzSlY1U1RO?oc=5",
+      "summary": "Trump says he likes John McEntee but questions potential 2028 GOP hopeful's position on Iran&nbsp;&nbsp;AP News",
+      "content": "",
+      "published": "2026-12-25T02:57:01+00:00",
+      "source": "AP World",
+      "sources": [
+        "AP World",
+        "GN Geopolitics"
+      ],
+      "source_count": 2,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 2,
+      "score": 11.9,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Iran, his watches and 'Home Alone 2.' What Trump told kids and service members on Christmas Eve - AP News",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVG16dVAwMTdEWWpJdUNVZzZUemtXZmFwSmthM1VvU0tHMTlwRGRNZnQ0ai1jUDBDYU5oUlp3Vm5YWTNZRTBhTEM2dVdjazBHTXNPUmpVTGxMWmpJNTlkM3FadlFGT1c4QW4yWllnV3Z1MmhaUHg0WUZ2TVhJRTQtMTdGaUlnc2ZXdzIyaDVUUmN3NVFIUS1B?oc=5",
+      "summary": "Iran, his watches and 'Home Alone 2.' What Trump told kids and service members on Christmas Eve&nbsp;&nbsp;AP News",
+      "content": "",
+      "published": "2026-12-25T01:23:00+00:00",
+      "source": "AP World",
+      "sources": [
+        "AP World",
+        "GN Geopolitics"
+      ],
+      "source_count": 2,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 2,
+      "score": 11.9,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
       "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
       "assets": []
     },
@@ -1326,11 +1282,11 @@
       ]
     },
     {
-      "title": "Column: Peace on Earth won't begin with war on Cuba - Los Angeles Times",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVUZuMzJZUlY4Y2s1b2tRM0x2UmNXMllXeGd2QWI4ZVRrWTZkWjVocUdBa0RnWlAwZlhBWXFUV3VwQ1FjejI4WklVNXJfanpLVXNTamdWQlJUSkpCWFhReDZ4WGRQcGJmMDlqbnRSNHFUNnVnSHVyMUdjRUU3WDgxSjBRZG91YzJtVVJZMF9aeklBaXFwZnc?oc=5",
-      "summary": "Column: Peace on Earth won't begin with war on Cuba&nbsp;&nbsp;Los Angeles Times",
-      "content": "You&#x27;ve gifted this article. Sharing again is free.\nYou can still share this article with a regular link.\nThis is read by an automated voice. Please report any issues or inconsistencies here .\nSee more from the L.A. Times in Google Search. Set us as preferred\np]:text-cms-story-body-color-text\" data-subscriber-content> As the Trump administration seemingly spends Christmas planning for military strikes against Cuba, it’s worth remembering that we don’t have to do this now.\nWe know that because of what happened in 1914, five months into World War I.\n“We were in the front line,” soldier Marmaduke Walkinton told the British Imperial War Museum, holder of the largest collection of letters, photos and recorded interviews with British veterans — including those who were at the Christmas truce of 1914.\n“We were about 300 yards from the Germans. And we had, I think on Christmas Eve, we’d been singing carols and the Germans had been doing the same. Eventually a German said, ‘Tomorrow you no shoot, we no shoot.’ And the morning came and we didn’t shoot and they didn’t shoot. So then we began to pop our heads over the side and jump down quickly in case they shot, but they didn’t shoot. And then we saw a German standing up, waving his arms and we didn’t shoot and so on, and so it gradually grew.”\nBy Christmas morning, the same men who had been trying to kill one another were standing in trenches, trading whatever they had as gifts. It’s one of the most remarkable moments in recorded history. Up and down the Western Front a truce had been called — not by governments, not by generals, but by God.\n“I remember the eerie silence that Christmas Day,” Alfred Anderson told the BBC in 2004 . He was 18 when he entered the war and lived to be 109. “All the explosions stopped. We’d spent two months with the cracking of bullets and machine-gun fire, and sometimes distant German voices — but now it was quiet all ’round. In the dead silence we shouted out ‘Merry Christmas’ — although none of us felt at all merry.”\nThe truce was spontaneous, initiated by the people in the trenches.\nThe call for violence was ordered by those who were not.\nPerhaps this is what led historian Stanley Weintraub, who documented numerous accounts of that Christmas season in his book “Silent Night: The Story of the World War I Christmas Truce,” to write “peace is harder to make than war.”\nClashes between tribes and nations are part of human history, but agrarian societies fought regional wars. The Industrial Revolution made war more destructive and widespread. Now artificial intelligence threatens to make life-or-death decisions even less human. In some ways it seems the more we advance, the further we get from real human progress.\nChristianity has been in Cuba longer than there has been a United States, and in both countries today, about 60% of people identify as Christian. This Christmas, many believers on the island must pray by candlelight — not because of Castro, Eisenhower, Kennedy, Khrushchev or Guevara, but because of the actions of the United States within the past year.\nThe fuel sanctions the Trump administration imposed on Cuba — in an effort to force a regime change — began prior to the war in Iran, which was started, in part, to force a regime change. Today the United Nations says 76% of essential medicines are unavailable on the island and more than 2 million people have gone without reliable water. And instead of lifting the sanctions for Christmas, instead of sending humanitarian aid, preparations are reportedly being made for a military strike.\nWe’ve lacked awareness of the truth that there’s more to this world than genius. That genius, as wonderful as it is, has its limitations because we as a species have our limitations. War is a reflection of those limitations. When we forget just how small we actually are, something unexplainable like a truce during Christmas happens to remind us. For those whose understanding of the island begins with the events of 1959, I’m sure the idea of sending humanitarian aid to Cuba sounds sacrilegious. But for those who remember “love your enemies, and do good, and lend, expecting nothing back; and your reward will be great, and you will be children of the Most High; for he is kind toward the unthankful and evil” … well, religion has nothing to do with how we see the world.\nBesides, the U.S. war on communism is performative. The largest communist nation in the world — China — is now a trading partner, and the leader of Russia, the country at the heart of the 1962 Cuban missile crisis, is supposedly a close friend of the president . The Castro family, the face of the Cuban Revolution, is no longer in power.\nAnd yet the most powerful nation in the history of the world is preparing a Yuletide strike on an island full of civilians, some of whom lack enough food to feed their families.\nIf there is to be peace on Earth, I do not believe this is the way.\nRussia and Ukraine accuse each other of violating Christmas ceasefire\nAn hours-long Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine\nContributor: Trump has no plan for what comes after regime change in Cuba\nViewpoint This article generally aligns with a Left point of view. Learn more about this AI-generated analysis\nPerspectives The following AI-generated content is powered by Perplexity. The Los Angeles Times editorial staff does not create or edit the content.\nThe column argues that the 1914 Christmas truce shows ordinary people can choose peace even when leaders have ordered conflict. It uses that example to contend that war is a political choice, not an inevitability.\nApplying that lesson to Cuba, the piece says U.S. fuel sanctions have worsened shortages of medicine, water and other necessities, and criticizes the prospect of military action against an island’s civilian population.\nThe article frames humanitarian aid and restraint as consistent with Christian teachings about helping even one’s enemies. It also questions whether the stated anti-communist rationale for U.S. policy is consistent with Washington’s relationships with governments such as China and Russia.\nThe Trump administration’s stated case for increasing pressure is that Cuba’s government is authoritarian and poses a national-security threat; it says its policy aims to advance democracy, human rights and free-market reforms. The administration has also said it does not want Cuba to possess weapons that could threaten the United States. [1] [2]\nSome lawmakers and other supporters of tougher policy argue that economic pressure can constrain the Cuban government and promote political change. The Congressional Research Service notes that some supporters acknowledge the measures may cause short-term hardship for ordinary Cubans. [1]\nThe policy’s effectiveness and humanitarian costs remain disputed. The Congressional Research Service says some experts doubt economic pressure alone will bring down the government, while experts, former U.S. officials and Cuban religious organizations have warned of worsening shortages and migration pressures. [1] Trump has said he would decide in the coming weeks whether military action is necessary, rather than announcing a decision to strike. [2]\nGet thought-provoking perspectives with our weekly newsletter.\nBy continuing, you agree to our Terms of Service , which include arbitration and a class action waiver. You agree that we and our third-party vendors may collect and use your information, including through cookies, pixels and similar technologies, for the purposes set forth in our Privacy Policy such as personalizing your experience and ads.\nLZ Granderson is an opinion columnist for the Los Angeles Times. He arrived in 2019 as The Times’ sports and culture columnist and is also a political contributor for ABC News.\nOp-comic: What seven powerful people really want this holiday season\nContributor: Remember those ‘Big Beautiful’ savings?\nContributor: My intergenerational friendship changed how I watch ‘The Holiday’\nBeyond party lines, how CNN’s Elex Michaelson gets the story\nMichaelson looks back on breaking the French Laundry photos that helped fuel the attempted recall of Gov. Gavin Newsom, sizes up Gavin Newsom’s likely presidential run, and explains how persistence (and his mom’s cookies) landed some of his biggest interviews.\nHe was the terror of Lovers Lanes and the darling of intellectuals, the outlaw who wrote bestsellers from his cell in San Quentin while awaiting the gas chamber. Caryl Chessman was never convicted of murder, but his name dominated the debate about capital punishment --and troubled the conscience of California’s Catholic governor.\nOver the last several years, as the war with Russia has intensified, Ukraine has increased its efforts to recruit soldiers from foreign countries, largely from those in Latin America, like Colombia. Thousands of Latino soldiers have enlisted and, if you listen to all four episodes of Call Sign Condor, you’ll meet several of them.",
-      "published": "2026-12-25T11:03:00+00:00",
+      "title": "The Premium Card War Is Coming With a Steep Price Tag for American Express - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVFVpeDRJTU5wTEtuQnJHYTVxdlFTRndyOFNqTERUbHpzQ1VzUzJDR2FmME03RU1GZDRPaGZlVFFkOHNhOEhodnlHaTJ4UmdmbUkySExUV3M5cmxhWHpPSkQxVGljcGxiY0ZMTC1ZbmNsOWZzbWNOdUJqZXpQRjZZZzdvZm1hYXVlN193OEtPR1Iyb0FQdEtWOHZER0hZU2dONkRnckdoWnhiM2dHd3l3Rw?oc=5",
+      "summary": "The Premium Card War Is Coming With a Steep Price Tag for American Express&nbsp;&nbsp;WSJ",
+      "content": "",
+      "published": "2026-12-25T15:19:00+00:00",
       "source": "GN Geopolitics",
       "sources": [
         "GN Geopolitics"
@@ -1340,6 +1296,49 @@
       "category_zh": "地缘政治",
       "stars": 2,
       "score": 11.7,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Trump says he will sign the AI chip bill he warned could start a trade war - The Next Web",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaDdoX3l4NUNSNGxWano1bzdMYjdXN0RRSDhOX2NHNFFMR3JJTzJPRW9BVnNSWVp1a0dzMThJY2UyOTI1elJON2FGSHk2VVBsMl9jZm1CRlFtTmd0NWp4LXdPX1I1MG43ZWZPWE83RmE4ME80WVBtU21zWWx3WDIxWnpFMA?oc=5",
+      "summary": "Trump says he will sign the AI chip bill he warned could start a trade war&nbsp;&nbsp;The Next Web",
+      "content": "President Donald Trump during his visit to China, 19 November 2026\nChina’s commerce ministry has now responded to Trump’s plan to sign the bill. We have added its warning about global supply chains.\nDonald Trump has ended days of doubt over the US chip export bill. He told NBC News by phone on Thursday that he will sign it “soon”, but he did not give a date.\n“I think it’s a bill that can cause lots of problems but I’m going to sign it,” Trump told NBC News.\nThe bill would tighten limits on sales of AI chips and chipmaking tools to China. It has support from both parties. The Senate passed it unanimously, and the House approved it in a 331-0 vote on Monday.\nLater on Thursday, Trump told reporters at Mar-a-Lago that he would read the bill that evening. He also suggested that he would have a say in how it works, ABC News reported.\n“But a lot of the details are up to the president. You know that it says up to the president,” Trump said.\nHe wants to guard America’s “elite chips” and sell “more standard” ones around the world, he said. On Wednesday, he told The Wall Street Journal that the US should shield only Blackwell , Nvidia’s top chip line, and future elite chips.\nThe bill’s text puts export licences in the hands of a Commerce Department official, the under secretary for industry and security. It sorts powerful AI chips into two groups.\nThe official “shall deny” every licence to send the most powerful group, called restricted chips, to buyers in China. That group would include Blackwell, ABC News reported.\nOlder chips such as Nvidia’s H200 could still go to China with a licence. Commerce would have to notify Congress at least 15 days before it approves one. Shipments of a chip to China and Macau could not exceed half of the number sent to US customers.\nFrom 18 months after the bill becomes law, Commerce could change the technical limits that define both groups. It would have to consult Congress first, and the change could not harm national security.\nNvidia said in November that it had stopped licensed sales of its Hopper chips to China. The H200 belongs to that family.\nAt a briefing in Beijing on Friday, Reuters asked whether Trump’s signature would affect the trade truce . The two countries extended it this week to July 2027. Foreign ministry spokesperson Guo Jiakun did not address the truce in his answer, according to the ministry’s transcript .\n“Nobody, not even the U.S. itself, stands to gain from such a regressive and unpopular move,” Guo said of the bill.\nHe urged Washington to halt it. Otherwise, he said, China would respond with “resolute countermeasures”.\nLater on Friday, China’s commerce ministry issued its own statement in Chinese . It said the legislation seriously interferes with other countries’ sovereignty and hurts the stability of supply chains. The spokesperson also described what would follow if it takes effect.\n“[It] will inevitably cause huge shocks and chaos in international industrial and supply chains,” the spokesperson said.\nThe US should bear full responsibility for that, the ministry added. It said China would take firm countermeasures to protect its sovereignty, security, and development interests, but did not name any.\nTrump told NBC News that the US was doing very well with China, and that his relationship with President Xi Jinping was great.\n“I don’t think it’s necessary but I won’t veto it. We can live with it,” Trump said of the bill.\nTrump has until 1 January to act on the bill. Once it becomes law, Washington would have 150 days to check whether its allies’ controls on chipmaking tools match its own. It could extend that deadline once, by up to 90 days.\nThe EU, Japan, and the Netherlands have all objected to the bill . Shares in the Dutch toolmaker ASML closed 1.5% lower on Thursday after Trump’s comments, NBC News reported. Nvidia closed slightly higher.\nGet the most important tech news in your inbox each week.\nThanks! Check your inbox to confirm your subscription.\nBy subscribing you agree to our Privacy Statement .\nGet the most important tech news in your inbox each week.\nThanks! Check your inbox to confirm your subscription.\nBy subscribing you agree to our Privacy Statement .",
+      "published": "2026-12-25T12:03:19+00:00",
+      "source": "GN AI",
+      "sources": [
+        "GN AI"
+      ],
+      "source_count": 1,
+      "category": "ai_tech",
+      "category_zh": "AI/科技",
+      "stars": 2,
+      "score": 11.6,
+      "is_hypothetical": true,
+      "why_important": "含假设 / 演习 / 推测成分，实际落地前影响力有限，已降权。",
+      "possible_impact": "可能影响：科技股 / 半导体 及相关产业链。",
+      "assets": [
+        "科技股",
+        "半导体"
+      ]
+    },
+    {
+      "title": "Trump says Ukraine 'desperately' needs Patriot missiles, Bloomberg reports, gives no details on delivery - The Kyiv Independent",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVmRHeHVRS3kwZ2E5dG1kQjVMSklNNkJXa3JQVDhqN1g1NmxyeDg2M0J1aXdpWTZyX3hqWVp4ZlJpTmk0eWVqYUpQNWswcUtCdUVXS3haWjFDOHcwVVhsX2p1dXZOdjVLQTFRcF9kM2VuNHVOMm5XWWlDV1I5Q0N2Tml4eDBNV3hQNl9DTlRDN3oyR0tFNGthcHJSYzFfcUd4RjVFSVVQY1ZORFJ2Z0xhRVZTNDdNZk54TnBzcTdvZHZ6RDVGMUJ0MA?oc=5",
+      "summary": "Trump says Ukraine 'desperately' needs Patriot missiles, Bloomberg reports, gives no details on delivery&nbsp;&nbsp;The Kyiv Indepe",
+      "content": "War Trump says Ukraine &#x27;desperately&#x27; needs Patriot missiles, Bloomberg reports, gives no details on delivery\nU.S. President Donald Trump calls children as he and first lady Melania Trump track Santa Claus's movements with the North American Aerospace Defense Command (NORAD) Santa Tracker on Christmas Eve at Mar-a-Lago on December 24, 2026, in Palm Beach, Florida. (Joe Raedle/Getty Images)\nU.S. President Donald Trump said Washington would provide Ukraine with Patriot air defense, acknowledging that Kyiv needs the interceptors \"desperately,\" Bloomberg reported on Dec. 25.\n\"We&#x27;re going to help get them some Patriot missiles,\" Trump told a Bloomberg reporter at his Mar-a-Lago estate in Florida. \"They need them desperately.\"\nTrump did not specify how many interceptors Ukraine would receive or when they would arrive. He said the missiles would be sent to Europe and to NATO allies, seeing the alliance paying for them.\nThe announcement came amid months of delays in U.S. Patriot deliveries and a critical shortage of missiles needed to intercept Russian missiles and drones over Ukrainian cities.\nOn Oct. 26, Ukrainian President Volodymyr Zelensky said that Kyiv was waiting for U.S. Defense Secretary Pete Hegseth to approve the delivery of missiles for its Patriot and NASAMS air defense systems.\nPatriot systems are among the few air defense weapons capable of reliably intercepting Russian ballistic missiles, which travel at high speeds and are particularly difficult to shoot down.\nUkraine received an average of 12 Patriot interceptor missiles per month from the U.S. throughout 2026, the Ukrainian president told reporters during a closed-door press briefing in October. Russia launched over 100 ballistic missiles against Kyiv and the surrounding region that month, according to Zelensky.\nPatriot missile deliveries have been lagging amid a global shortage exacerbated further since the U.S. launched its war against Iran .\n‘It’s significant’: Ukraine fears US is withholding allied-funded air defense supplies to pressure Kyiv\nFor a Ukrainian family that lost their home in December, the holiday spirit feels out of reach\nPatriot Air Defense System Air defense Missiles Russia Ukraine United States\nYuliia Taradiuk is a Ukrainian reporter at the Kyiv Independent. She has been working with Lutsk-based misto.media, telling stories of Ukrainian fighters for the \"All are gone to the front\" project. She has experience as a freelance culture reporter, and a background in urbanism and activism, working for multiple Ukrainian NGOs.\nYuliia holds B.A. degree in English language and literature from Lesya Ukrainka Volyn National University, she studied in Germany and Lithuania.\nUkraine&#x27;s veterans affairs minister to resign after announcing plans to join the military, PM says\nIs General Zaluzhnyi finally ready to play his hand?\nSpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use\nUkraine develops new drone to replace China&#x27;s DJI Mavic, Matrice\nUkraine uncovers bribery scheme involving energy infrastructure protection, lawmakers seek minister&#x27;s dismissal\nRussian drone attacks kill 1, injure at least 5 despite ceasefire, officials say.\nThe attack comes amid continued Russian strikes during a temporary Christmas ceasefire negotiated by the U.S.\nRussia reopens, then closes Crimean Bridge to car traffic within hours.\nThe bridge serves as a key supply route for Russian forces in occupied Crimea and southern Ukraine.\nObject shot down in Finnish airspace &#x27;highly likely&#x27; Russian Kh-101 cruise missile, Stubb says.\nWhile Finland currently has \"no reason to believe that this was a deliberate act\" directed against the country, Finland&#x27;s President Alexander Stubb called the incident \"extremely serious and exceptional.\"\nTrump says Ukraine &#x27;desperately&#x27; needs Patriot missiles, Bloomberg reports, gives no details on delivery.\nU.S. President Donald Trump did not specify how many interceptors Ukraine would receive or when they would arrive.\nA lot of Ukrainian books were translated in 2026. Here are 10 you should read\nRussian attacks kill 2, injure 10 across Ukraine despite ceasefire, strike Kherson apartment building on Christmas Eve.\n\"What truce... The whole world can&#x27;t defeat (Russian President Vladimir Putin). He is evil, and he is a liar,\" a Kherson resident said.\nFor a Ukrainian family that lost their home in December, the holiday spirit feels out of reach\nRussia launches 101 attacks on Ukrainian forces despite Christmas ceasefire, General Staff says.\n\"Even under the declared ceasefire, the enemy continues its assaults and attempts to advance,\" Ukraine&#x27;s General Staff said on Dec. 25.\nGeneral Staff: Russia has lost 1,704,626 troops in Ukraine since Feb. 24, 2022.\nThe number includes 1,167 casualties that Russian forces suffered over the past day.\n&#x27;Who cares — it won&#x27;t withstand a missile&#x27;: Law enforcement uncovers alleged corruption in energy protection projects.\nThe investigation comes as Russia continues to target Ukraine&#x27;s energy infrastructure, leaving millions of people vulnerable to power outages during winter.\nTrump&#x27;s Christmas ceasefire faces 1st-day violations as Ukraine reports Russian attacks.\n\"People have been killed and wounded,\" President Volodymyr Zelensky said.\nRussian attacks kill 14, injure 93 across Ukraine over past day, leaving thousands without power on Christmas Eve.\nThe casualties came amid a broader Russian assault on Ukraine&#x27;s energy infrastructure on Dec. 23, which left power supplies disrupted across several regions.\n&#x27;Unique opportunity&#x27; — Europe wants Christmas ceasefire in Ukraine to last beyond holidays.\n\"This ceasefire could be further extended,\" leaders of five European countries and the European Union&#x27;s institutions said.\n&#x27;My name is Hope&#x27; — Inside the Christmas prayers of wartime Kyiv\nRussian missiles flew over Belarus during attack on Ukraine, Kyiv says.\n\"Belarus is an accomplice to Russian aggression against Ukraine, providing its territory and resources for this criminal war,\" Foreign Minister Andrii Sybiha said.\nRussian drone attacks kill 1, injure at least 5 despite ceasefire, officials say\nRussia reopens, then closes Crimean Bridge to car traffic within hours\nObject shot down in Finnish airspace &#x27;highly likely&#x27; Russian Kh-101 cruise missile, Stubb says\nRussian attacks kill 2, injure 10 across Ukraine despite ceasefire, strike Kherson apartment building on Christmas Eve\nA lot of Ukrainian books were translated in 2026. Here are 10 you should read\nIs General Zaluzhnyi finally ready to play his hand?\nTrump&#x27;s peace push is giving Putin more reasons to keep fighting\nUkraine&#x27;s drone chief Magyar on record Russian losses, isolating Crimea, and the future of war",
+      "published": "2026-12-25T12:52:25+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 2,
+      "score": 11.5,
       "is_hypothetical": false,
       "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
       "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
