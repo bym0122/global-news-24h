@@ -1,0 +1,1364 @@
+{
+  "generated_at": "2026-12-28T05:04:01.367803+00:00",
+  "window_hours": 24,
+  "count": 60,
+  "window_start": "2026-12-27T05:03:34.182331+00:00",
+  "window_end": "2026-12-28T05:08:34.182331+00:00",
+  "publication_time_rule": "published only; updated is never used; missing published is discarded",
+  "items": [
+    {
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+      "content": "US President Donald Trump has said he will not sign a bill that would put tighter limits on AI chip exports, calling it \"not necessary\" and arguing that it would do \"serious damage\" to the US-China relationship.\nHe added that he would allow the legislation to move forward without his signature.\nTrump&#x27;s Sunday announcement marks a reversal from his position earlier this week, when he said he would sign the legislation Congress passed in December.\nThe Export Controls Modernization Act was passed unanimously by Congress, with lawmakers saying it would help protect national security and the US technology sector.\nThe legislation consolidates five separate bills into one aimed at restricting the sale of semiconductor chip manufacturing equipment to China and other countries considered American adversaries.\nIt also asks allies to match US action and limit their own exports.\nThe legislation has been criticised by China as \"egregious in nature\", with Beijing warning that it would lead to \"massive disruption and chaos in international supply chains\".\nChina added that it \"will resolutely take countermeasures\" to protect its interests.\nThe president described the bill as \"hostile and insulting\" to China on Sunday in his Truth Social post, in which he also referred to Taiwan as part of China.\n\"Remember, almost all Chips are made in China (Taiwan!),\" Trump said, appearing to refer to Taiwan as part of China, despite Washington&#x27;s longstanding policy of not formally recognising Beijing&#x27;s sovereignty claims over the island.\nChina has long contended that Taiwan is part of its territory. Democratically governed Taiwan has rejected the claim, saying only the Taiwanese people can decide their future.\nTrump argued that the bill would push China to accelerate its own chip-making capabilities to the detriment of the US and would do harm to American workers.\n\"I will allow this misguided Legislation to move forward, but will not sign it, because it is so bad and dangerous for our Country, and its National Security,\" Trump wrote.\nThe president also said the law could risk sparking a broader trade war with China, using Beijing ending a pledge to buy American agriculture exports like soybeans and corn as an example.\n\"Farmers, and everyone else, will be forced to pay a very Big Price,\" he wrote.\nTrump also privately warned lawmakers in a text message that restricting chip exports could make a Chinese attack on Taiwan \"inevitable\", according to reports in the Wall Street Journal and Axios.\n\"Why do we want to pick a fight with China, a fight that could end up, literally, in World War III?\", a message sent on behalf of the president said, according to the reports.\nThe BBC has not verified the authenticity of the messages, but contacted the White House for a response.\nThe European Union (EU) and Japan have also criticised the law.\nEuropean Council President AntÃ³nio Costa said it would intrude on \"autonomous decisions regarding export controls and national security\".\nThe EU Chamber of Commerce in China said the legislation could leave its members facing US penalties for failing to comply and Chinese retaliation for complying.\nThe legislation will have a particular impact on ASML, Europe&#x27;s most valuable company and maker of the most advanced chip-making machines in the world.\nASML said it could \"further disrupt\" global supply chains for chips, exacerbate shortages and negatively impact the US, Europe and other economies.\nThe most advanced of its machines have never been sold to China, but the law will impose restrictions on older machines and their servicing.\nChina warns of global economic chaos over US chip law\nWhy new US chip controls will be all but impossible to enforce\nTokyo, meanwhile, is concerned that the legislation risks \"undermining the premise that each country conducts export controls while exercising its own sovereignty,\" said Japan&#x27;s trade minister Ryosei Akazawa.\nIn addition to restricting AI chip exports, the legislation requires firms to track products to stop chips being smuggled to restricted countries.\nIt was passed following concerns by US lawmakers that chips are being illegally diverted to China after Nvidia boss, Jensen Huang, revealed he had an affair with a businesswoman suspected of being a Chinese spy.\nLawmakers have become increasingly worried in recent weeks about whether America can maintain its edge over China in the rollout of AI.\nThe House of Representatives passed the legislation on 21 December in a 331-0 vote, a day after the Senate unanimously passed the package. This is considered to be a veto-proof majority.",
+      "published": "2026-12-28T04:52:41+00:00",
+      "source": "BBC World",
+      "sources": [
+        "BBC World",
+        "BBC Business",
+        "GN China",
+        "GN AI",
+        "Al Jazeera"
+      ],
+      "source_count": 5,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 4,
+      "score": 17.9,
+      "is_hypothetical": false,
+      "why_important": "被 5 家主流媒体同时报道，且命中高影响关键词，属当日核心事件。",
+      "possible_impact": "可能影响：A股 / 港股 / 人民币 / 科技股 / 半导体 及相关产业链。",
+      "assets": [
+        "A股",
+        "港股",
+        "人民币",
+        "科技股",
+        "半导体"
+      ]
+    },
+    {
+      "title": "Iran prioritises military spending as war squeezes finances - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTkxWY0NoRERBWTNEMUtzVVRWZjZJTXVQMUJaZDdyR1psYWZLdGJobUV4T1o0NURUelk1Q3Q0dkYwTFo3SXZYMWU4UFV3NDE5SXptLVRrWFA2TkNWZHBXZnhyT2FIZVh3QXR1Rk1hWUtnU29DTFlKNjM4Vml4SUVGcVRIUGp5cGpBV3dydGdvWlpSdW9NM0pXUjdxWXZ1cGZjRHhtdTZRV19CQUtZWGQ4?oc=5",
+      "summary": "Iran prioritises military spending as war squeezes finances&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-27T11:50:09+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World",
+        "GN Geopolitics"
+      ],
+      "source_count": 2,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 4,
+      "score": 16.8,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report - The Hill",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOanl4MmNTTkRjNXNtcldNWVEwVnpYUWNkS3l6dldSMGZPZzNlZE8xM3JHMkE0Z1I3SWZjZWtJQldzdGt4Q2hYVHBRalpYY1otZjAyMTYwQmpEeFBmc1d2enExS29ZdkY4ZkxGZXpCem15ZU85bGRMN0FPRnprOHpjaUc2eVotQVBkYTVVaG9zbncwQ0XSAZgBQVVfeXFMUHFsYXdTYkhuWDNBRUxBRy1KOERSX0NCT3BycWRNQ0syUmpnSGNrZzFjb0RKSWt4bFowbEFDTUtncURCZWpjaHBpRDlsOFVpY2V1NGxsd3BiSWh5eERaTWNOZXJSWUlfSndRem5GbVNSU0E1RE52WGRVNGJCdnJLYURDbkd3N3RnSEdfT2xDX003RHJ3N05Ed1c?oc=5",
+      "summary": "Secret Air Force stu",
+      "content": "",
+      "published": "2026-12-27T20:04:00+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics",
+        "GN China"
+      ],
+      "source_count": 2,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 4,
+      "score": 16.5,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响：A股 / 港股 / 人民币 及相关产业链。",
+      "assets": [
+        "A股",
+        "港股",
+        "人民币"
+      ]
+    },
+    {
+      "title": "Russian drone strikes on Ukraine kill one in Kyiv and six elsewhere - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQkJibGZyX0RCeWpXVHpmM2RhRmgzdnFTM0x1YmdrZWtFWGQ0aUhrM2xNbGdTNkNqZms0TkRqd18wdlVRaldwYlpMRDVReHVxQ05rb2lXaUEtTl9QdVU2RHhSRjFoY1JjZElFRFVLb3hqdWNrMXZXdmRWSlU1ZG4xbXpWWE5XREpGb3RGT1NpY0Vlb285M3RtUEVBMWNBR3FfQTZ2cW9PbEx3VzRBWVZrYTkxdlFtWEk0?oc=5",
+      "summary": "Russian drone strikes on Ukraine kill one in Kyiv and six elsewhere&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-28T02:20:01+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World",
+        "AP World",
+        "BBC World",
+        "GN Geopolitics",
+        "GN Top"
+      ],
+      "source_count": 5,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 4,
+      "score": 16.4,
+      "is_hypothetical": false,
+      "why_important": "被 5 家主流媒体同时报道，且命中高影响关键词，属当日核心事件。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ Due to Chip Bill - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOREJRNHRtRFUtZlJPOUI0YUxTTzFaU1RuRkgxQTMzVUhQRlI3MjJZXzAxY2xQVDNtOUFWalZWOWdVR2NrQm5zbmhWeW5fNjZGLThHYWpUd29CVWFMUFNsS21hSUVhNmQ3cW1SNUE4S01ValcyZzhNWUdqZWxTamZYUnJtWGFQMUtRblFCOXJWcXJuV1ZZNlZ4cFdXVEwwV2NsTTRqSGVyOEZYTU1ZWk1VZ2x4UloyOVJ4MFU4dVpqVQ?oc=5",
+      "summary": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ Due to Chip Bill&nbsp;&nbsp;WSJ",
+      "content": "",
+      "published": "2026-12-28T03:54:00+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics",
+        "GN China"
+      ],
+      "source_count": 2,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 4,
+      "score": 16.1,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响：A股 / 港股 / 人民币 / 科技股 / 半导体 / 台积电 及相关产业链。",
+      "assets": [
+        "A股",
+        "港股",
+        "人民币",
+        "科技股",
+        "半导体",
+        "台积电"
+      ]
+    },
+    {
+      "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+      "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+      "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports.",
+      "content": "US flexes its muscle as lawmakers warn not to attack Cuba The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports.\nLawmakers warn Trump not to attack Cuba as US flexes its muscle\nChildren play past a store decorated with an inflatable Santa Claus in Havana, Cuba, Wednesday, Dec. 23, 2026.\nWEST PALM BEACH, Fla. — As questions mount about a possible U.S. military intervention in Cuba, President Donald Trump has continued his extended holiday trip in Florida while repeating what he's said for months: \"We'll see what happens.\"\nScheduled to be away from the White House for 23 straight days — the longest stretch of either of his terms — Trump spent part of Christmas Day at his golf club in West Palm Beach. He was then spotted on its links on Saturday and returned to the club for hours on Sunday.\nThe president has stayed mostly out of sight as Democratic lawmakers — who take over majorities in both congressional chambers in days following sweeping midterm-election wins — have begun publicly warning the administration against military action.\n\"The humanitarian crisis in Cuba must be addressed,\" New York Democratic Rep. Hakeem Jeffries, who is expected to become speaker when Democrats take over the House in January, posted on X . \"A war of aggression is not the answer.\"\nThe U.S. military is conducting maritime and amphibious training exercises in the Caribbean Sea and has announced plans to send additional personnel and resources to the U.S. naval base at Guantanamo Bay .\nCuban President Miguel Díaz-Canel insists his country won't surrender, a less frightening threat since U.S. special operations forces killed 32 elite Cuban bodyguards while seizing Venezuelan President Nicolás Maduro in January — an operation Trump oversaw while at his Mar-a-Lago estate in Florida, like he is now.\n\"We are fully aware of the challenges we are facing and the latent danger of aggression against the country — a scenario for which we have been preparing — because there will be no surrender and no surprises here,\" Díaz-Canel said Saturday, according to the Communist Party newspaper Granma.\nRelations between the countries have reached their lowest point in decades since the Trump administration added sanctions to a decades-old commercial embargo and imposed sweeping energy and financial restrictions that have blocked nearly all oil imports to Cuba.\nA man walks in front of the Capitol building while a newlywed couple has their photo taken in front of it in Havana, Friday, Dec. 4, 2026, after leaflets calling for free elections and free speech were dropped from the air.\nAuthorities in the Dominican Republic on Saturday seized 70,000 gallons of diesel from a ship headed to Cuba — heeding the Trump administration threats on other countries not allowing fuel onto the island.\nAny military action would be the most direct confrontation between the U.S. and Cuba since the failed Bay of Pigs invasion in 1961. That saw 1,400 CIA-trained Cuban exiles attempt to topple Fidel Castro, whose forces crushed the incursion within three days.\nU.S. and Cuban personnel also clashed on the Caribbean island of Grenada when American forces invaded in 1983. Dozens on both sides were killed.\nTrump says Cuba can't have 'potentially offensive' weapons\nTrump said Thursday that Cuba was \"a failed nation,\" repeating a similar line he's used for most of the year, and said again that Secretary of State Marco Rubio was speaking to Cuban leaders.\nRubio is the son of Cuban immigrants and hails from South Florida, the epicenter of the island's anti-communist exile community in the U.S.\nPresident Donald Trump accompanied by Secretary of State Marco Rubio, right, speaks during a news conference at the G20 Summit in Doral, Fla., Tuesday, Dec. 15, 2026.\n\"He speaks the language and he speaks the language in two ways — both language and attitude,\" Trump said. He also appeared to offer a new wrinkle, saying the U.S. doesn't want Cuba \"to have weapons.\"\n\"We don't want them to have military where there's any threat — even a small threat to the United States,\" he said, and that, \"They can't have anything that's even potentially offensive.\"\n\"We'll be seeing what happens with Cuba over the next period of time,\" Trump added.\nSince Maduro's capture, the president has been consistently inconsistent.\nHe's frequently toggled between suggestions that Cuba's government is weak enough to fall on its own and openly musing that he may finally be the U.S. president to settle Washington's problems dating to Castro's 1959 revolution.\nThe day before the U.S. war in Iran began in February, Trump praised the possibility of a \"friendly takeover of Cuba\" amid talks with Havana.\nBy May, however, U.S. officials said the U.S. wasn't looking at imminent military action despite Trump's threats that \"Cuba is next.\" Subsequently, U.S. and Cuban officials said CIA Director John Ratcliffe met with Cuban officials including the grandson of the island's former president, Raúl Castro, during a high-level visit to the island.\nFidel Castro ceded power to his younger brother Raúl Castro years before dying in 2016. Díaz-Canel succeeded the younger Castro as president in 2018.\nRaúl Castro , 95, has been charged in a U.S. indictment with murder and other crimes for his alleged role in the downing of two civilian aircraft operated by Miami-based exiles in 1996 off the Cuban coast, charges seen by some as precursors to Maduro-style action against him.\nNPR does not offer or accept money for coverage or interviews.\nAnyone who makes such an offer or request is not an NPR employee and does not represent NPR.",
+      "published": "2026-12-27T21:12:10+00:00",
+      "source": "NPR World",
+      "sources": [
+        "NPR World"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 15.5,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响：原油 / 能源股 及相关产业链。",
+      "assets": [
+        "原油",
+        "能源股"
+      ]
+    },
+    {
+      "title": "Iran says it will continue nuclear activities 'stronger than before' - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5",
+      "summary": "Iran says it will continue nuclear activities 'stronger than before'&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-27T14:09:41+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World",
+        "GN Geopolitics",
+        "CNBC Top"
+      ],
+      "source_count": 3,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 15.4,
+      "is_hypothetical": false,
+      "why_important": "多源确认（3 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Stocks hesitant as US bill to curb China's chip access casts shadow - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+      "summary": "Stocks hesitant as US bill to curb China's chip access casts shadow&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-28T01:09:39+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World",
+        "GN AI",
+        "GN Top"
+      ],
+      "source_count": 3,
+      "category": "markets",
+      "category_zh": "市场",
+      "stars": 3,
+      "score": 15.3,
+      "is_hypothetical": false,
+      "why_important": "多源确认（3 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响：A股 / 港股 / 人民币 / 科技股 / 半导体 及相关产业链。",
+      "assets": [
+        "A股",
+        "港股",
+        "人民币",
+        "科技股",
+        "半导体"
+      ]
+    },
+    {
+      "title": "Worried About a Stock Market Crash? These 2 Dividend Kings Have Raised Their Payouts Through Every Downturn Since the 1970s. - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVmt2R3pNbWxJS1JoU0hoRWMxUWs0UlhqVlpTY2xDYWhsWmlHUmZmY3lIX3d0RVl1ODJPZXBRVUxfc3JJcFVhVnl1MGxPcHZGSDJSUDNWSTdkSWtFUWdMYVBleGcxU1JpMmlfc3VrMjVnRm9aUm1JOVZJdDNhY0tmSG81NnRkdS1zZDZFZG1JbFlmZzY4Q3RhUDNNR1lyc2lubE51WUVLbE1xQkJRNVlYb0RBNjdFLU1ObVdjQU1n?oc=5",
+      "summary": "Worried About a Stock Market Crash? These 2 Dividend Kings Have Raised Their Payouts Through Every Downturn Since the 1970s.&nbsp;&nbsp;Nasdaq</f",
+      "content": "",
+      "published": "2026-12-27T16:02:00+00:00",
+      "source": "GN Markets",
+      "sources": [
+        "GN Markets"
+      ],
+      "source_count": 1,
+      "category": "markets",
+      "category_zh": "市场",
+      "stars": 3,
+      "score": 15.2,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement - AP News",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjUtS3hrMmkzZVNaWWRjNUFuX3YtN0U0QUxpaTZJMzJ5Mlh3VVhXRDYwZzBEekE4RnFpN1pWZGYtN1lrNW1GQk9sVmFHTWNXbWpCS3NpV1Y3bVlrWExQaHNoTkhVRzBmSmpLVzFXY2tHUkR4a0p0RzNxRUZQQ01QeWdRNGNoT0pBSnV3UEJiajB2MjhxZnhGN2xVR01lYjMx?oc=5",
+      "summary": "Israeli protest against new government turns violent as Eisenkot warns against incitement&nbsp;&nbsp;AP News",
+      "content": "",
+      "published": "2026-12-27T16:29:10+00:00",
+      "source": "AP World",
+      "sources": [
+        "AP World",
+        "GN Top"
+      ],
+      "source_count": 2,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 15.1,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZHlhSUtjeFNpdk1Yb2VOYmJ4STZjMXNRS2hXcnJlbnJZczV6SDBkQnRoMU1aZE9RVlhETmVBY09nVDNhMXZjdzQ0clRVV3V1TFJfeHYzai1hdV9LemJuVWlNZW05dERISUJXb2Vqakc1eTVXaXVHZHRqWFlmSEJnZTNUWUVqTG5ZUXE4Ny1jbTVTcDVCaUZsMWszQkRuNTlFSGtfMm5WQ3NjYUdsVmZ1eNIBtgFBVV95cUxOaFdjMjZlWWtmYVRSQjY2RWM3WElraXRhU2U0V1h6UmVSbmt0US1PbUpQUU1FcTBidFh5V1U0dFJxYllxbzd5MkNfVkw3Szg4Zk1zR0dCV2RBenRyTGFINmpXV1lDQzU4cF9DVVMydzBfcG9ISTdhdmRvdnVBZk9kZ2V2MmZDeEJ3azBnLWlvLXBKTGtrVE9EcmN3Q1l0LWNRUmVoYVY2b0p5WjMxYVljQmQ2Z2JPUQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQZHlhSUtjeFNpdk1Yb2VOYmJ4STZjMXNRS2hXcnJlbnJZczV6SDBkQnRoMU1aZE9RVlhETmVBY09nVDNhMXZjdzQ0clRVV3V1TFJfeHYzai1hdV9LemJuVWlNZW05dERISUJXb2Vqakc1eTVXaXVHZHRqWFlmSEJnZTNUWUVqTG5ZUXE4Ny1jbTVTcDVCaUZsMWszQkRuNTlFSGtfMm5WQ3NjYUdsVmZ1eNIBtgFBVV95cUxOaFdjMjZlWWtmYVRSQjY2RWM3WElraXRhU2U0V1h6UmVSbmt0US1PbUpQUU1FcTBidFh5V1U0dFJxYllxbzd5MkNfVkw3Szg4Zk1zR0dCV2RBenRyTGFINmpXV1lDQzU4cF9DVVMydzBfcG9ISTdhdmRvdnVBZk9kZ2V2MmZDeEJ3azBnLWlvLXBKTGtrVE9EcmN3Q1",
+      "content": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats\nBipartisan lawmakers are recoiling from a potential war with Cuba, as President Donald Trump continues to escalate threats against the Caribbean nation.\nTrump has dangled the prospect of military action against Cuba, a longtime U.S. adversary, for months.\nDemocrats, who will assume power in the House and Senate next week, have said they would forcefully push back on any new military conflicts as the war with Iran nears its one-year mark.\nRep. Jonathan Jackson (D-IL) (C), accompanied by Rep. Al Green (D-TX) (2nd-R) and faith leaders, speaks during a news conference and prayer vigil on Cuba outside the U.S. Capitol Building on December 22, 2026 in Washington, DC. Participants urged the Trump administration to pursue diplomacy rather than military action toward Cuba.\nBipartisan lawmakers are recoiling from a potential war with Cuba , as President Donald Trump continues to escalate threats against the Caribbean nation.\nTrump has dangled the prospect of military action against Cuba, a longtime U.S. adversary, for months. Recent aircraft and warship movements to the Caribbean have sparked speculation that the president could soon order an assault.\nTrump on Sunday escalated his rhetoric further, suggesting that an action could be imminent.\nAI chip export control bills up for House vote in Nvidia scandal&#x27;s wake\nTimothée Chalamet draws praise from Dems after his &#x27;SNL&#x27; call for AI guardrails\nAnnual defense bill fails for first time in over six decades\nDemocrats disagree on how urgently to pursue Medicare for All, CNBC survey finds\nCommerce blacklists Megaspeed Indonesia, other entities after Lutnick hearing\n\"We have a chance to free Cuba,\" Trump said in an interview with Fox News. The president also reportedly said its communist-led government is building more drones and missiles across the country.\nThe potential military action comes a week before Democrats assume control of the House and Senate. Democrats ran opposed to the Iran war, which Trump started last February.\n\"Wars of choice have consequences even ones against small countries like Cuba. Men and women in uniform will die. Innocent civilians will die,\" said Sen. Ruben Gallego , D-Ariz., in a social media post. \"There are lot of key board warriors that haven&#x27;t seen or felt it first hand. It is not worth it for a war of choice.\"\n\"Cuba&#x27;s communist regime jails critics, silences the press, and lets its people go hungry. It must end,\" said Democratic Rep. Josh Gottheimer of New Jersey, a moderate. \"But with no imminent threat to Americans, the answer is economic and diplomatic pressure, not military force.\"\nSome Republicans, too, have demanded more from the administration if it is going to launch military action against Cuba.\n\"A preemptive attack on Cuba should be approved by Congress unless there is an imminent threat to the United States,\" said Sen. Bill Cassidy , R-La., who will leave office in January after losing his primary to a Trump-backed challenger. \"There has been zero effort to make the case that Cuba represents a significant national security risk to the U.S.\"\nSen. Rand Paul , R-Ky., who has opposed the Iran war, said on social media: \"Can we not start a new war please, some of us are still trying to stop the last one.\"\nThe Wall Street Journal reported on Wednesday that Trump is considering options, including proposals that involve killing or capturing senior political leaders in Cuba or an assault on some of its military defenses.\nChoose CNBC as your preferred source on Google and never miss a moment from the most trusted name in business news.",
+      "published": "2026-12-27T22:45:36+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics",
+        "CNBC Top"
+      ],
+      "source_count": 2,
+      "category": "ai_tech",
+      "category_zh": "AI/科技",
+      "stars": 3,
+      "score": 14.6,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响：原油 / 能源股 及相关产业链。",
+      "assets": [
+        "原油",
+        "能源股"
+      ]
+    },
+    {
+      "title": "US Air Force entered Iran war short-staffed, burned through munitions, probe said to find - The Times of Israel",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3lUQlNMMTBRNC1SUEp4UVI0Q05WWkp3QnVwUmtIOWhCdzIxOXZycUtvOE01VWRTV3ZnMXp4c3VxV1AzYkZDX0RBRnppc200Wkg2SFA0ZmRTQWU4NV9aNEpnSGt1YW1kejMwOTg0VWc0bDlZZ3FDN2VCZFZweDZpTzRNNmZtM1JoV1I5RHU0MjZxem9GbWtUUmF0VjhfUy1XTl9fTF9yM3pFOW55eTJfN2JUVmdyUGhFcnfSAb8BQVVfeXFMUC1rZHRmODFLZkdPM1lGVUZzNzlyLW9pUVhMazRKdUFFV0FsNHpQc1phUGdUcHVJZEZnVlJ0bkY1SG13YzkwWWxQWHBfUEQxTjROMWc0Y2VEWFQ5LVJGZ2VVSTdFbjhMMzh1X0hzeHlkUkxsWUE5SUhDUWFpMHdhRk5ZRF9ZNC1BNnl4WTZmN1k4dHNhSUtURjNBTlJXODFHOUpsd0pCNGE0SnlKUUpmSXZ2NG5KNDVjWHR1WVJTdlk?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3lUQlNMMTBRNC1SUEp4UVI0Q05WWkp3QnVwUmtIOWhCdzIxOXZycUtvOE01VWRTV3ZnMXp4c3VxV1AzYkZDX0RBRnppc200Wkg2SFA0ZmRTQWU4NV9aNEpnSGt1YW1kejMwOTg0VWc0bDlZZ3FDN2VCZFZweDZpTzRNNmZtM1JoV1I5RHU0MjZxem9GbWtUUmF0VjhfUy1XTl9fTF9yM3pFOW55eTJfN2JUVmdyUGhFcnfSAb8BQVVfeXFMUC1rZHRmODFLZkdPM1lGVUZzNzlyLW9pUVhMazRKdUFFV0FsNHpQc1phUGdUcHVJZEZnVlJ0bkY1SG13YzkwWWxQWHBfUEQxTjROMWc0Y2VEWFQ5LVJGZ2VVSTdFbjhMMzh1X0hzeHlkUkxsWUE5SUhDUWFpMHdhRk5ZRF9ZNC1BNnl4WTZmN1k4dH",
+      "content": "",
+      "published": "2026-12-27T20:49:00+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 14.6,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响：美债 / 美元 / 美股 及相关产业链。",
+      "assets": [
+        "美债",
+        "美元",
+        "美股"
+      ]
+    },
+    {
+      "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
+      "link": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+      "summary": "Abu Issa killed in first such strike on a senior Hezbollah figure under Israel’s new leadershipThe Israeli military killed Hezbollah’s military ⁠commander south of Beirut, the Iran-backed militant group said on Sunday, the first such strike on a senior Hezbollah figure under Israel’s new leadership.Saturday’s ⁠strike in the Mount ⁠Lebanon area ​was the closest to the capital, Beirut, since Israel and Lebanon agreed to a US-brokered ceasefire in June. <a href=\"https://www.the",
+      "content": "",
+      "published": "2026-12-27T05:40:00+00:00",
+      "source": "Guardian World",
+      "sources": [
+        "Guardian World"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 14.5,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Oil Edges Lower With Hormuz Flows and Tanker Attacks in Focus - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNTZhOGN3c0IxbjhpRU1NX3R3M2IwWGRMS2M2UGNTQnFFTGJLNjZyOGszSG9wYXgwUkZZbENJQVpBUmJoZXhMWDBReXE0emhqbXo4bkNqd1hxTzdtLWRvTkhqTWtKRGVmdGZwWU4zcUt4RXNDenNkM0ZMaDY1Si1VYmdpelBEWHhkSVEtOU9oTkUzQnpuM2o2UWRGZTBPQQ?oc=5",
+      "summary": "Oil Edges Lower With Hormuz Flows and Tanker Attacks in Focus&nbsp;&nbsp;Bloomberg.com",
+      "content": "",
+      "published": "2026-12-28T03:09:00+00:00",
+      "source": "GN Energy",
+      "sources": [
+        "GN Energy"
+      ],
+      "source_count": 1,
+      "category": "energy",
+      "category_zh": "能源",
+      "stars": 3,
+      "score": 14.4,
+      "is_hypothetical": false,
+      "why_important": "能源相关事件通常直接影响油价、航运与通胀预期。",
+      "possible_impact": "可能影响：原油 / 能源股 / 油运 及相关产业链。",
+      "assets": [
+        "原油",
+        "能源股",
+        "油运"
+      ]
+    },
+    {
+      "title": "Four oil tankers struck by naval mines near Strait of Hormuz: Iran - Türkiye Today",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUFhnT1hVRlVtNkVyZUhYZ3liMWpydm9tSU1QQ01FZ05QWHc2WGNidzZvQ1o0M3ZmeFFBZWRjR0tPSmQ2QV9leEY5T1JRQ09pbU1relQwNDIxWHhZNGlqUG5pRFVHbV94b00wcG0zLU1SLU5KVU1OS2JkRlFNbXg0ZUk1RmI4RzRPdm9rc2Nfb0xjamNmVkx3MnV3ZlAySGpMSlNzWGQwQmVRSDQwRkhjeGVQT0Y?oc=5",
+      "summary": "Four oil tankers struck by naval mines near Strait of Hormuz: Iran&nbsp;&nbsp;Türkiye Today",
+      "content": "Four oil tankers struck by naval mines near Strait of Hormuz: Iran - T&#xFC;rkiye Today\nFour oil tankers struck by naval mines near Strait of Hormuz: Iran\nVessels transit the Strait of Hormuz off Bandar Abbas in southern Iran on Aug. 10, 2026. (AFP Photo)\nI ran said Sunday that four oil tankers were struck by naval mines near the Strait of Hormuz, with two vessels catching fire, as the Islamic Revolutionary Guard Corps (IRGC) warned ships against using alternative routes through the strategic waterway.\nThe IRGC reported that two tankers had been hit by explosions west of the strait, north of Oman's Umm al-Ghanam Island, accusing both vessels of involvement in oil smuggling.\nThe announcement followed an earlier statement by Iran's military that two other tankers had caught fire after striking a naval mine east of the Strait of Hormuz.\nNeither the IRGC nor the Iranian army identified the vessels or provided information about possible casualties or the extent of the damage.\nCommercial vessels are seen anchored between Iran’s Qeshm and Larak islands amid disruptions to maritime traffic in the Strait of Hormuz, Iran on Sept. 11, 2026. (AA Photo)\nIran warns vessels against alternative Hormuz shipping route\nIn its statement, the IRGC accused the two tankers struck west of the strait of participating in \"oil smuggling activities.\"\nThe force warned that ships attempting to cross the Strait of Hormuz through an alternative southern route would face punitive measures.\nIt also said such measures would not necessarily be limited to the locations where alleged maritime violations occurred.\nEarlier Sunday, Iran's army said two oil tankers had entered a restricted area east of the strait despite previously issued warnings and maritime regulations.\nAccording to a statement carried by Iran's official IRNA news agency, both vessels caught fire after striking a naval mine.\nThe Iranian military did not identify the ships or provide further details about their condition.\n2 oil tankers explode after hitting mines in Strait of Hormuz, Iran says\nIran claims 4 more tankers hit mines near Strait of Hormuz\nStrait of Hormuz tensions continue amid US-Iran conflict\nThe Strait of Hormuz, connecting the Gulf to the Gulf of Oman, remains a major point of confrontation between Washington and Tehran.\nThe U.S. has maintained a naval blockade on Iran for months, while Tehran has targeted vessels attempting to navigate the waterway outside its designated shipping route.\nThe maritime tensions follow the outbreak of war on Feb. 28, when the U.S. and Israel launched military attacks against Iran.\nTehran retaliated with strikes targeting Israel and U.S. military facilities in Arab countries.\nWashington and Tehran signed a framework agreement in June, but implementation stalled over disagreements concerning freedom of navigation through the Strait of Hormuz.\nFighting has continued intermittently since July despite diplomatic efforts to end the conflict.\nThe latest reported tanker incidents come as disputes over maritime access and shipping restrictions remain unresolved.\n2 oil tankers explode after hitting mines in Strait of Hormuz, Iran says\nIran claims 4 more tankers hit mines near Strait of Hormuz\nIran condemns Israeli killing of Hezbollah military commander as 'terrorist act'\nIsraeli minister accuses Netanyahu of 'setting Tel Aviv ablaze' amid unrest",
+      "published": "2026-12-27T14:35:21+00:00",
+      "source": "GN Energy",
+      "sources": [
+        "GN Energy"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 14.4,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响：原油 / 能源股 / 油运 及相关产业链。",
+      "assets": [
+        "原油",
+        "能源股",
+        "油运"
+      ]
+    },
+    {
+      "title": "Two violating oil tankers blast in Hormuz after hitting mines - Mehr News Agency",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY09HT0JLSUtTZk9pNktkMTZGdDhwQ0JoeDJDNkZwMFgzMjZCME5vaDJPRTUtRUxxUkhxVjJjU0k5UWwwTUJMMG9kZmRjSExScGNTc1d5SEQ4XzhabDg1NW1pU180NWdYTXhpRnJORDNKaUhfa0ZlLU9qWTlrWHhzNTBMdGpLNUphaEE2dFc5bXg5UEF5QWQwMndxVHFKZw?oc=5",
+      "summary": "Two violating oil tankers blast in Hormuz after hitting mines&nbsp;&nbsp;Mehr News Agency",
+      "content": "Two violating oil tankers blast in Hormuz after hitting mines\nTEHRAN, Dec. 27 (MNA) – Islamic Revolutionary Guards Corps (IRGC) Navy Force has said two non-compliant oil tankers, involved in smuggling crude oil through ship-to-ship (STS) transfers exploded and caught fire early Sunday after striking sea mines.\nOne of the violating vessels was exploded in north of Ghanam Island, while the other vessel blasted in the west part of the strategic Strait of Hormuz, the Public Relations Office of the IRGC Navy added.\nIn an explicit warning to vessel owners and commanders of the vessels, the IRGC Navy Force declares that any attempt to transit the unauthorized routes in the strategic Strait of Hormuz, without coordination with the IRGC Navy’s traffic control center, will be met with decisive action. The scope of addressing maritime violations will not be limited to the geographical location where the violation occurred.\n4 non-compliant oil tankers explode in Hormuz after mines hit\nAdmiral Bemani warns against unauthorized passage in Hormuz\nYet two violating tankers explode in w Hormuz after mines hit\nTwo violating oil tankers hit mines in Strait of Hormuz\n2nd non-compliant oil tanker blasts in east of Hormuz Strait\nYet another violating oil tanker catches fire in east Hormuz\nNuclear talks btw Iran, US have reached an impasse: Ulyanov\nParl. approves PTA bill btw Iran, Oman to ease mutual trade\nNATO’s all air defense sys. used to intercept Iran missiles\nIran to unveil up to 25 nuclear achievements by 2028\nRezaei, Amiri discuss Iraq political developments, Resistance\nThreats, killing, crimes to bring enemies closer to their end\nEnemy’s pressures caused to manage problems effectively\nIran-Iraq targeting $20b annual trade turnover: Chairman\nIran's policy of developing nuclear weapons remain unchanged\nIran may launch preemptive operation to break blockade\nWorld should say goodbye to oil if war on Iran resumes\nWorld closer than ever to nuclear disaster, Kuznick warns\nTrump can't win Iran war through battlefield or formal deal\nRepetition of a failed strategy adopted by US against Iran\nThe erosion of US naval power in a war with no clear end\nIran marks Father's Day on Imam Ali (AS) birth anniversary\nWar on Iran: implications for Trump's allies in Latin America\nReality behind West's claims on women's rights advocacy\nTFG mandates ROI-driven growth and financial discipline\nIsraeli strikes in Gaza kill at least 5 Palestinians\nPublic gatherings in Iran foil enemy plots: Intelligence Min.\nTop Iranian general reacts to Hezbollah lead commander death\nIOC president sends New Year greetings to Iran Olympic chief\nAdmiral Bemani warns against unauthorized passage in Hormuz\nIran nuclear activities have not stopped under any conditions\nNuclear talks btw Iran, US have reached an impasse: Ulyanov\nVIDEO: Funeral of Hezbollah's military chief Bilal Abu Issa\nPress conf. of 7th martyrdom anniversary of Qassem Soleimani\nIran claims title of championships in 2026 Asian Snooker\nParl. approves PTA bill btw Iran, Oman to ease mutual trade\nTwo violating oil tankers blast in Hormuz after hitting mines\n4 killed in horrific stabbing in US State of Florida: report\nNATO’s all air defense sys. used to intercept Iran missiles",
+      "published": "2026-12-27T10:33:00+00:00",
+      "source": "GN Energy",
+      "sources": [
+        "GN Energy"
+      ],
+      "source_count": 1,
+      "category": "energy",
+      "category_zh": "能源",
+      "stars": 3,
+      "score": 14.4,
+      "is_hypothetical": false,
+      "why_important": "能源相关事件通常直接影响油价、航运与通胀预期。",
+      "possible_impact": "可能影响：原油 / 能源股 / 油运 及相关产业链。",
+      "assets": [
+        "原油",
+        "能源股",
+        "油运"
+      ]
+    },
+    {
+      "title": "Deadlock, denial and disowning war: how international law was undermined in 2026",
+      "link": "https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026",
+      "summary": "Armed conflicts rose around the world, a new nuclear arms race geared up, and the US joined Israel’s war on Iran This was the year we watched the chaos that ensues when those given responsibility to uphold international law decide instead to jettison that half-enforced code of values and self-restraint. It was the year when the US secretary of state, Marco Rubio, could declare the law was irrelevant when confronted by the powerful <a href=\"https://www.theguardian.com/world/2026/nov/18/",
+      "content": "",
+      "published": "2026-12-27T06:00:43+00:00",
+      "source": "Guardian World",
+      "sources": [
+        "Guardian World"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 14.33,
+      "is_hypothetical": true,
+      "why_important": "含假设 / 演习 / 推测成分，实际落地前影响力有限，已降权。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "European security body breaks leadership stalemate that could hamper monitoring in Ukraine - AP News",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaUtYbnVJVkRyWVAwRmVoMGx5ZEM3Vzltc0JjajhYdDdSSHJsalE5LTJpVGFQQ2xXbnZQMUdSTXE0eWJJWG0zd2Z5c3BEVWxnVVY5bkNjekR6YW9GSlR1NXFpM3lCem9XQS1GVFF5d09PTFlaTVJseDBydjJPQTNhMDhHaTFHd3U3UUFWVFVpYXIzQ3JBR2JxSm5OdE0zWkV5OVBTbjA2Rk9TaHFWeEp3?oc=5",
+      "summary": "European security body breaks leadership stalemate that could hamper monitoring in Ukraine&nbsp;&nbsp;AP News",
+      "content": "",
+      "published": "2026-12-27T16:29:10+00:00",
+      "source": "AP World",
+      "sources": [
+        "AP World"
+      ],
+      "source_count": 1,
+      "category": "europe",
+      "category_zh": "欧洲",
+      "stars": 3,
+      "score": 14.3,
+      "is_hypothetical": true,
+      "why_important": "含假设 / 演习 / 推测成分，实际落地前影响力有限，已降权。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months - AP News",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRTB5bnEwSXBpRGFBSy1fVkFqZ2Z1QnB3N0NSNnFHVGJITlBiTlk3T0w2OFdyY2lQWEdkdVhyQ1kzb1pSNC1ZNGdZTXpJX3dLQnFMN2diZmFTVUFGZXRUX1pMQ1V0M2NfLTJLS3MwaDZRWjZhdXNaQzVnSy1XY3IySk1Rb29XX3RrRG1V?oc=5",
+      "summary": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months&nbsp;&nbsp;AP News",
+      "content": "",
+      "published": "2026-12-27T16:29:10+00:00",
+      "source": "AP World",
+      "sources": [
+        "AP World",
+        "Guardian World",
+        "NPR World"
+      ],
+      "source_count": 3,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 14.3,
+      "is_hypothetical": false,
+      "why_important": "多源确认（3 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Iran war live: Tehran to boost defence spending; blasts rock Beirut",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+      "summary": "The explosions come a day after Israeli forces assassinated a Hezbollah commander south of Beirut.",
+      "content": "",
+      "published": "2026-12-28T00:00:00+00:00",
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 14.3,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Trump says he won’t sign chips export control bill but it will become law without him - AP News",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3RMaS1tNHR6NmJWeVp1WGo2SXlDZ2hLcGZCalhITFhoWDNKdlBRVjhkUzBxOGppLVEyQnJNc3VQYU4tM3FHZUdFc2ZEc3FzTUxzeGF2aWxzN2pMTzR0ZjhNWTJFVFpZQmtMTG5ZZXBqR1RGU0JXLVlBRHlRWnZyaG15QVJwaXZXazhYS0dNZzJaQWFSMUh3QQ?oc=5",
+      "summary": "Trump says he won’t sign chips export control bill but it will become law without him&nbsp;&nbsp;AP News",
+      "content": "",
+      "published": "2026-12-27T23:19:00+00:00",
+      "source": "AP World",
+      "sources": [
+        "AP World",
+        "GN China",
+        "GN AI",
+        "CNBC Top"
+      ],
+      "source_count": 4,
+      "category": "china",
+      "category_zh": "中国",
+      "stars": 3,
+      "score": 14.3,
+      "is_hypothetical": false,
+      "why_important": "多源确认（4 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响：科技股 / 半导体 及相关产业链。",
+      "assets": [
+        "科技股",
+        "半导体"
+      ]
+    },
+    {
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "content": "Image caption, Megaspeed was a little-known firm based in Singapore\nBy Katie Silver ,Â  Asia Business Correspondent ,Â  Reporting from Singapore Â  and Â  Osmond Chia ,Â  Business reporter\nSingapore has brought criminal charges against Megaspeed, the technology firm at the centre of Nvidia&#x27;s unfolding scandal.\nMegaspeed was a little-known firm based in Singapore until October, when it emerged that Nvidia&#x27;s chief executive Jensen Huang had an affair with a former Megaspeed executive, a suspected Chinese government spy.\nOn Monday, Megaspeed was handed two charges under a law aimed at cracking down on money laundering - making it the first country in the world to bring charges against the company.\nThe US is currently also investigating Megaspeed, suspecting it of violating US export controls by helping to ship Nvidia&#x27;s chips to China.\nMegaspeed has been under investigation in Singapore since early 2025 over allegations that they had falsely declared purchases of computing servers and other related offences.\nMonday&#x27;s charges relate to laws regarding the movement of criminal proceeds from Singapore&#x27;s jurisdiction.\nMegaspeed and a firm called Aperia International allegedly conspired in 2024 to transfer computer servers that had been attained through criminal conduct, according to court documents.\nAperia, a technology company headquartered in Singapore, is accused by the US government of diverting chips to China.\nThe alleged conspiracy involves the illegal transfer of 576 servers containing Nvidia chips worth around $162m (Â£126m) to another Singapore-registered firm called Superphi, which had been charged in November, Singapore police said in a statement on Monday.\nHow the Jensen Huang scandal created a headache for business-friendly Singapore\nSingapore prosecutors agreed in court on Monday to an eight-week adjournment of court hearings after Megaspeed&#x27;s lawyers said they had a \"short period of time\" to understand the charges they face.\nThe public prosecutors told the court that they had informed Megaspeed on 23 December of their intention to serve charges to them.\nSpeaking to reporters outside the court, Megaspeed&#x27;s lawyer Sreenivasan Narayanan said that no charges were attached to a summons that was served to them.\nA convicted company can face a fine of up to 1m Singapore dollars (Â£602,000; $770,000) or twice the value of the criminal proceeds if that figure is higher.\nMegaspeed is the biggest buyer of Nvidia chips in South East Asia and is suspected of helping divert advanced chips to China. The company had earlier this year said it had launched an internal investigation into its business.\nThe BBC has contacted Megaspeed and Nvidia for comment.\nThe Singapore police said that Megaspeed is the seventh company to be charged in the country as part of its probe involving Nvidia chips. It added that five individuals have also been charged in connection with this case.\n\"The cases relating to these companies are complex and transnational, involving multiple individuals and companies across several jurisdictions,\" the police said, adding that investigations are ongoing.\nImage caption, Megaspeed&#x27;s Alice Huang and Nvidia boss Jensen Huang\nFormer Megaspeed CEO Alice Huang, who is not related to the Nvidia chief executive, has been suspected by US officials of being a Chinese spy - a claim Beijing has denied. Megaspeed said Huang left the firm in 2025.\nNvidia boss Jensen Huang has sat through rounds of public and private testimony with lawmakers over his relationship with the former Megaspeed executive, saying he knew little about her role in the company.\nHuang has said that he believes chips are being smuggled into China but that his firm has found no evidence that Megaspeed has been involved - an assessment that US attorneys have disagreed with.\nSemiconductors sit at the heart of the US and China&#x27;s AI race as chips are essential to powering the technology.\n&#x27;I did not believe Megaspeed was diverting chips to China&#x27;\nPressure grows on Trump&#x27;s Commerce Secretary Lutnick in fallout from Nvidia scandal\nWhy new US chip controls will be all but impossible to enforce",
+      "published": "2026-12-28T03:37:58+00:00",
+      "source": "BBC World",
+      "sources": [
+        "BBC World",
+        "BBC Business"
+      ],
+      "source_count": 2,
+      "category": "ai_tech",
+      "category_zh": "AI/科技",
+      "stars": 3,
+      "score": 14.3,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响：科技股 / 半导体 及相关产业链。",
+      "assets": [
+        "科技股",
+        "半导体"
+      ]
+    },
+    {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’ - TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaDJzS1BQbFQ0dHZOT2RvRjRLeXQyVlZUeDZjajRZRUxucm5BN2oybGdua2xPQ1RhWElrODhiN1hNX01oclQ4MlF2eHNvdjgtOWkyclZ2LUtCd1RON0tIdGswam5iYmZjaHcyNzFpVUJKV3kzOUU4UHVYdUhFSUNwREg5RXdFay1CeHBIaHBob1RMNkJSYnVMbllucjVDU3RCMDFlajFZTEpFLVZTUTg0YlZuQ0NBMXdfUy1F?oc=5",
+      "summary": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’&nbsp;&nbsp;TechCrunch",
+      "content": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’\nA message sent on behalf of President Donald Trump warned congressional Republicans that new chip export controls “could end up, literally, in World War III,” according to Axios .\nThe message to lawmakers was reportedly sent over the holidays and strikes a very different tone than Trump’s statement Thursday that he would sign the bill after reading it that evening. Following Trump’s statement, China said it would respond with “resolute countermeasures.”\nTrump’s message to Republicans reportedly complained that the two countries have gone “from Peace, Harmony, Friendship, and Success, like we have never had with China before, to a Warlike setting, all within a matter of minutes.”\nHe also said that where there had previously been no way China was “ever going to consider, as long as I am President, an attack on Taiwan — Now that attack is inevitable!”\nWith China’s access to advanced AI chips in the spotlight due to Nvidia’s Jensen Huang scandal, the House and Senate recently passed the new export controls ; both votes were unanimous. The bill will become law unless Trump vetoes it before the end of the year.\nDisrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line.\nEvery weekday and Sunday, you can get the best of TechCrunch’s coverage.\nTechCrunch Mobility is your destination for transportation news and insight.\nStartups are the core of TechCrunch, so get our best coverage delivered weekly.\nProvides movers and shakers with the info they need to start their day.\nBy submitting your email, you agree to our Terms and Privacy Notice .\nGoogle says it’s adding guardrails to prevent Gemini from weakening cryptography\nStudy finds AI chatbots abandon safe medical advice when users push back\nTrump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’\nRoblox to pay $75M to settle Texas child safety lawsuit",
+      "published": "2026-12-27T22:15:00+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics",
+        "GN AI"
+      ],
+      "source_count": 2,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 14.1,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响：科技股 / 半导体 / 台积电 / 亚太市场 及相关产业链。",
+      "assets": [
+        "科技股",
+        "半导体",
+        "台积电",
+        "亚太市场"
+      ]
+    },
+    {
+      "title": "My Take | Iran war exposes the fragility of America’s encirclement of China - South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSWQweW1ocl8yY3p6ZXcxT0FDZm5VUWt2eGJzXzE1MWdwMm04XzQzbElWMTkzTEtkS3VuMDNXRmo4VlIxTUZsdl94WEZEQ2lidFQyZC1aRW9SNU5YdGNucGJfbFQwcmQybk9CWDNUblJGd0RYVGY0dG9RTlF5QnVOWV9xenpzV051ekU0U0hSdlpNNGd2aVBTbDFXdFFkWWhESmEzRmUwSXRoRFZPRUU5c0VUOA?oc=5",
+      "summary": "My Take | Iran war exposes the fragility of America’s encirclement of China&nbsp;&nbsp;South China Morning Post",
+      "content": "Iran war exposes the fragility of America’s encirclement of China\nAsian countries hosting US forces are waking up to the risk of becoming prime targets in a superpower conflict\nAlex Lo has been an SCMP columnist since 2012, commenting on China and international affairs.\nEarly this month, Abbas Araghchi, Iran’s foreign minister, sat down with the US right-wing broadcaster Tucker Carlson – of all people – and delivered a message that deserves attention in every defence ministry from Tokyo to Manila. American bases in the Middle East, he said, had been “the source of insecurity for the host countries”. Their troops “couldn’t protect themselves, let alone the host country”.\nIn its September report, the Pentagon’s own watchdog found that Iranian strikes damaged or destroyed hundreds of structures at US installations in eight countries in the first four months of the war that began on February 28.\nKuwait was hit hardest: a drone strike on Port Shuaiba killed six American soldiers on the war’s second day. An early-warning system in Saudi Arabia was damaged; a drone hit communications equipment at the Fifth Fleet headquarters in Bahrain; and five KC-135 tanker aircraft were damaged or destroyed at Prince Sultan Air Base in Saudi Arabia.",
+      "published": "2026-12-27T21:30:08+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 14.1,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响：A股 / 港股 / 人民币 及相关产业链。",
+      "assets": [
+        "A股",
+        "港股",
+        "人民币"
+      ]
+    },
+    {
+      "title": "Europe Hasn’t Made This Many Weapons Since the Cold War. It’s Still Not Enough. - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXJxLUhUOUUwc0RJVWVUajB6VkYwM2hQdS1heDBGYnEzYm5VUl9YTGIzR05mTllWcTVYaHBaaWVUcG53Y3RnRG9pY0J6Szd1eFF2M3dmbFNFbUhlZTRvT0hDcGtJVTJseVVQVG5iV1o3MWxZWDRpcWhJUGZ4TTZIZ1lHdGJPeGtBV2RVQjNFeVVsVi03MFhVNWpIZzJySVBDMHBEblpCalJEZE1RR2lFYnhEUmoxb2RT?oc=5",
+      "summary": "Europe Hasn’t Made This Many Weapons Since the Cold War. It’s Still Not Enough.&nbsp;&nbsp;WSJ",
+      "content": "",
+      "published": "2026-12-28T02:00:00+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics"
+      ],
+      "source_count": 1,
+      "category": "europe",
+      "category_zh": "欧洲",
+      "stars": 3,
+      "score": 14.1,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Trump says he won’t veto China chip ban — despite warning of ‘dangerous harms,’ including to Taiwan - New York Post",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc1JXWDVXcURHTVNSWXhGcllwQ2tjZnlaR2JuT2RVYkR5RGVoR3dQZ1RIbm15OVpIcXN3RTg3OUlLZXFzWEp3amtYTlkxYUQ4Zlh5a1Q4RmNSMWhNbktRbE1fbXNBQnpCRFJ5V2JEaFhLcVRfVENNMVhfRmktak1xeVk0OFowa3Z5VkNHajltcWxDSFZZN0xXMVBYZDAwUFBKSUxMTlUzaVVnX3VEWXh5eEV6ZVo?oc=5",
+      "summary": "Trump says he won’t veto China chip ban — despite warning of ‘dangerous harms,’ including to Taiwan&nbsp;&nbsp;New York Post",
+      "content": "President Trump on Sunday said he won’t sign a bill cutting China off from America’s top AI chips — but added that he won't veto it, either, leaving the measure on track to become law without him.\n“I will allow this misguided Legislation to move forward, but will not sign it,” Trump wrote in a lengthy Truth Social post .\nThe announcement came after Trump first said he was considering vetoing the legislation, then claimed he would sign it. A message sent to Republicans on his behalf over the holidays then reportedly called for an emergency meeting of lawmakers over the bill.\nThe president Sunday called the Export Controls Modernization Act unnecessary and said it had wrecked relations with Beijing and would hurt American farmers.\nChina had been ready to double its US farm purchases, but all of that is now “DEAD,\" he wrote.\nHe argued that the bill is redundant because existing law already gives the US the power to protect its chips and again said, \"almost all Chips are made in China (Taiwan!).\"\nThe bill does not need his signature to become law.\nPresident Trump on Sunday again tore into the Export Controls Modernization Act, saying it was \"unnecessary,\" wrecking relations with Beijing and harmful to farmers. REUTERS\nTrump writes a lengthy Truth Social post about the legislation Sunday. @realDonaldTrump/Truth Social\nIf Trump neither signs nor vetoes it by the end of Friday, Jan. 1, it becomes law on its own.\nHe can’t easily kill it by sitting on it, either. A pocket veto — letting a bill die unsigned — works only if Congress has adjourned, and this one will go until Jan. 3.\nTrump could still change his mind and veto the bill. Congress would then have until noon Jan. 3 to override him before the bill dies and a new Democratic-led Congress takes over.\nChinese President Xi Jinping and Trump appear at the G20 Leaders' Summit on Dec. 15 in Doral, Florida. AFP via Getty Images\nRep. Gregory Meeks (D-NY), the incoming House Foreign Affairs chairman, has already said Democrats would bring it back under such circumstances.\nTrump's Sunday post was tamer than his previous message to Republicans, which said the bill makes an attack on Taiwan \"inevitable.\"\nLawmakers have been courting \"a fight that could end up, literally, in World War III,\" warned his text, which Axios obtained and reported earlier Sunday.\nIn his post Sunday, Trump hinted at \"far more dangerous\" harms but declined to spell them out.\nHis message also said twice that Taiwan is part of China — a claim Washington has for decades acknowledged but declined to endorse under what it calls the One China policy.\nThe State Department said Dec. 18 that US policy toward the island, which claims sovereignty, hadn't changed. Trump said that same day that Taiwanese chips were \"made in China,\" then said five days later that \"it all comes out of Taiwan.\"\nThe bill would ban sales of the most powerful AI chips, including Nvidia's Blackwell line , to companies in China. The Senate passed it by unanimous consent last Sunday, and the House followed, 331-0, the next day.\nChinese President Xi Jinping had already accepted that the top chips were off limits, Trump's message claimed. A White House official told Axios the bill largely duplicates Trump's existing policies and risks needless friction with Beijing.\nIt's \"about keeping America's best technology out of the hands of the CCP,\" or the Chinese Communist Party, said Rep. John Moolenaar (R-Mich.), who chairs the House Select Committee on China, on the day it passed .\nBeijing has already threatened to retaliate if the bill takes effect.\nChina's Commerce Ministry vowed \"resolute countermeasures\" Friday, days after the two countries extended the trade truce to July 10.\nOur community is about connecting people through open and thoughtful conversations. We want our readers to share their views and exchange ideas in a safe space.\nIn order to do so, we&#039;ve created a simple set of rules that will improve your experience.\nInsults, profanity, incoherent, obscene or inflammatory language and threats of any kind\nAttacks on the identity of other commenters or the article&#039;s author\nContinuous attempts to re-post comments that have been previously moderated/rejected\nAttempts or tactics that put the site security at risk\nStay on topic and share your passion. Feel free to elaborate to get your point across.\n&#039;Like&#039; or &#039;Dislike&#039; when you are filled with emotions!\nProtect your community. Use the report tool to alert us when someone breaks the rules.\nThanks for reading our community guidelines. Don&#039;t forget, freedom of speech is not the freedom of reach!\nPresident Trump on Sunday again tore into the Export Controls Modernization Act, saying it was \"unnecessary,\" wrecking relations with Beijing and harmful to farmers. REUTERS\nTrump writes a lengthy Truth Social post about the legislation Sunday. @realDonaldTrump/Truth Social\nChinese President Xi Jinping and Trump appear at the G20 Leaders' Summit on Dec. 15 in Doral, Florida. AFP via Getty Images",
+      "published": "2026-12-27T23:31:56+00:00",
+      "source": "GN China",
+      "sources": [
+        "GN China"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 14.1,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响：A股 / 港股 / 人民币 / 科技股 / 半导体 / 台积电 及相关产业链。",
+      "assets": [
+        "A股",
+        "港股",
+        "人民币",
+        "科技股",
+        "半导体",
+        "台积电"
+      ]
+    },
+    {
+      "title": "Will the Stock Market Crash in 2027? What History Says. - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZHJEN1FUNGdBR3pUNk84LUVnSVFVNERlZ1A3eUFDM3MwRWpmYTNJS3A5MHE5ZzJTOGJmQlNLLWlGdGZLcWtydmh0cW41SXBVUVdWWUFIM1hreGc5OGZwTFNFQjJkaHUybWlxajNLSXF3WHRmSXFhWkVuUWYzdXlBZmRYYm4?oc=5",
+      "summary": "Will the Stock Market Crash in 2027? What History Says.&nbsp;&nbsp;Nasdaq",
+      "content": "",
+      "published": "2026-12-27T17:05:00+00:00",
+      "source": "GN Markets",
+      "sources": [
+        "GN Markets"
+      ],
+      "source_count": 1,
+      "category": "markets",
+      "category_zh": "市场",
+      "stars": 3,
+      "score": 14.0,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "If the Stock Market Crashes, History Says How Much Worse It Usually Gets After Wall Street Calls It a Bear Market - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWGVaaGNDSTlwaFpjdm15TlJRVjRBVUlYck85SXFDM3lnb21RX3ktanU5X0w4WXVILWstd2FoWFV2V2FlNXByTFlpRkd4MlZWNnFnRzEzUDQ1YmpBODVFR1d4TS00YnV1RHRiSEUxX1lpUWJ1Zkl1VElvRG1xYlQ0SExUZG1ad1VxN3RObXJGSXFRbUFkM2RrWGtJcUtrRWRWWXZCUkFQaDEtWFVibDFkRTVvQVRzUUFS?oc=5",
+      "summary": "If the Stock Market Crashes, History Says How Much Worse It Usually Gets After Wall Street Calls It a Bear Market&nbsp;&nbsp;Nasdaq",
+      "content": "",
+      "published": "2026-12-27T16:13:00+00:00",
+      "source": "GN Markets",
+      "sources": [
+        "GN Markets"
+      ],
+      "source_count": 1,
+      "category": "markets",
+      "category_zh": "市场",
+      "stars": 3,
+      "score": 14.0,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "If a Stock Market Crash Hits in 2027, These Healthcare Stocks Have History on Their Side - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcEFGRElZcGxqY3MtTGJqVUVDamdDMll6cGlTejk2TkFKTjdJY1plQ1ZNbDR2UHBRRkgyc0NhaUVWTkN1dkxDcUtNdFd5VURFekpySkJFM0J3UzlfWTJOc3dUWVhwei0yeUlTTDNidU84TlZueGlYUVhNMzg4ZTIwNjh4NDVTUHNqT3ktUWpzSXhZZmRvdHJIaVFseEZBQ0owaEZJaWtENFZsZHlSRVF0Qw?oc=5",
+      "summary": "If a Stock Market Crash Hits in 2027, These Healthcare Stocks Have History on Their Side&nbsp;&nbsp;Nasdaq",
+      "content": "",
+      "published": "2026-12-28T03:50:00+00:00",
+      "source": "GN Markets",
+      "sources": [
+        "GN Markets"
+      ],
+      "source_count": 1,
+      "category": "markets",
+      "category_zh": "市场",
+      "stars": 3,
+      "score": 14.0,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Iraq Adopts New Oil Marketing Policy Amid Hormuz Closure - Kurdistan24",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KbHk1MlZkMUhESVBocGZfQnNwdnY3WHdfOTJkWTFITnVjajJIMnRzdG9tY3FUSnpSSkxOZV9kWFZheHV2SmdZOEJtOGZpSVU2OUw3aWx3?oc=5",
+      "summary": "Iraq Adopts New Oil Marketing Policy Amid Hormuz Closure\nIraq adopts a new crude oil marketing policy amid the Strait of Hormuz closure, with buyers moving cargoes and bearing added transport and insurance costs.\nOil tankers are anchored at Basra in southern Iraq (AFP)\nERBIL (Kurdistan24) - Iraq's Oil Ministry announced on Sunday that it has adopted a new marketing policy to keep crude oil exports",
+      "content": "Iraq Adopts New Oil Marketing Policy Amid Hormuz Closure\nIraq adopts a new crude oil marketing policy amid the Strait of Hormuz closure, with buyers moving cargoes and bearing added transport and insurance costs.\nOil tankers are anchored at Basra in southern Iraq (AFP)\nERBIL (Kurdistan24) - Iraq's Oil Ministry announced on Sunday that it has adopted a new marketing policy to keep crude oil exports moving, as war in the region and the closure of the Strait of Hormuz disrupt the country's usual export conditions.\nThe ministry is working to sustain crude exports and increase public treasury revenues despite the challenges facing shipments in the region, spokesperson Salim al-Rikabi said, according to the Iraqi News Agency (INA).\nTo achieve this, Iraq's oil marketing company, SOMO, has adopted a policy of selling crude on a port-delivery basis, Rikabi explained. Under the arrangement, purchasing companies are responsible for getting shipments out through safe routes outside the Strait of Hormuz.\nThat responsibility also carries additional transport, shipping, and insurance costs for buyers, which they factor into the price they pay for Iraqi crude, the spokesperson added.\nEven so, SOMO remains keen to sell at the best prices offered by companies as Iraq seeks to preserve its oil revenues and ensure exports continue, he noted. The ministry also stressed its commitment to securing the best prices from international companies.\nThe new policy comes as shipping remains disrupted through the Strait of Hormuz, one of the world's main oil transit routes, creating further challenges for oil-exporting countries in the region.\nFor producers that rely on seaborne exports, such disruption can affect both the movement of cargoes and the cost of delivering them. Those pressures can, in turn, have consequences for the public revenues that oil sales generate.\nThat link is particularly significant for Iraq, where oil exports provide about 90% of state budget revenues, making higher production and wider exports key government priorities for financing reconstruction and development.\nIn line with those priorities, Prime Minister Ali al-Zaidi previously announced that his government aims to raise oil production capacity to 10 million barrels per day within the next five years to boost revenues and support economic development.\nZaidi described higher capacity as a central part of the government's vision for the coming period. Drawing on the technical and technological capabilities of international companies and expanding investment partnerships in the oil sector would support the national economy, increase revenues, and fund development plans, he said.",
+      "published": "2026-12-27T11:06:46+00:00",
+      "source": "GN Energy",
+      "sources": [
+        "GN Energy"
+      ],
+      "source_count": 1,
+      "category": "energy",
+      "category_zh": "能源",
+      "stars": 3,
+      "score": 13.9,
+      "is_hypothetical": false,
+      "why_important": "能源相关事件通常直接影响油价、航运与通胀预期。",
+      "possible_impact": "可能影响：原油 / 能源股 / 油运 及相关产业链。",
+      "assets": [
+        "原油",
+        "能源股",
+        "油运"
+      ]
+    },
+    {
+      "title": "Hormuz Crisis Toll Hits 32 Seafarers as Oil Spills Spread Near Oman - ClashReport",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeFdNZEc0ZDZhREJzUl9jSjBuQ2tFY2tYcmdrNTZvY1o1Q2RVX3lXTUVYamlNbnNLUzNCdjBmTExmMm9YVDJfeExVbk5pNnQyRTlITkFNTmMydVJwRldHQWpqVXVCVzN1NHdLcEpSRjFta19uWVVwLUwwU21UWF9YajRrLTRvdWtnWDhhLWRtM3VmVXVLVGZSdE9Lei1hOEhhaEFycmM4aTZobUNiNkJ5Z1VJZ0tpX055Z3JIa2JaY1k?oc=5",
+      "summary": "Hormuz Crisis Toll Hits 32 Seafarers as Oil Spills Spread Near Oman&nbsp;&nbsp;ClashReport",
+      "content": "Clash Report A Royal Oman Police Coast Guard vessel sails off Musandam, Oman, Oct. 14, 2005 (file photo) - Tom Jervis/Wikimedia Commons (CC BY 2.0)\nChoose Clash Report as a preferred source and see our reporting first in Top Stories.\nThe UN shipping agency’s count extends from the Persian Gulf to the Gulf of Oman.\nOman is tracking oil spills and pollution from damaged ships along its coastline.\nAttacks on commercial ships have killed 32 seafarers in and around the Strait of Hormuz, according to the International Maritime Organization (IMO). The UN shipping safety agency had confirmed 184 incidents as of Saturday, drawing on flag states, coastal states and verified third-party sources.\nAl Jazeera reported on Sunday that at least 27 seafarers had been killed since the U.S.-Israeli war on Iran began in late February. It cited over 170 incidents in the Strait of Hormuz .\nThe IMO had confirmed 25 deaths in 134 incidents by Nov. 14, the United Nations said. By Dec. 3, it had confirmed 150 attacks on commercial vessels in the Middle East this year. That day, UN Secretary-General António Guterres told the Security Council that at least 50 civilian seafarers had been seriously injured.\nThe latest listed incidents occurred on Thursday, when the Fei Jing was damaged 19 nautical miles northeast of Khasab, Oman. The tanker Al Tarf was damaged in the Gulf of Oman, with two seafarers killed and three injured.\nAlso read: Iran Strikes at Least Eight Oil Tankers in Record Single-Day Surge\nOman has led over 90 rescues and evacuated more than 1,000 crew members, Al Jazeera reported. Omani officials said they rescued seafarers of various nationalities despite growing risks to their own vessels.\nOn Dec. 14, the product tanker Acers was damaged 11 nautical miles northeast of Limah, Oman, the IMO said. UK Maritime Trade Operations (UKMTO), a British shipping threat monitor, reported a tanker fire but no casualties. Consultancy Vanguard Tech said a suspected drone boat hit the tanker, reportedly spilling cargo and forcing the crew to abandon ship.\nThe cargo dhow Emirates 5 was set ablaze off Khasab the same day, leaving three crew burned and two missing. Two days later, three seafarers died when the Mulberry was damaged off Saudi Arabia.\nAlso read: Oil Prices Rise as Hormuz Attacks Fuel Supply Fears\nThe Financial Times reported that Hormuz attacks had caused “catastrophic” spills, with seabed pollution threatening the food chain and fish stocks. In mid-November, a tar-like substance coated Suza beach on Iran’s Qeshm Island, prompting a second emergency cleanup since August. The newspaper attributed attacks on commercial ships to Iran, which targets vessels it considers unauthorized , and the United States, which is blockading Iranian ports.\nThe strait is a major route for oil and liquefied natural gas, linking the Persian Gulf with the Gulf of Oman. The IMO estimates 6,000 seafarers remain trapped in the Gulf, down from 20,000 in the spring.\nThe IMO’s voluntary mechanism for evacuating merchant ships confined in the Gulf remains paused. Reported seabed pollution adds a separate threat to the food chain and commercial fishing.\nKamer Kurunç is the Editor-in-Chief of Clash Report and has led the outlet for four years. Kamer sets the site&#x27;s editorial direction and writes and edits coverage across the World and Defense sections, with a focus on the Russia-Ukraine war, NATO, Israel and Iran, Türkiye, North Korea and nuclear weapons. Kamer has written more than 1,100 articles for Clash Report.\nChoose Clash Report as a preferred source and see our reporting first in Top Stories.\nSources International Maritime Organization Al Jazeera Financial Times\nTags Strait of Hormuz UKMTO Oman International Maritime Organization Iran\nWorld Sikorski Vows Response to Russian Drone Blast\nWorld Drone Targets Iranian Kurdish Opposition Camp\nWorld Japan and India Deepen Strategic Defense Ties",
+      "published": "2026-12-27T17:39:00+00:00",
+      "source": "GN Energy",
+      "sources": [
+        "GN Energy"
+      ],
+      "source_count": 1,
+      "category": "energy",
+      "category_zh": "能源",
+      "stars": 3,
+      "score": 13.9,
+      "is_hypothetical": false,
+      "why_important": "能源相关事件通常直接影响油价、航运与通胀预期。",
+      "possible_impact": "可能影响：原油 / 能源股 / 油运 及相关产业链。",
+      "assets": [
+        "原油",
+        "能源股",
+        "油运"
+      ]
+    },
+    {
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 - AP News",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
+      "summary": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1&nbsp;&nbsp;AP News",
+      "content": "",
+      "published": "2026-12-27T16:29:10+00:00",
+      "source": "AP World",
+      "sources": [
+        "AP World",
+        "Guardian World"
+      ],
+      "source_count": 2,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 13.7,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Israel military denies strikes that caused large fire near Beirut - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZDVBU2FmeGFhTzlGUjBhMmxkU0lzM1JZZ2d1YlNrRkJ2cEdmM0V3dE9oTnBpTmdJUnNueUZzYk9tam1XUTlMd2tsSlJfNDdsd2U3WTFhdGVzOEJ1WmpUdzYyU0FhQldnTWlxYUxuVlFYMGZPOUJEWC1BampQNVVGT3gwVVpyQURFWkI4Q2JzNWh5b1lIQ1VTakM0R2R2NkFBRVMyVmIzd1lhcDBBYzBtWVpZd1dVMUp2UHBpbVV2MjdjVFdjbzA5Sg?oc=5",
+      "summary": "Israel military denies strikes that caused large fire near Beirut&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-28T02:17:58+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World",
+        "BBC World"
+      ],
+      "source_count": 2,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 13.6,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Trump calls Taiwan part of China in social media post - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmtYd0VrRldMdk5kbUp0cUlrallhUE92N0lQdlppX0lHc1luZnN2YnBJZ3dUVG5lNzg0QWItaU50d1dkb3ZYMFRpNzlxeDJPUGlGQ1NOMVJxanVUX3pxeWJuQS0wMldYSEV6MTVYamN0TVZ0ZkFyeFdXV3FsS1VJT2FNdkdwNUJHZVpXQzYzYkFRbTREX1RWblJ6dw?oc=5",
+      "summary": "Trump calls Taiwan part of China in social media post&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-28T04:18:13+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World",
+        "GN China"
+      ],
+      "source_count": 2,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 13.6,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响：A股 / 港股 / 人民币 / 台积电 / 半导体 / 亚太市场 及相关产业链。",
+      "assets": [
+        "A股",
+        "港股",
+        "人民币",
+        "台积电",
+        "半导体",
+        "亚太市场"
+      ]
+    },
+    {
+      "title": "Gold drops over 1% as Fed rate-hike bets, firm dollar weigh - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5",
+      "summary": "Gold drops over 1% as Fed rate-hike bets, firm dollar weigh&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-28T04:25:01+00:00",
+      "source": "GN Fed",
+      "sources": [
+        "GN Fed"
+      ],
+      "source_count": 1,
+      "category": "finance",
+      "category_zh": "全球金融",
+      "stars": 3,
+      "score": 13.6,
+      "is_hypothetical": false,
+      "why_important": "央行与利率相关信息会快速传导到全球资产定价。",
+      "possible_impact": "可能影响：黄金 / 美债 / 美元 / 美股 及相关产业链。",
+      "assets": [
+        "黄金",
+        "美债",
+        "美元",
+        "美股"
+      ]
+    },
+    {
+      "title": "U.S. Stock Market: S&P 500, Nasdaq, Dow Jones set to be driven by key factors on last Monday of 2026, chec - The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOQnp4cXIwVml5dkJFa3JONi1kUTctcWwxVVZINlpGd3pvczBlaTg4VXVZX0t1TnUzTkNQR2hxcHRLUTNtMl9DYmhYc0Jjd2ZETVRsM0ltVmp0Y3hQSmlMbmRYdGhxZFN2Y0lBZ1FhTElfZ0h0QnBGWmRrdS03S2lUd1Rsd1RJbUROV0ttOGYxbXFKSzl5WERBSklNSlpNaXJnOHRMNDhIWk5kMXJmUDFpMkFVRlpKR2ZHdTJXeWYteGNaYnlGSV8xMlhsbWpsWk9LVXRIaWJ2RE9EYU9uTEl0NVFVOXpEbFk5WTVXRHVRQVR1OU02OHNsc01MWkxwdjdwUlBudlBBOEhjNDZ6WnE2ODRXaXYyQ1N6ZkhaSUF2ZXVMVWd5aHA5MEdrd212Yk9P0gG2AkFVX3lxTFBEVG8ySE1TREZyeENXZ3NuX0FWb05DYzR4Wmxrb1VoSUh6T3gzYU41M3BmNHQ3WEp2RmZFaTZDWWlZbW1zaHptMEtYbWVxbXJKRUtrRjVTNlhkZlRqQWVEX3pGTDFrNVZjU3dqeFZMMEJCM0pzVnVFOGp4RFNLZ2RFTEpxWDJnU2lYM3NfaU05d25qS2wyNXhvR0RIUmVJYlFQR0FwWVJUWEVwcWROX2wwb2EzLW1hdzdMdjBHeW5MSmxWWmRkd0JjSl9CWTE2Yy0yNmtkYXdGZGo2UmRIMEJmSk9JYUkySXo5TC1hUDBicktBSzVUZTQyUnMtSVBhNjdDaHYwS2dySW9UVVQ0bnU0NTVfNTJfV2NhNXlrT3ZDakJXWGQwV2RCenNXbVpKcEdSWmgxZWc?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAJBVV95cUxOQnp4cXIwVml5dkJFa3JONi1kUTctcWwxVVZINlpGd3pvczBlaTg4VXVZX0t1TnUzTkNQR2hxcHRLUTNtMl9DYmhYc0Jjd2ZETVRsM0ltVmp0Y3hQSmlMbmRYdGhxZFN2Y0lBZ1FhTElfZ0h0QnBGWmRrdS03S2lUd1Rsd1RJbUROV0ttOGYxbXFKSzl5WERBSklNSlpNaXJnOHRMNDhIWk5kMXJmUDFpMkFVRlpKR2ZHdTJXeWYteGNaYnlGSV8xMlhsbWpsWk9LVXRIaWJ2RE9EYU9uTEl0NVFVOXpEbFk5WTVXRHVRQVR1OU02OHNsc01MWkxwdjdwUlBudlBBOEhjNDZ6WnE2ODRXaXYyQ1N6ZkhaSUF2ZXVMVWd5aHA5MEdrd212Yk9P0gG2AkFVX3lxTFBEVG8ySE1TREZyeENXZ3NuX0FWb0",
+      "content": "Business News World Business U.S. Stock Market: S&P 500, Nasdaq, Dow Jones set to be driven by key factors on last Monday of 2026, check Wall Street outlook for January, 2027\nU.S. Stock Market: S&P 500, Nasdaq, Dow Jones set to be driven by key factors on last Monday of 2026, check Wall Street outlook for January, 2027\n, ET Online and Agencies Last Updated: Dec 27, 2026, 09:57:43 PM IST\nU.S. Stock Market prediction: S&P 500, Nasdaq, Dow Jones will look to trade positive on Monday.\nIANS US Stock Market Prediction 2027: For the year, S&P 500 is up 585.43 points, or 8.6 per cent, Dow Jones is up 2,475.86 points, or 5.2 per cent, Nasdaq is up 1,945.16 points, or 8.4 per cent. U.S. Stock Market indexes S&P 500, Nasdaq, Dow Jones will look for positive trading on Monday after Christmas break as the investors wait for New Year to usher in good fortune after volatile year for the Wall Street.\nOn the last trading day, which was Christmas eve, S&P 500 jumped 52.49 points, or 0.7 per cent, to 7,430.93, Dow Jones Industrial Average rose 432.69 points, or 0.9 per cent to 50,539.15, Nasdaq composite skyrocketed 158.19 points, or 0.6 per cent, to 25,187.15. Russell 2000 climbed 12.62 points, or 0.5 per cent, to 2,701.40.\nFor the year, S&P 500 is up 585.43 points, or 8.6 per cent, Dow Jones is up 2,475.86 points, or 5.2 per cent, Nasdaq is up 1,945.16 points, or 8.4 per cent, and Russell 2000 is up 219.49 points, or 8.8 per cent.\nWednesday&#x27;s minutes covering the Fed&#x27;s latest meeting, when the US central bank raised rates and suggested more hikes in 2027, will grab Wall Street&#x27;s attention during the holiday-shortened week. You Might Also Like:\nGold price prediction: Bullion experts project rates for New Year, 2027\nAfter a steep slide for much of the fourth quarter, driven by worries about the AI trade, stocks have found their footing in recent days. Led by technology shares, the S&P 500 rebounded 7 per cent over the past week, although the benchmark index remained more than 5 per cent below its October 6 all-time high.\nAny unexpected AI-related developments will take center stage for investors as the year winds down. With many investors taking time off, trading volumes are poised to be low during a light week for scheduled market-sensitive events.\nInvestors will examine the minutes from the Fed&#x27;s December 8-9 meeting for hints about the US central bank&#x27;s plans for further interest rate hikes next year. The Fed is seeking to bring down inflation that has persistently run above its 2% annual target.\nForecasts released at the December meeting indicated a divide among Fed policymakers over how many hikes would be needed in 2027, and the minutes could reveal more about the differences at the central bank under new Chair Kevin Warsh.\nThe Fed&#x27;s interest rate trajectory is one of the key stock market risks heading into the new year. January will bring fresh data on employment and inflation that could sway market projections about the Fed&#x27;s rate plans ahead of the central bank&#x27;s meeting later in the month.\nIndeed, markets will likely shake off any end-of-year calm once 2027 begins, as January in general will be flush with potential market-moving events.\nChief among them is fourth-quarter earnings season, which kicks into gear in the middle of the month. The reports will address another major factor set to drive stock performance: the extent to which corporate profit growth will slow in 2027.\nU.S. stock market outlook S&P 500 forecast for January 2027 Nasdaq and Dow Jones outlook Wall Street outlook for January 2027 Federal Reserve interest rate outlook 2027 December Fed meeting minutes",
+      "published": "2026-12-27T16:27:43+00:00",
+      "source": "GN Markets",
+      "sources": [
+        "GN Markets"
+      ],
+      "source_count": 1,
+      "category": "markets",
+      "category_zh": "市场",
+      "stars": 3,
+      "score": 13.5,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+      "link": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+      "summary": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
+      "content": "Share How Trump’s fuel embargo is devastating healthcare in Cuba on social media\nA hospital employee pushes a patient in a wheelchair at the Dr Gustavo Lima Aldereguía Hospital, Cienfuegos, Cuba [Franklin Reyes/AP Photo]\nCuba’s healthcare system , once regarded for its low infant mortality rate and preventive care, is facing tremendous strain from expanded US sanctions that are impeding the delivery of essential medicines and equipment to vulnerable patients.\nAfter US special forces abducted Venezuela’s former President Nicolas Maduro in January, Washington imposed a fuel blockade on Cuba that cut it off from vital Venezuelan imports.\nlist of 3 items list 1 of 3 Trinidad and Tobago downgrades ties with Cuba as US tensions mount\nlist 2 of 3 Why have US lawmakers warned Trump over attacking Cuba?\nlist 3 of 3 CARICOM offers to mediate between Cuba and the US amid rising tensions\nThe prolonged electricity outages that followed, sometimes lasting up to 20 hours, have left Cuban hospitals unable to perform elective surgeries. The United Nations warned earlier this year that more than 100,000 patients, including 11,000 children, were left to wait for operations.\nThe US has since ramped up its pressure campaign and sanctions against the communist island nation. An Al Jazeera analysis found the USS Hershel “Woody” Williams warship sailing near Cuba last week as speculation mounts that the US could invade Havana.\nHere’s what we know about Cuba’s healthcare system and how it has been impacted by the US fuel embargo:\nHavana established a programme to send thousands of medical personnel to provide care for people abroad in 1959, following the Cuban Revolution.\nCuba enshrined universal medical coverage in its constitution in 1976, and was lauded by experts for its preventive care approach.\nBefore the economic sanctions imposed by US President Donald Trump and his predecessor, Joe Biden, Cuba had a lower infant mortality rate than neighbouring countries and the United States. This was widely attributed to its free, universal healthcare and highly trained medical professionals, despite supply shortages and the country’s battered infrastructure.\nEven while under US sanctions, Cuba has managed to build a robust biotechnology industry. In 2021 , Cuban scientists developed a meningococcal meningitis vaccine, later forming the basis for one of the country’s COVID-19 candidates.\nAnother Cuban COVID-19 vaccine, the Abdala, showed an efficacy rate exceeding 92 percent, on par with the US’s Pfizer and Moderna vaccines, according to a report from The Lancet medical journal.\nOn Saturday, the country’s medicine regulator approved definitive registration for a treatment for mild to moderate Alzheimer’s disease developed by Havana’s Center of Molecular Immunology.\nHowever, several international rights organisations report that Cuban doctors in the well-regarded overseas medical programme work under repressive conditions that infringe on human rights.\nThe US State Department said in a 2026 report that “The Cuban labour export programme is inherently coercive based on the regime’s tactics to use manipulation, deception, and threats of retaliation to get workers to participate and remain in the programme”.\nAbout 15 countries pay the Cuban government directly for the medical personnel services, including Algeria, Mexico, Qatar and Uruguay, according to the State Department.\nThe UN’s resident coordinator in Cuba, Pablo Ruiz Hiebra, warned earlier in December that Cuba is facing “what may be the most difficult year in the country’s recent history”.\nUN deliveries of essential supplies and services have been hampered by fuel shortages and international banks are being overly cautious to avoid additional sanctions on financial transactions, Hiebra said.\nBob Schwartz, executive director at the US nonprofit Global Health Partners, which has supplied medical aid to Cuba, told Al Jazeera that inventories of essential medicines have dramatically decreased over the last three years. Cuba can no longer buy active pharmaceutical ingredients or other necessary medical supplies, he said.\n“People are dying as a result of the sanctions,” Schwartz said.\n“More than three decades ago, the infant mortality rate was 4.8 per 1,000 live births. Today, it’s up to 14, and that number is going to continue to increase because there’s nothing to put the brakes on it,” he added.\nDoctors work in the operating room in Havana, Cuba [File: Joe Raedle/Getty Images]\nThe sanctions do not officially ban medical supplies and services, but they can get caught up in the complex web of restrictions on Cuba.\nA British Medical Journal (BMJ) report in February found that US sanctions contributed to the increase in the under-five child mortality rate through shortages of medicines, testing reagents and equipment tied to restrictions on US-made components to Cuba.\nThe US Treasury Department’s Office of Foreign Assets Control, which issues and enforces sanctions, maintains the restrictions “are not focused on disrupting the delivery of food, medicine, or medical devices to Cuba” and that Washington does not punish suppliers of medicine, medical equipment or food to Cuba.\nBut critics say the fuel embargo has been devastating.\nViral diseases have become widespread throughout Cuba as fuel shortages have prevented the government from collecting or fumigating rubbish, said William LeoGrande, a professor and specialist in US foreign policy towards Latin America.\n“Malnutrition is becoming common in rural and eastern Cuba, making people vulnerable to disease,” LeoGrande said.\nCargo and fuel shipments are only tightening. Two of the world’s largest container shipping companies, the European-based CMA CGM and Hapag-Lloyd, have suspended cargo bookings since May after Trump signed an executive order broadening sanctions in Cuba.\nOn Sunday, the Dominican Republic seized a vessel carrying fuel bound for Cuba, with the assistance of two US government agencies: Homeland Security Investigations and Customs and Border Protection.\nMounting pressure from the US has also led several countries to terminate medical partnerships with Cuba, including Guatemala, Honduras, Jamaica and Guyana.\nIn August 2025, the US revoked the visas of Brazilian, Caribbean and other officials for having links to Havana’s overseas medical missions.\nSchwartz said the most effective solution would be to lift the US fuel embargo.\n“There’s a range of issues related to sanctions that make it extremely difficult for nonprofits and commercial vendors to do business with the island,” he said.\nThe head of the World Health ‌‌‌‌‌‌‌‌Organization (WHO), Tedros Adhanom Ghebreyesus, has repeatedly called for the blockade to be removed , warning the sanctions were endangering children’s lives.\nDuring his three-day visit to Cuba in November, Tedros said life expectancy had fallen from 78.8 years in 2020 to 74.4 years in 2025, the first decline since records began in 1950.\nIn mid-May, the US said it was prepared to distribute $100m in direct humanitarian assistance to Cuba, in coordination with the Catholic Church and other partners.\nHowever, the offer came with a caveat: neither the communist Cuban government nor its military would be able to manage its distribution. Havana has not accepted the deal.\nThe UN General Assembly voted 130-17 in favour of a resolution in late October demanding an end to the US-imposed economic restrictions against Cuba. The vote saw a decline in support from 2024, when 187 member countries voted in favour of the resolution.\nTrump declined to rule out forcing regime change in Cuba when asked by reporters on Thursday at his Mar-a-Lago estate in Florida. He said Secretary of State Marco Rubio has been speaking to Cuba “a lot”, without providing details.\nThe State Department did not immediately respond to Al Jazeera’s request for comment.\nHavana’s top diplomat in Washington, Lianys Torres Rivera, told Al Jazeera last week that Cuba was “not a threat” to the US and remained open to dialogue, despite the ongoing sanctions.",
+      "published": "2026-12-28T00:17:14+00:00",
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 13.5,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "China's Central Bank Warns Against Irrational Bond Trading While Maintaining Loose Monetary Policy - International Business Times",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbW55TTNURFlMcVpTWHRwR3IzMHpxXzM4OThDMDFmandfdS1QOEZiMHk0bnEwQnFYeUhJaW1uZ3F0cFR5eTZsTnhsLXBYY2p2YlJ4aHc4UUxGbTFmTjVJNkZQeVFkUkJib216TlFhd3g0MEFLVTRIVXEyeUllcHhMbmJRVTNVVEM1TC1F?oc=5",
+      "summary": "China's Central Bank Warns Against Irrational Bond Trading While Maintaining Loose Monetary Policy&nbsp;&nbsp;International Business Times",
+      "content": "Financial market charts display trading data and price movements. China's central bank has pledged to maintain ample liquidity while monitoring what it described as irrational bond-market trading. (Illustrative photo)\nThe People's Bank of China (PBOC) said it would monitor and assess bond-market operations from a macroprudential perspective and pay close attention to what it described as irrational trading behaviour by major investors.\nThe comments appeared in the statement released on December 25 following the central bank's fourth-quarter monetary policy committee meeting, which was held on December 19.\nAccording to the PBOC's official meeting statement , policymakers intend to maintain sufficient liquidity in the financial system and continue using monetary policy tools to support economic activity.\nThe central bank also reiterated that it would pursue an appropriately loose monetary policy and maintain reasonable financing conditions. It said interest rate adjustments and changes to the reserve requirement ratio remained among the tools available to policymakers.\nThe renewed attention to bond-market behaviour comes after a strong rally in Chinese government bonds pushed yields to historically low levels. The yield on China's 10-year government bonds fell below 1.5 percent in December for the first time, reflecting demand for relatively safe assets amid concerns about the economic outlook.\nA Bloomberg report said the central bank's warning marked a shift in tone after the bond rally intensified. Investors have increasingly sought government debt as they assess slower growth, weak domestic demand and uncertainty in parts of the property and industrial sectors.\nBond prices and yields move in opposite directions. When demand for existing bonds rises, their prices increase and their yields fall. A prolonged decline in yields can reduce borrowing costs for the government and other issuers, but it may also reflect pessimistic expectations about future economic growth and inflation.\nThe PBOC's concern appears to be that concentrated or one-sided trading by major investors could increase market volatility if sentiment changes suddenly. The central bank did not identify particular investors, specify what activity would be considered irrational or announce a new restriction on bond trading.\nIts comments should therefore be viewed as a warning about market conduct and financial stability rather than evidence of an immediate intervention.\nAt the same time, the PBOC emphasized that monetary support would remain available. The committee said policymakers should maintain ample liquidity, guide financing costs lower and keep the yuan broadly stable.\nThe statement also highlighted the need to strengthen financial support for technology innovation, infrastructure, private businesses and small companies, as well as consumption in the services sector.\nThese priorities reflect the central bank's wider role in supporting the government's economic objectives. Lower financing costs can help companies invest and households borrow, while sufficient liquidity can reduce the risk of financial stress.\nHowever, monetary easing alone may not be sufficient to address the structural challenges facing the Chinese economy. Weak consumer confidence, pressure on property developers and uneven industrial profitability continue to affect investment and spending decisions.\nThe central bank must also balance domestic policy objectives with exchange-rate stability. A significant widening of interest-rate differences with other major economies could influence capital flows and put pressure on the yuan, although the PBOC has not indicated that it intends to target a specific exchange-rate level through the latest statement.\nFor bond investors, the message is twofold: monetary conditions are likely to remain supportive, but regulators are paying closer attention to trading behaviour and market risks.\nThe distinction matters because a loose monetary stance does not mean that all financial-market activity will be encouraged. Authorities may seek to maintain liquidity while discouraging concentrated positions or trading patterns that could threaten orderly market functioning.\nInvestors will be watching for further guidance on bond-market supervision, as well as any interest-rate or reserve-requirement decisions in 2027. The latest committee statement does not announce a specific rate cut or a new bond-market intervention.",
+      "published": "2026-12-28T00:08:15+00:00",
+      "source": "GN China",
+      "sources": [
+        "GN China"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 13.4,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响：A股 / 港股 / 人民币 及相关产业链。",
+      "assets": [
+        "A股",
+        "港股",
+        "人民币"
+      ]
+    },
+    {
+      "title": "The stock market's biggest 2027 trap could be hiding behind the S&P 500 rally - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLUwwWTFYY25GV01nTzJ3OFViN0JGaHB4VjNTaFAyNGttcE5xcURDdWI1MjROcjhvNkVNSkZsaXJGTHZfTVh3UG9DMHZRWkVtYzFwbUtObFFnNV9LVjBDV2I1ZFlydVN6UmJiMUxUc2JNSEZLTVhRb1ZjcnBhOWRMa0xqeDBjaGlZaFp3VC14R2k1M3U0MlpzVUZFN2VQamhhUDg2Um1NT0dFWE9iQUFNQVYyYnFjTExBNGF6WUVmV3VHVEZVYjQxbW56X2Q?oc=5",
+      "summary": "The stock market's biggest 2027 trap could be hiding behind the S&amp;P 500 rally&nbsp;&nbsp;Yahoo Finance",
+      "content": "The stock market's biggest 2027 trap could be hiding behind the S&P 500 rally\nThe stock market could crush it in 2027. But your portfolio may not light it up.\nCiti's strategy team sees the S&P 500 ( ^GSPC ) hitting 8,300 next year. That's a pretty bullish call while staring down the barrel of more interest rate hikes and AI spending unknowns . There's just one problem with that prediction: A whole lot of stocks are already getting their butts kicked!\nAbout 40% of S&P 500 stocks are down at least 20% from their highs, per Citi. That's a lot of damage to recover from against the backdrop of numerous headwinds. I see you, blue wave.\nAnd the AI trade isn't getting an automatic pass. Citi expects semiconductor earnings growth to cool as supply catches up with demand and pricing pressure starts chewing into margins. Micron's ( MU ) subdued outlook last week may have offered investors an early taste of what's coming.\nThis is where I think investors need to get their heads out of the index-level forecasts. The AI spending bonanza has created some enormous winners, but that doesn't mean every company cashing an AI check is going to keep printing money.\nVeteran economist and investor Mohamed El-Erian made a similar point . He told me on Sozzi Unleashed that technology stocks had gotten \"ridiculously cheap\" before this latest rebound, but warned that the market narrative was now getting carried away. He also sees a potentially nasty tail risk in the financing behind the AI boom.\nInvestors are getting very comfortable with the trillions in spending. They may be a lot less comfortable when they have to start demanding returns on it!\nMath.sign(t - n)\" __svelte_plugins=\"[object Object],[object Object]\" data=\"[object Object]\"> :host{display:inline-block;direction:ltr;white-space:nowrap;line-height:1}span{display:inline-block}:host([data-will-change]) span{will-change:transform}.number,.digit{padding:round(nearest, calc(var(--number-flow-mask-height, 0.25em) / 2), 1px) 0}.symbol{white-space:pre} 7 , 4 3 0 . 9 3 :where(number-flow-svelte){line-height:1}number-flow-svelte > span{font-kerning:none;display:inline-block;padding:calc(round(nearest, calc(var(--number-flow-mask-height, 0.25em) / 2), 1px) * 2) 0} 7,430.93 Math.sign(t - n)\" __svelte_plugins=\"[object Object],[object Object]\" data=\"[object Object]\"> :host{display:inline-block;direction:ltr;white-space:nowrap;line-height:1}span{display:inline-block}:host([data-will-change]) span{will-change:transform}.number,.digit{padding:round(nearest, calc(var(--number-flow-mask-height, 0.25em) / 2), 1px) 0}.symbol{white-space:pre} + 5 2 . 4 9 :where(number-flow-svelte){line-height:1}number-flow-svelte > span{font-kerning:none;display:inline-block;padding:calc(round(nearest, calc(var(--number-flow-mask-height, 0.25em) / 2), 1px) * 2) 0} +52.49 Math.sign(t - n)\" __svelte_plugins=\"[object Object],[object Object]\" data=\"[object Object]\"> :host{display:inline-block;direction:ltr;white-space:nowrap;line-height:1}span{display:inline-block}:host([data-will-change]) span{will-change:transform}.number,.digit{padding:round(nearest, calc(var(--number-flow-mask-height, 0.25em) / 2), 1px) 0}.symbol{white-space:pre} ( + 0 . 7 1 % ) :where(number-flow-svelte){line-height:1}number-flow-svelte > span{font-kerning:none;display:inline-block;padding:calc(round(nearest, calc(var(--number-flow-mask-height, 0.25em) / 2), 1px) * 2) 0} (+0.71%)\nTech investor Dan Niles offered an even simpler way to approach the coming year.\n\"I'm looking for companies that have got tailwinds behind them. I don't want headwinds,\" he said on Sozzi Unleashed .\nThat's the assignment for you all next year: Find the companies with real pricing power, durable demand, and earnings that can actually deliver. Stop buying the AI story just because somebody slapped the acronym on a presentation.\nCiti still sees 11% earnings growth next year and thinks easier Fed policy later in the year could give cyclical stocks a boost.\nJust don't confuse a rising index with everybody making money. The market can have a fantastic year while your portfolio gets absolutely smoked.\nFollow Brian Sozzi on X @BrianSozzi , Instagram , and LinkedIn . Tips on stories? Email him at brian.sozzi@yahoofinance.com.",
+      "published": "2026-12-27T12:00:00+00:00",
+      "source": "GN Markets",
+      "sources": [
+        "GN Markets"
+      ],
+      "source_count": 1,
+      "category": "markets",
+      "category_zh": "市场",
+      "stars": 3,
+      "score": 13.3,
+      "is_hypothetical": true,
+      "why_important": "含假设 / 演习 / 推测成分，实际落地前影响力有限，已降权。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
+      "link": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
+      "summary": "The US president resumes attacks on the central bank, demanding lower interest rates.",
+      "content": "Share Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia on social media\nTrump has dramatically ramped up pressure on the central bank since his return to the White House in January 2025, raising concerns about the Fed's continuing independence [File: Andrew Harnik/AP]\nUnited States President Donald Trump has blasted the Federal Reserve as a bigger “enemy” than China or Russia in his latest broadside demanding the central bank lower interest rates.\nIn a social media post on Sunday, Trump said the US should have the lowest interest rates in the world, claiming that countries with lower borrowing costs are “substantially subsidised” by the world’s largest economy and less creditworthy.\nlist of 4 items list 1 of 4 Trump refuses to sign US Congress’s effort to restrict chip sales to China\nlist 2 of 4 How Trump’s fuel embargo is devastating healthcare in Cuba\nlist 3 of 4 Can Mali, Burkina Faso and Niger escape foreign influence?\nlist 4 of 4 Serbia’s Saicic set to win presidential vote\nTrump also claimed, falsely, that interest payments on the US national debt accounted for a greater share of government spending than any other expense.\nInterest payments were the third-largest federal expenditure in 2026, after Social Security and Medicare, amounting to $1.1 trillion, according to the Committee for a Responsible Federal Budget, a non-partisan advocacy group.\n“The Federal Reserve, not China, Russia, or anyone else, is our Country’s biggest and most dangerous enemy,” Trump posted on Truth Social alongside a graphic showing the lower benchmark interest rates of countries including China, Canada, South Korea, New Zealand and Japan.\n“When they destroy our Wealth, and refuse to allow the Great Economic Engine, that over the last two years has been built, to not do the job for which it was intended, very bad things happen, and happen FAST.”\nTrump has long railed against the Fed’s monetary policy decisions, arguing the US economy has been held back from its growth potential due to unjustifiably high interest rates.\nCentral banks typically raise interest rates when policymakers are concerned that prices are increasing too quickly. Higher interest rates cool inflation but also dampen economic growth by making borrowing more costly.\nTrump and his subordinates have dramatically ramped up pressure on the central bank since the Republican’s return to the White House in January 2025, raising concerns about the Fed’s continuing independence.\nLast year, Trump ordered the removal of Lisa Cook, one of seven members of the Fed’s board of governors, triggering an ongoing legal case over the president’s authority to fire Fed appointees at will.\nIn June, the US Supreme Court ruled that Trump had failed to grant Cook notice and a chance to respond to her dismissal, allowing her to stay in her role as she pursues litigation in the lower courts.\nTrump’s Department of Justice also opened a criminal probe into former Fed chairperson Jerome Powell over the renovation of the central bank’s Washington, DC, headquarters and his Congressional testimony about the project.\nProsecutors said in April that they had closed the investigation without bringing charges.\nThe Fed earlier this month announced its second interest rate hike of 2026, citing the persistence of inflation above its 2 percent target.\nTrump lambasted the Fed’s decision to lift its key rate to a range of 4 percent to 4.25 percent, accusing the central bank of “doing everything possible to kill” the US economy.",
+      "published": "2026-12-28T03:55:21+00:00",
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "source_count": 1,
+      "category": "finance",
+      "category_zh": "全球金融",
+      "stars": 3,
+      "score": 13.3,
+      "is_hypothetical": false,
+      "why_important": "央行与利率相关信息会快速传导到全球资产定价。",
+      "possible_impact": "可能影响：美债 / 美元 / 美股 / A股 / 港股 / 人民币 及相关产业链。",
+      "assets": [
+        "美债",
+        "美元",
+        "美股",
+        "A股",
+        "港股",
+        "人民币"
+      ]
+    },
+    {
+      "title": "US Democrats, some Republicans warn against Trump attack on Cuba - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
+      "summary": "US Democrats, some Republicans warn against Trump attack on Cuba&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-28T03:37:20+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 13.2,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Malaysia's Anwar to meet king amid political crisis - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdmhhNExnY2NxUlJtNmEyczBvSHBWLUxCU2JRYkRncWtxV3d2Z0JPSGVLekREWkZJQWVfVWZrSWNNeGp2ZUFuV0JaUmJWTHhIOHNnYXJCTWYybTZkbWJOSnB3dFRBOGlVMVpnMTdrb3NVWlM3UXhKX0VEMU5Oak50c203bW51WmpuQ0xWbDhLeDZvd3VyUjB1NkVRVmJQejg5T3NZaA?oc=5",
+      "summary": "Malaysia's Anwar to meet king amid political crisis&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-28T02:10:28+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 13.2,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+      "link": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+      "summary": "Trump is reportedly angry after alleging Cuba is building more drones and missiles, according to call with FoxDonald Trump reportedly cast Cuba’s drones and missiles as a direct threat to the United States during a phone call with a Fox News correspondent on Sunday, during which the president also said: “We have a chance to free Cuba.”Reporting from Tel Aviv, Trey Y",
+      "content": "",
+      "published": "2026-12-27T21:47:29+00:00",
+      "source": "Guardian World",
+      "sources": [
+        "Guardian World"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 13.2,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Four killed in Nepal helicopter crash - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVW1Vc1VaN09BMG9MVXpaZDBSTk1sR0hpeUJKcWtqRnZ6MG1VNXhUYzdIazQ3SG05aWdiRGxVOGhnYVE2OVFIQ2EzUktNU1Fub1Rla040S1RzaEhSREJWWFc2TGV1RVhJSjBreGYxUkVMVkVnRUtrTklXNGpzRHNjUENVMFIzRVVBUlRqeU9PT25fVzA?oc=5",
+      "summary": "Four killed in Nepal helicopter crash&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-27T13:12:57+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World"
+      ],
+      "source_count": 1,
+      "category": "europe",
+      "category_zh": "欧洲",
+      "stars": 3,
+      "score": 13.1,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Tanker struck by unknown projectile off Oman's Khasab, UKMTO says - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPek92Mkx0aHluQzlVbGlLdEpDQ19OUndzdWdwU1J2dFBPU190am1BT0FMaDFHaFo5YnNQaWcwbEtvcEhqOW9EWWZsM0d6UEJDV3pmbkM2R1NaNkluaElRaHprV0Y2SHR5dFZZMXdyWjh4VThWRUtUa29fa2xuVVBibVZJbXR0LWo1aU54Mlk5Ty13aWxiVGdDb08yNDFVbkxvaE5vbVVwYk9CQUh5Mno0cDQ4ay1FNHRF?oc=5",
+      "summary": "Tanker struck by unknown projectile off Oman's Khasab, UKMTO says&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-27T21:39:10+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World"
+      ],
+      "source_count": 1,
+      "category": "europe",
+      "category_zh": "欧洲",
+      "stars": 3,
+      "score": 12.9,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响：油运 及相关产业链。",
+      "assets": [
+        "油运"
+      ]
+    },
+    {
+      "title": "Study Finds Air War on Iran Was Deeply Flawed - Newser",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOHVqcVcyUENRMkZuQzVfRDdIbDVUWF9yWm5rVEwzdFJrUHI2elZ6YWw5MzVrdG5wQkJFelNkalBlX3VnaFExM1NjNFI4enZnOGxfS0c4RUlDMUI3ZDFueEQyblh2UFVGLURSdzdEZkFkcURBMENTUHJXcEdQQm1vd05QakdrRXhwSGZ4YWFsTQ?oc=5",
+      "summary": "Secret review warns munitions, planning woes would be problems in a conflict with China\nAn Air Force Thunderbird pilot prepares to perform at the 2023 Thunder and Lightning Over Arizona in 2023. (Getty Images)\nA review of the handling of the attacks on Iran commissioned by the Air Force has found a series of failures and shortcomings, leading to the conclusion that the US was not militarily prepar",
+      "content": "Secret review warns munitions, planning woes would be problems in a conflict with China\nAn Air Force Thunderbird pilot prepares to perform at the 2023 Thunder and Lightning Over Arizona in 2023. (Getty Images)\nA review of the handling of the attacks on Iran commissioned by the Air Force has found a series of failures and shortcomings, leading to the conclusion that the US was not militarily prepared for the war and would have more difficulty now fighting off a stronger opponent&mdash;such as China. The secret RAND Corporation study, ordered by Air Combat Command and obtained by officials who spoke to the New York Times about it, found the US air campaign that began Feb. 28 was hobbled by flawed planning, sluggish targeting, severe communications breakdowns, and a stunning burn rate of munitions&mdash;using twice as many in six weeks as expected.\nRebuilding key missile stocks to be ready for a fight with China could take five to 10 years, the report warned. RAND concluded that current processes leave the US unable to conduct major combat operations at the speed and scale a China conflict would demand, even as President Trump and Defense Secretary Pete Hegseth have repeatedly hailed the Iran operation as an unqualified success. \"Current war fighting processes have shown we are unable to meet major combat operations,\" the report says of the air war against Iran, per the Times .\nPentagon spokesman Sean Parnell would not confirm or deny the existence of the study, per the Independent . \"US forces supporting ongoing operations in the Middle East have achieved historic success in fulfilling the president's military objectives, despite constant attempts by media outlets to undermine their efforts,\" he said.",
+      "published": "2026-12-27T22:02:00+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 12.9,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Kremlin’s war against Ukraine spills across borders - Financial Times",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUlo4OHZqQzRBZEpiUmg3WHA5MU5fenRQaHZ6WGJUamVOTzBsbEdlNW1ITG5nU1FUeG5nRTBFbG5MZC14RDlYdEFCZW50RXk4eEM0WDRucl9nU1h5djhxR09ZSGlXWTkzamVzQlJ4dHNzOW9Cd2diLTRYWTVNUk4tTlIyWWM?oc=5",
+      "summary": "Kremlin’s war against Ukraine spills across borders&nbsp;&nbsp;Financial Times",
+      "content": "",
+      "published": "2026-12-27T15:08:39+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 12.9,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "US commanders kept in dark ahead of Donald Trump, Netanyahu’s Iran war - The Jerusalem Post",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11eUNoNVRJdDF0RXl2NTBFZ01Pam5lZHRWRXRsLW5BRmU0Xy11ZlRHaHItbTgzMnRvYVVubG1NaUN0MkFrNlYzZlh6SWZrWTV1eDd3dUUzWXJvTHZOcmhJVWtsRXZaWGZZbFE?oc=5",
+      "summary": "US commanders kept in dark ahead of Donald Trump, Netanyahu’s Iran war&nbsp;&nbsp;The Jerusalem Post",
+      "content": "Trump, Netanyahu’s accelerated Iran war timeline left US military scrambling - report\nAmerican military commanders were reportedly kept in the dark until shortly before the war, leaving officers with insufficient time and personnel to prepare for the expanded bombing campaign.\nPrime Minister Benjamin Netanyahu is dealing with a US president who is personally, emotionally, and politically invested in his fate. Trump has never hidden his view that Netanyahu should be pardoned. Here, the two stand together in the Knesset, during Trump’s October visit.\n( photo credit : Evelyn Hockstein, pool/Getty Images )\nUS President Donald Trump and then-prime minister Benjamin Netanyahu's accelerated timeline for launching the war against Iran left American military planners scrambling to prepare for a large-scale bombing campaign, with many US military commanders kept uninformed until the last minute, The New York Times reported on Sunday, citing current and former officials.\nThe combination of rapidly expanding military objectives, stringent secrecy surrounding the joint Israeli-American operation, and insufficient personnel left the US Air Force struggling to complete preparations ahead of the outbreak of the war on February 28.\nJust six weeks before the launch of Operation Epic Fury , Trump and his senior military advisers had been preparing for a considerably smaller operation intended to support Iranian anti-regime protesters.\nHowever, with Netanyahu&#x27;s encouragement, Trump significantly expanded the scope of the planned military campaign within weeks, requiring US military planners to prepare for thousands of potential strikes rather than a limited operation.\nAir force officers at US Central Command (CENTCOM) were subsequently forced to gather and analyze substantial amounts of intelligence under considerable time constraints.\nAn F/A-18E Super Hornet, assigned to Strike Fighter Squadron 151, launches from the flight deck of Nimitz-class aircraft carrier USS Abraham Lincoln during the ongoing conflict with Iran July 31, 2026. (credit: US NAVY/HANDOUT VIA REUTERS)\nThe situation was further complicated by the strict secrecy surrounding Israeli-American preparations for the war, with security concerns resulting in many American military commanders being excluded from planning discussions until shortly before the operation began, officials told the Times.\nThe accelerated timeline and expanded objectives left CENTCOM&#x27;s air force component with insufficient personnel and time to complete the necessary preparations.\nThe Jerusalem Post previously reported that the final decision to launch the joint Israeli-American campaign came considerably later than some accounts had suggested.\nSecret US Air Force study exposes operational failures\nThe officials&#x27; accounts provided context for the findings of a previously undisclosed study commissioned by the US Air Force&#x27;s Air Combat Command, which identified significant shortcomings in American military preparedness during the opening stages of the Iran war.\nThe approximately 80-page report, compiled by the RAND Corporation and completed in late June, examined the first 40 days of the conflict and drew on interviews with dozens of Air Force officers.\nAccording to individuals familiar with the study, the air force entered the war without sufficient personnel to evaluate potential targets, plan operations, or effectively assess the results of American strikes.\nMilitary planners also lacked adequate contingency plans to address unexpected operational difficulties, while disruptions to secure communications hampered coordination with regional allies.\nThe problems became apparent to senior American military officials shortly after the war began, prompting Chairman of the Joint Chiefs of Staff Gen. Dan Caine to transfer Lt.-Gen. David Iverson, then serving as deputy commander of US Forces Korea, and additional officers to reinforce the air force&#x27;s planning capabilities in the Middle East.\nThe Pentagon did not publicly disclose the reassignment, which came as US Defense Secretary Pete Hegseth was publicly praising the success of the American military campaign.\nIran war shortcomings could undermine US readiness against China\nThe RAND study also found that the US Air Force had expended twice as many munitions as CENTCOM had anticipated in less than six weeks of fighting.\nReplenishing offensive weapons stockpiles to levels necessary for a potential war against China could take between five and 10 years, the report estimated.\nThe study warned that unless the shortcomings exposed during the Iran campaign were addressed, the US military “will not be able to execute a China fight at the speed, scope and scale necessary for success.”\nThe findings follow earlier revelations that CENTCOM Commander Adm. Brad Cooper had raised concerns with the Trump administration about preparations for the aftermath of the conflict less than two weeks before the war began.\nWhile Cooper&#x27;s assessment focused on the potential consequences of the military campaign, the RAND study highlighted shortcomings in preparations for the fighting itself.\nThe Trump administration declined to address the specific findings of the study, instead defending the military&#x27;s achievements in Iran.\nWhite House spokeswoman Anna Kelly said that the US military “achieved all of the goals laid out during Operation Epic Fury.”\nThe air force declined to comment, while a RAND spokesperson said the organization had not provided the document to the Times and could not comment on its authenticity or contents.\nThe one email that makes sense of the Middle East. Iran, the Gulf, Syria, Turkey, and whatever moved that day, from The Jerusalem Post, every evening.",
+      "published": "2026-12-27T16:17:26+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 12.9,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "UBP stays underweight China, moves towards neutral on U.S. technology - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONDZIbU1yQ0hNYTIzZ0g4MTBLSzJfQmo4QWlhS2JmMGJ3OHIxWUdsYmFQdjlkN1pkanpPT3pJcUZkTnpIb0JlQVpFSU1jTnpib1FDU0lrUzN3dndyUm5VZzVMY19ITFBpbDFPUWt4bmlpVkV5U25RRHZXYmV4N2hZWlZtV1MySzhTM0g3OHczTVVtZTV6d0UyVTVIbnFrdnRVaXJBVHgwbzlUWTRrbXc?oc=5",
+      "summary": "UBP stays underweight China, moves towards neutral on U.S. technology&nbsp;&nbsp;CNBC",
+      "content": "UBP stays underweight China, moves towards neutral on U.S. technology\nShare Share Article via Facebook Share Article via Twitter Share Article via LinkedIn Share Article via Email\nUBP stays underweight China, moves towards neutral on U.S. technology\nUBP&#x27;s Kieran Calder says challenges in China&#x27;s property sector persist despite efforts to address them, while fresh chip export restrictions add uncertainty following an extension of the trade truce. He also highlights UBP&#x27;s shift towards a more neutral stance on U.S. technology.\nChip stocks are way oversold, says Yorkville Ives&#x27; Dan Ives\nPres. Trump reportedly plans to sign sweeping exports bill despite reservations\nJobs that are repetitive in nature are most in danger due to AI, says Pelgo&#x27;s Chieh Huang\nFormer CEA chair Jason Furman: A Fed hike in January might be all they need to do\nChip stocks are way oversold, says Yorkville Ives&#x27; Dan Ives\nPres. Trump reportedly plans to sign sweeping exports bill despite reservations\nJobs that are repetitive in nature are most in danger due to AI, says Pelgo&#x27;s Chieh Huang\nFormer CEA chair Jason Furman: A Fed hike in January might be all they need to do",
+      "published": "2026-12-28T03:23:59+00:00",
+      "source": "GN China",
+      "sources": [
+        "GN China"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 12.9,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响：A股 / 港股 / 人民币 及相关产业链。",
+      "assets": [
+        "A股",
+        "港股",
+        "人民币"
+      ]
+    },
+    {
+      "title": "Trump Taiwan Warning: Why He Calls a Chinese Attack \"Inevitable\" and What It Means - Diplomacy and Law",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sUW0wU2wyc3FScUoteVJISmkybUpwWDc3MGM0RlV2UzZZZXVwWEZzZjBlTjFUNGF2VXVmMFhhZlQ2STdlREZUd21LdXNYMlpnYUwtV0s5N0VBeUhWdlE?oc=5",
+      "summary": "Trump Taiwan Warning: Why He Calls a Chinese Attack \"Inevitable\" and What It Means&nbsp;&nbsp;Diplomacy and Law",
+      "content": "The Trump Taiwan warning reported on December 27, 2026, arose from a dispute over American semiconductor export restrictions. In a message reportedly sent on President Donald Trump&#x27;s behalf to congressional lawmakers over the Christmas holiday, a Chinese attack on Taiwan was described as “inevitable” because of legislation restricting China&#x27;s access to advanced semiconductor technology.\nThe message also characterized Taiwan as part of China, departing from Washington&#x27;s established diplomatic language concerning the island&#x27;s sovereignty. No formal change in American recognition policy has been established, however, and available public intelligence does not substantiate the prediction of an inevitable attack.\nThe disagreement between Trump and Congress concerns whether restricting China&#x27;s access to advanced technology strengthens American national security or increases the risk of confrontation with Beijing. It also raises questions about Washington&#x27;s existing legal commitments toward Taiwan.\n1. Why Trump Says a Chinese Attack on Taiwan Is Inevitable\nAccording to Axios (2026), Trump claimed in the privately circulated message that China would not have considered attacking Taiwan during his presidency were it not for the semiconductor legislation. The message requested an emergency congressional meeting and warned that the dispute could escalate into a wider international conflict.\nThe Export Controls Modernization Act of 2026 (S. 6088) passed the Senate by unanimous consent on December 19 and received a 331–0 vote in the House of Representatives on December 21. The chip export bill  seeks to restrict China&#x27;s access to advanced semiconductors and manufacturing equipment through tighter export controls.\nTrump&#x27;s argument rests partly on his characterization of Taiwan as Chinese territory, suggesting that restricting China&#x27;s access to semiconductors makes little sense when substantial chip production occurs in Taiwan. He also contends that the restrictions could accelerate China&#x27;s technological independence and damage American commercial interests.\nHaving indicated on December 24 that he would sign the legislation, Trump announced on December 27 that he would allow it to become law without his signature (Reuters, 2026).\nUnder Article I, Section 7 of the US Constitution, a bill can become law without presidential approval ten days after its presentation to the president, excluding Sundays, if it has not been returned and congressional adjournment does not prevent its return. Trump&#x27;s announced refusal to sign the legislation is distinct from a veto.\nChina&#x27;s Ministry of Commerce had already threatened countermeasures against the legislation. Its response concerned economic restrictions and international supply chains rather than a declared intention to attack Taiwan.\nFollowing Trump&#x27;s December 15 meeting with Chinese President Xi Jinping in Florida, Beijing claimed that the American president had expressed opposition to the positions and actions of Taiwan&#x27;s leadership. The US State Department disputed that account on December 18, reaffirming that American policy remained unchanged.\nTrump subsequently characterized Taiwanese semiconductor production as Chinese manufacturing. Taiwan&#x27;s Ministry of Foreign Affairs rejected that description on December 19, maintaining that Taiwan and the People&#x27;s Republic of China are not subordinate to one another. Trump repeated his characterization in a December 27 social media post (Ministry of Foreign Affairs of Taiwan, 2026; Associated Press, 2026).\nWashington&#x27;s One China policy differs substantially from Beijing&#x27;s One China principle. The United States recognizes the People&#x27;s Republic of China as the sole legal government of China but acknowledges, rather than endorses, Beijing&#x27;s position concerning Taiwan&#x27;s sovereignty.\nAmerican policy rests principally on the three US-China joint communiqués, the Taiwan Relations Act, and the Six Assurances communicated to Taiwan in 1982. Among those assurances was the American position that Washington had not agreed to take a position on Taiwan&#x27;s sovereignty (Congressional Research Service, 2026).\nIn Zivotofsky v. Kerry  (2015), the US Supreme Court held that the president possesses exclusive constitutional authority over formal recognition, including determinations concerning territorial boundaries. Congress nevertheless retains substantial legislative authority over other aspects of foreign relations.\nA formal presidential recognition decision could alter Washington&#x27;s diplomatic position. However, the legal effects of state recognition in international law  must be distinguished from the determination of territorial sovereignty itself.\nTrump&#x27;s remarks carry diplomatic weight, but no formal recognition decision accepting Beijing&#x27;s sovereignty claim has been established. The State Department&#x27;s December 18 reaffirmation of American policy also preceded the latest warning.\nThe March 2026 Annual Threat Assessment of the US Intelligence Community concluded that Chinese leaders were not then planning an invasion of Taiwan in 2027 and had no fixed timetable for achieving unification.\nAmerican intelligence also assessed that China continued developing military capabilities relevant to a potential conflict while preferring to achieve unification without military confrontation where possible (ODNI, 2026).\nThe absence of a fixed invasion timetable does not exclude other forms of military coercion. Nor can an intelligence assessment published nine months before the latest congressional legislation conclusively establish Beijing&#x27;s current intentions.\nSemiconductor export restrictions may intensify strategic competition by increasing Beijing&#x27;s concerns about technological dependence and American containment. Uncertainty surrounding Washington&#x27;s willingness to defend Taiwan could also complicate Chinese assessments of the potential costs of military action.\nThe risk of conflict is real, but Trump&#x27;s prediction goes beyond the available public evidence. Neither the semiconductor dispute nor China&#x27;s announced economic countermeasures establishes that Beijing has decided to attack Taiwan.\nThe Taiwan Relations Act of 1979 remains the principal American statutory framework governing unofficial relations with Taiwan. Under 22 U.S.C. § 3301, attempts to determine Taiwan&#x27;s future through nonpeaceful means constitute a threat to regional security and a matter of grave concern to the United States.\nThe legislation establishes a policy of maintaining American capacity to resist force or coercion against Taiwan. Section 3302(a) provides for making defensive articles and services available to enable Taiwan to maintain sufficient self-defense capabilities.\nNeither provision creates an automatic obligation to deploy American military forces. Washington&#x27;s policy of strategic ambiguity leaves uncertainty about the circumstances under which the United States would intervene directly.\nTrump&#x27;s earlier description of arms sales to Taiwan as a negotiating instrument with Beijing raises additional concerns, particularly as a proposed $14 billion arms package was still awaiting presidential approval in December (Associated Press, 2026).\nSection 3302(b) directs the president and Congress to determine the nature and quantity of defensive articles and services based solely on their judgment of Taiwan&#x27;s needs. Using arms transfers as a diplomatic bargaining instrument raises questions about how that statutory requirement is being applied.\nUnder Section 3302(c), the president must promptly inform Congress of threats to Taiwan&#x27;s security and resulting dangers to American interests. Appropriate American action must subsequently be determined through constitutional processes.\nWhether the privately circulated message and request for an emergency congressional meeting satisfy that notification requirement remains unclear. The provision itself supplies no independent authorization for military intervention.\n5. Could the Chip Bill Justify a Chinese Attack on Taiwan?\nSemiconductor export restrictions do not constitute an armed attack within the meaning of Article 51 of the United Nations Charter. Even if Beijing considers the legislation economically damaging or inconsistent with international trade obligations, such objections provide no independent entitlement to exercise military self-defense under international law .\nArticle 8 of China&#x27;s Anti-Secession Law of 2005 identifies three circumstances for employing nonpeaceful measures: actual Taiwanese secession, major incidents entailing secession, or the complete exhaustion of possibilities for peaceful reunification. Semiconductor export restrictions are not expressly identified among those conditions.\nChinese domestic legislation cannot independently establish the international legality of military action. Nevertheless, the application of Article 2(4) of the UN Charter, which prohibits the threat or use of force in international relations, raises disputed questions concerning Taiwan&#x27;s international legal status .\nBeijing characterizes the dispute as an internal territorial matter. Some legal interpretations question whether the interstate prohibition on force applies between mainland China and Taiwan. Ediger (2018), by contrast, argues that contested states such as Taiwan can possess limited protections under international law governing the use of force, notwithstanding their uncertain status and limited diplomatic recognition.\nUN General Assembly Resolution 2758 of 1971 restored the rights of the People&#x27;s Republic of China at the United Nations and recognized its representatives as the only legitimate representatives of China. Beijing interprets the resolution as supporting its One China principle, although the text neither expressly mentions Taiwan nor determines its territorial sovereignty.\nTrump&#x27;s statements cannot resolve these competing legal positions. Uncertainty concerning Taiwan&#x27;s international status does not establish an unrestricted Chinese entitlement to use military force.\nTrump&#x27;s Taiwan warning calls into question the consistency of Washington&#x27;s public position on Taiwanese sovereignty. Its immediate diplomatic significance concerns the credibility of American policy rather than an established change in recognition or an abandonment of existing statutory commitments.\nThe semiconductor dispute may aggravate tensions between Washington and Beijing, but economic restrictions provide no independent international legal justification for military retaliation. The Taiwan Relations Act also remains operative regardless of Trump&#x27;s characterization of the island.\nSubsequent American diplomatic declarations, congressional consultations, arms-transfer decisions, and changes in Chinese military activity will offer a more reliable indication of Taiwan&#x27;s security prospects. For now, conflict remains a serious strategic risk, not an inevitable outcome.\nAmerican Institute in Taiwan (1982) Declassified Cables: Taiwan Arms Sales & Six Assurances (1982)  [online]. Available at: https://web-archive-2022.ait.org.tw/our-relationship/policy-history/key-u-s-foreign-policy-documents-region/six-assurances-1982/index.html  (Accessed: 28 December 2026).\nAnti-Secession Law of the People&#x27;s Republic of China (2005) Adopted and entered into force on 14 March 2005, Article 8. Available at: https://eng.mod.gov.cn/xb/Publications/LR/4888396.html  (Accessed: 28 December 2026).\nAssociated Press (2026a) ‘US State Department disputes China’s account of Trump’s Taiwan remarks at dinner with Xi’, 18 December [online]. Available at: https://apnews.com/article/c42ac54fca202e2cbcd396376d0d84ff  (Accessed: 28 December 2026).\nAssociated Press (2026b) ‘Trump’s “made in China” comments on Taiwanese chips raise questions about US policy’, 21 December [online]. Available at: https://apnews.com/article/6208cd3c5ac556eafe80899f51643451  (Accessed: 28 December 2026).\nAssociated Press (2026c) ‘Trump says he won’t sign chips export control bill but it will become law without him’, 27 December [online]. Available at: https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d  (Accessed: 28 December 2026).\nAxios (2026) ‘Exclusive: Trump warns chip bill could lead to World War III’, 27 December [online]. Available at: https://www.axios.com/2026/12/27/trump-china-taiwan-invasion  (Accessed: 28 December 2026).\nCongressional Research Service (2026) Taiwan: Background and U.S. Relations . Report IF10275, updated 16 December 2026. Washington, DC: Congressional Research Service. Available at: https://www.everycrsreport.com/reports/IF10275.html  (Accessed: 28 December 2026).\nConstitution of the United States of America (1787) Adopted on 17 September 1787, Article I, Section 7. Available at: https://constitution.congress.gov/static/files/Literal_Print_of_Constitution_MCT_1.9.26.pdf  (Accessed: 28 December 2026).\nEdiger, M.L. (2018) ‘International law and the use of force against contested states: The case of Taiwan’, New York University Law Review , 93(6), pp. 1668–1706. Available at: https://nyulawreview.org/wp-content/uploads/2018/12/NYULawReview-93-6-Ediger.pdf  (Accessed: 28 December 2026).\nExport Controls Modernization Act of 2026 (2026) S. 6088, 119th Congress, 2nd Session, enrolled bill, 22 December 2026. Available at: https://www.govinfo.gov/app/details/BILLS-119s6088enr  (Accessed: 28 December 2026).\nMinistry of Foreign Affairs of Taiwan (2026) MOFA response to US President Trump’s remarks on chip export controls , 19 December [online]. Available at: https://en.mofa.gov.tw/News_Content.aspx?n=1330&s=123653&sms=274  (Accessed: 28 December 2026).\nOffice of the Director of National Intelligence (ODNI) (2026) Annual Threat Assessment of the U.S. Intelligence Community . March 2026. Washington, DC: Office of the Director of National Intelligence. Available at: https://archive.dni.gov/files/ODNI/documents/assessments/ATA-2026-Unclassified-Report.pdf  (Accessed: 28 December 2026).\nReuters (2026) ‘Trump won’t sign China AI chip bill but will let it become law’, 27 December [online]. Available at: https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/  (Accessed: 28 December 2026).\nSupreme Court of the United States (2015) Zivotofsky v. Kerry , judgment of 8 June 2015, 576 U.S. 1 (2015). Available at: https://www.law.cornell.edu/supremecourt/text/13-628  (Accessed: 28 December 2026).\nTaiwan Relations Act (1979) Enacted on 10 April 1979, Public Law 96-8, 93 Stat. 14, codified at 22 U.S.C. §§ 3301–3316. Available at: https://www.govinfo.gov/content/pkg/STATUTE-93/pdf/STATUTE-93-Pg14.pdf  (Accessed: 28 December 2026).\nUnited Nations (1945) Charter of the United Nations . Signed on 26 June 1945, entered into force on 24 October 1945, Articles 2(4) and 51. Available at: https://www.un.org/en/about-us/un-charter/full-text  (Accessed: 28 December 2026).\nUnited Nations General Assembly (1971) Restoration of the Lawful Rights of the People&#x27;s Republic of China in the United Nations , Resolution 2758 (XXVI), A/RES/2758(XXVI), 25 October 1971. Available at: https://digitallibrary.un.org/record/192054  (Accessed: 28 December 2026).\nUnited States Congress (2026) Congressional Record , Volume 172, No. 195, Senate proceedings, 19 December 2026. Available at: https://www.govinfo.gov/content/pkg/CREC-2026-12-19/html/CREC-2026-12-19-pt1-PgS6844.htm  (Accessed: 28 December 2026).\nUnited States House of Representatives (2026) Roll Call 382: Export Controls Modernization Act (S. 6088) , 21 December [online]. Available at: https://clerk.house.gov/Votes/2026382  (Accessed: 28 December 2026).\nUnited States of America and People&#x27;s Republic of China (1972) Joint Communiqué of the United States of America and the People&#x27;s Republic of China (Shanghai Communiqué) , 28 February 1972. Available at: https://web-archive-2017.ait.org.tw/en/us-joint-communique-1972.html  (Accessed: 28 December 2026).\nUnited States of America and People&#x27;s Republic of China (1979) Joint Communiqué on the Establishment of Diplomatic Relations . Released on 15 December 1978, effective 1 January 1979. Available at: https://web-archive-2017.ait.org.tw/en/us-joint-communique-1979.html  (Accessed: 28 December 2026).\nUnited States of America and People&#x27;s Republic of China (1982) Joint Communiqué of the United States of America and the People&#x27;s Republic of China , 17 August 1982. Available at: https://web-archive-2017.ait.org.tw/en/us-joint-communique-1982.html  (Accessed: 28 December 2026).\nIf our analysis helped you better understand an issue or supported your research, consider making a contribution. Your support helps fund independent research and keeps our international law publications freely accessible to everyone.",
+      "published": "2026-12-28T01:00:57+00:00",
+      "source": "GN China",
+      "sources": [
+        "GN China"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 12.9,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响：A股 / 港股 / 人民币 / 台积电 / 半导体 / 亚太市场 及相关产业链。",
+      "assets": [
+        "A股",
+        "港股",
+        "人民币",
+        "台积电",
+        "半导体",
+        "亚太市场"
+      ]
+    },
+    {
+      "title": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOThPeGxocHB4a3l6czRudTgxNW9UN1NpTXJBWW9HREQ2MkxuTUwyRTJ0cURoRTdEY044Z2ktQWRteEwxd1poUGQ2M05FUW9yTWJEM3pKR0dYWHBvaEV2QkJmdVM2Z0pLbGtVaGI4MUtOVlhqOUZ2d2kxX21rMlJnNXhQOFF3SHZDTnl6Q0RwNDFLaWtjOWRYLXVVMWV6cG5XQWdsN1Znd3BDM2lSMVE3cmNzWFpDNWZYRE1qYnhVQnM3a0ozUEV1NExIYmhHZw?oc=5",
+      "summary": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-27T13:11:22+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World",
+        "BBC World"
+      ],
+      "source_count": 2,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 12.9,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响：油运 及相关产业链。",
+      "assets": [
+        "油运"
+      ]
+    },
+    {
+      "title": "Exclusive: Trump warns chip bill could lead to World War III - Axios",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJR2pDNEdLOGNzbnRBSEpuQUlDcll0Um1STGxaMnpkemZUazJOWXdScER2bzl2WHBPMmZtQlJQS3JyQlVfMWozMmhjWEdxRjJxdm1JWmpLVjQ5eTkxVnczNGlkOHAzYWcwUUM1bw?oc=5",
+      "summary": "Exclusive: Trump warns chip bill could lead to World War III&nbsp;&nbsp;Axios",
+      "content": "",
+      "published": "2026-12-27T21:59:11+00:00",
+      "source": "GN Geopolitics",
+      "sources": [
+        "GN Geopolitics",
+        "GN China",
+        "GN AI"
+      ],
+      "source_count": 3,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 12.8,
+      "is_hypothetical": true,
+      "why_important": "含假设 / 演习 / 推测成分，实际落地前影响力有限，已降权。",
+      "possible_impact": "可能影响：科技股 / 半导体 及相关产业链。",
+      "assets": [
+        "科技股",
+        "半导体"
+      ]
+    },
+    {
+      "title": "New York family killed in crash while driving son home from jail after his charges were dropped - AP News",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa05qM0Y5UnU4VHpORlZFVDkzNVZFQWxZbmxGTkFTZUwwY0l1d1JYbkMtVk5hWkZGWk15SjR5TkxCcjNycXpiTUlaeXJUcUd3dnhVWXpHMEc1VUM4cmhlR3hhMUVocnFLUnp1T1FGZHlUR3ZEOXV1SjZsdmRZRDE3aDIzbWk1cUFZc3E1c0hwdDFDcWp6WWlN?oc=5",
+      "summary": "New York family killed in crash while driving son home from jail after his charges were dropped&nbsp;&nbsp;AP News",
+      "content": "",
+      "published": "2026-12-27T22:18:00+00:00",
+      "source": "AP World",
+      "sources": [
+        "AP World"
+      ],
+      "source_count": 1,
+      "category": "ai_tech",
+      "category_zh": "AI/科技",
+      "stars": 3,
+      "score": 12.6,
+      "is_hypothetical": false,
+      "why_important": "科技与半导体龙头动向常带动整个板块情绪。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "A helicopter crash on a Nepal mountain kills all 4 aboard - AP News",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMGxZbW5NVXhzdVdoQjZqdXdMZE53cV8yVGlGcW9QdWhyb1FEY0hpODFsMEtSOWlpbjRJRG5TekFoQm5jVEZDWkxkajFvSm1udjIwRy1XOHg2ZU85N0N5UkwxRmdGLTlNZWxqQmpwTUEwd3M0QmZIV2lnM0k1RHMtYUEtMW9MeThmelE?oc=5",
+      "summary": "A helicopter crash on a Nepal mountain kills all 4 aboard&nbsp;&nbsp;AP News",
+      "content": "",
+      "published": "2026-12-27T16:29:10+00:00",
+      "source": "AP World",
+      "sources": [
+        "AP World"
+      ],
+      "source_count": 1,
+      "category": "ai_tech",
+      "category_zh": "AI/科技",
+      "stars": 3,
+      "score": 12.6,
+      "is_hypothetical": false,
+      "why_important": "科技与半导体龙头动向常带动整个板块情绪。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOElEMEhRMnhUNUZ2end1dFF4NGwwd1gwYW4tUlYwNlVOaGZVWjRqOUFmZWQ0NXBIQm1SVjZxS2k2M0FrUUxQTUhheGloVFdUbTl6YmNvempoOE84eXB0cmtIaVRiS0FJZkNZZmo0bV84RlBFUVlJU0Qzc2tQb01kem8wZTVBX1pPRVlYTkd5LS0yX3NFcHFiWUVHdjBWcVA0ZkRuZlFtbE5TNUJ3RWNYOThiUkdoY1XSAbwBQVVfeXFMTmN2T3dZQ0o5NWlsSXFWRk5rRVIzZlZiNk9aUGVQVHNMWGVZNUloZ2VIOWs5blhUd3g0MFo2WXRkd0htWXNDekNFeXpfendQbTJhak1XX2cxVzNPdkttN2M0d0RaRzk5Wl90dzZoTTdPMVNSLU15eGtrUlNkbVRwTnJ0MEFXcjhxeEV2eWlWRVYwUENEcDBMRFVBeWlGSF9tU2YwczlhaTlUSlRIYWF1eFBrYk5qa3lDcTZmQVA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOOElEMEhRMnhUNUZ2end1dFF4NGwwd1gwYW4tUlYwNlVOaGZVWjRqOUFmZWQ0NXBIQm1SVjZxS2k2M0FrUUxQTUhheGloVFdUbTl6YmNvempoOE84eXB0cmtIaVRiS0FJZkNZZmo0bV84RlBFUVlJU0Qzc2tQb01kem8wZTVBX1pPRVlYTkd5LS0yX3NFcHFiWUVHdjBWcVA0ZkRuZlFtbE5TNUJ3RWNYOThiUkdoY1XSAbwBQVVfeXFMTmN2T3dZQ0o5NWlsSXFWRk5rRVIzZlZiNk9aUGVQVHNMWGVZNUloZ2VIOWs5blhUd3g0MFo2WXRkd0htWXNDekNFeXpfendQbTJhak1XX2cxVzNPdkttN2M0d0RaRzk5Wl90dzZoTTdPMVNSLU15eGtrUlNkbVRwTnJ0MEFXcjhxeEV2eWlWRVYwUENEcD",
+      "content": "Share Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia on social media\nTrump has dramatically ramped up pressure on the central bank since his return to the White House in January 2025, raising concerns about the Fed's continuing independence [File: Andrew Harnik/AP]\nUnited States President Donald Trump has blasted the Federal Reserve as a bigger “enemy” than China or Russia in his latest broadside demanding the central bank lower interest rates.\nIn a social media post on Sunday, Trump said the US should have the lowest interest rates in the world, claiming that countries with lower borrowing costs are “substantially subsidised” by the world’s largest economy and less creditworthy.\nlist of 4 items list 1 of 4 Trump refuses to sign US Congress’s effort to restrict chip sales to China\nlist 2 of 4 How Trump’s fuel embargo is devastating healthcare in Cuba\nlist 3 of 4 Can Mali, Burkina Faso and Niger escape foreign influence?\nlist 4 of 4 Serbia’s Saicic set to win presidential vote\nTrump also claimed, falsely, that interest payments on the US national debt accounted for a greater share of government spending than any other expense.\nInterest payments were the third-largest federal expenditure in 2026, after Social Security and Medicare, amounting to $1.1 trillion, according to the Committee for a Responsible Federal Budget, a non-partisan advocacy group.\n“The Federal Reserve, not China, Russia, or anyone else, is our Country’s biggest and most dangerous enemy,” Trump posted on Truth Social alongside a graphic showing the lower benchmark interest rates of countries including China, Canada, South Korea, New Zealand and Japan.\n“When they destroy our Wealth, and refuse to allow the Great Economic Engine, that over the last two years has been built, to not do the job for which it was intended, very bad things happen, and happen FAST.”\nTrump has long railed against the Fed’s monetary policy decisions, arguing the US economy has been held back from its growth potential due to unjustifiably high interest rates.\nCentral banks typically raise interest rates when policymakers are concerned that prices are increasing too quickly. Higher interest rates cool inflation but also dampen economic growth by making borrowing more costly.\nTrump and his subordinates have dramatically ramped up pressure on the central bank since the Republican’s return to the White House in January 2025, raising concerns about the Fed’s continuing independence.\nLast year, Trump ordered the removal of Lisa Cook, one of seven members of the Fed’s board of governors, triggering an ongoing legal case over the president’s authority to fire Fed appointees at will.\nIn June, the US Supreme Court ruled that Trump had failed to grant Cook notice and a chance to respond to her dismissal, allowing her to stay in her role as she pursues litigation in the lower courts.\nTrump’s Department of Justice also opened a criminal probe into former Fed chairperson Jerome Powell over the renovation of the central bank’s Washington, DC, headquarters and his Congressional testimony about the project.\nProsecutors said in April that they had closed the investigation without bringing charges.\nThe Fed earlier this month announced its second interest rate hike of 2026, citing the persistence of inflation above its 2 percent target.\nTrump lambasted the Fed’s decision to lift its key rate to a range of 4 percent to 4.25 percent, accusing the central bank of “doing everything possible to kill” the US economy.",
+      "published": "2026-12-28T04:00:19+00:00",
+      "source": "GN Fed",
+      "sources": [
+        "GN Fed",
+        "CNBC Top"
+      ],
+      "source_count": 2,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 12.6,
+      "is_hypothetical": false,
+      "why_important": "多源确认（2 家），可信度较高，值得纳入观察。",
+      "possible_impact": "可能影响：美债 / 美元 / 美股 / A股 / 港股 / 人民币 及相关产业链。",
+      "assets": [
+        "美债",
+        "美元",
+        "美股",
+        "A股",
+        "港股",
+        "人民币"
+      ]
+    },
+    {
+      "title": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification",
+      "summary": "Ireland’s incoming taoiseach, Simon Harris, has said there is momentum towards Irish reunification and ‘it would be irresponsible not to plan’The UK government has said there is “no basis” to suggest there is a majority in Northern Ireland who wish to leave the UK, after Ireland’s incoming taoiseach said he would step up planning for reunification.Simon Harris, the tánaiste (deputy leader) who is to take over as taoiseach in late 2027 under the terms of the coalition deal, has s",
+      "content": "",
+      "published": "2026-12-27T15:25:24+00:00",
+      "source": "Guardian World",
+      "sources": [
+        "Guardian World"
+      ],
+      "source_count": 1,
+      "category": "europe",
+      "category_zh": "欧洲",
+      "stars": 3,
+      "score": 12.6,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+      "link": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+      "summary": "Fighting has continued to intensify in the besieged city, as officials call for stricter protection.",
+      "content": "Share Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz on social media\nSmoke billows from a location where houses are seen scattered across a mountainouse area in Taiz on December 24, 2026 [AFP]\nHouthi forces have launched 14 ballistic missiles and several explosive-laden drones towards besieged Taiz over the past 24 hours, according to forces belonging to Yemen’s internationally recognised government.\nColonel Majid al-Nuzaili, a spokesman for the government forces, said on Sunday that one of the ballistic missiles struck a market at the Sharab intersection, located on the northwestern outskirts of the city.\nlist of 3 items list 1 of 3 Enemies on Yemen’s battlefield, loving brothers on the phone\nlist 2 of 3 Borrowing to eat: How Yemeni families are surviving on credit\nlist 3 of 3 Yemen’s children take on the burden of feeding families as war rages\nFighting in and around Taiz has continued to intensify, as Houthi forces inch closer to the edge of the city and local officials call for stricter protection efforts.\nReporting from Taiz on Sunday, Al Jazeera’s Yasser Hassan said that the situation on the ground is escalating, with Houthi forces now controlling parts of Jabal Sabr.\n“Yemen’s government conducted air strikes against the Houthis – we witnessed dozens of them on Jabal Sabr and in eastern areas,” he said.\nYemeni government forces said Sunday that they launched 1,023 strikes on Houthi forces, “neutralising” at least 509 fighters, without providing a timeframe.\nA spokesman for the forces said they had carried out 86 air strikes against Houthi positions around Taiz, killing 265 Houthi fighters.\nAl Jazeera’s Hassan reported that the governor of Taiz met with local officials and stressed the importance of strengthening the city’s defences and forming a committee to mobilise residents to confront the Houthi threat.\nHouthi forces also attacked a transformer at an electricity transmission station in Jeddah on Sunday, Saudi Arabia’s second-largest city.\nMajor-General Turki al-Maliki, a spokesman for the Saudi-led coalition, said Houthi attacks targeting civilians and civilian infrastructure “will be met with a firm response”.\nEarlier, the Saudi-led coalition supporting Yemen’s internationally recognised government said two missiles were intercepted and destroyed over Saudi Arabia as tit-for-tat strikes continue.",
+      "published": "2026-12-27T20:37:26+00:00",
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 12.5,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Japan's SMFG plans to buy India's Yes Bank, sources say - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFQ5a3lJVTdjMW1jZkJsSFZ3LVhweGtiWHJBbTctUTV6TkxEVUtaRlFRdzlQeHdYWUxEOERvRlpYNHl2RGRJeXYxd1dURmw5cU1uRGZ3WE5jSkFBdVZPbDhCaVlZMFJSSUF3MkYzSnAzRGdOOGFSR3QyOFlRZHZQN29yZGhrWTlBNHE1VnI3bXB0QWU3THhhaDIwTWhvUQ?oc=5",
+      "summary": "Japan's SMFG plans to buy India's Yes Bank, sources say&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-28T00:57:51+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World"
+      ],
+      "source_count": 1,
+      "category": "asia",
+      "category_zh": "亚洲",
+      "stars": 3,
+      "score": 12.4,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "Russia says it struck cargo vessel near Ukraine's Odesa - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2hsNVJlclpFZ25JdXZaa01xRmI4WFBRZVg5S3ZFQXhwMXliRWJsWE4wSE1fTTlMUVRhSEtJdWc0MEc0SjR1VmVVZ0Mxbkg4bGdIVFJKY3JsczhpMVQ0R2VJUExwQllRQzVBTGdvZ29LVVI4MXBIZENEdFZTQVhTRWFuNDFicTVzUzlSQl9ncUE4RDRUaEo4QXAyRm0?oc=5",
+      "summary": "Russia says it struck cargo vessel near Ukraine's Odesa&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-27T07:27:12+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World"
+      ],
+      "source_count": 1,
+      "category": "geopolitics",
+      "category_zh": "地缘政治",
+      "stars": 3,
+      "score": 12.4,
+      "is_hypothetical": false,
+      "why_important": "地缘冲突与制裁可能改变贸易、能源与风险偏好。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    },
+    {
+      "title": "India's Yes Bank rises as Japan's SMFG aims for majority stake - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObEJPNUJWRmxsLTNlSVhJMDhET0lSVUstYlhlNGZJWVMweHpVY0E2RkJOUUZrWUMtRGxScGlsZ2JCcW9CZGliaUdESTZFOG9XZ0t5TVNYUzJEWnZSU21LenRfaktjbXJuekNfN3VsWG9PVGFTM2ppbUhoTGJKNHZfYUx3VG93S3JUeUxkdlYzSGxnOFdEN3VUMzBZRVkzZUl3RWR3?oc=5",
+      "summary": "India's Yes Bank rises as Japan's SMFG aims for majority stake&nbsp;&nbsp;Reuters",
+      "content": "",
+      "published": "2026-12-28T03:53:43+00:00",
+      "source": "Reuters World",
+      "sources": [
+        "Reuters World"
+      ],
+      "source_count": 1,
+      "category": "asia",
+      "category_zh": "亚洲",
+      "stars": 3,
+      "score": 12.4,
+      "is_hypothetical": false,
+      "why_important": "具备一定市场关注度，纳入观察清单。",
+      "possible_impact": "可能影响风险偏好、相关板块或区域市场情绪。",
+      "assets": []
+    }
+  ]
+}
